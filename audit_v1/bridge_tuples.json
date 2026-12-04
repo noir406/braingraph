@@ -1,0 +1,1069 @@
+{
+  "B1": {
+    "act_family": "复制/扩散",
+    "act": "复制扩散",
+    "object": "符号/信息",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "群体",
+    "polarity": "*",
+    "code": "CPY-SYM-SPAN-GRP"
+  },
+  "B1a": {
+    "act_family": "复制/扩散",
+    "act": "复制扩散",
+    "object": "指称/名称",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "群体",
+    "polarity": "*",
+    "code": "CPY-UNK-SPAN-GRP"
+  },
+  "B1b": {
+    "act_family": "复制/扩散",
+    "act": "复制扩散",
+    "object": "治理/规则",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "制度",
+    "polarity": "*",
+    "code": "CPY-RUL-SPAN-INST"
+  },
+  "B2": {
+    "act_family": "资源/利益",
+    "act": "先给后取",
+    "object": "利益",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "RES-BEN-SPAN-SELF"
+  },
+  "B3": {
+    "act_family": "立场/表演",
+    "act": "立场背离",
+    "object": "立场",
+    "time": "*",
+    "direction": "说→做",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "STN-STN-NONE-SELF"
+  },
+  "B3a": {
+    "act_family": "立场/表演",
+    "act": "立场背离",
+    "object": "立场",
+    "time": "*",
+    "direction": "做→说",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "STN-STN-NONE-SELF"
+  },
+  "B3b": {
+    "act_family": "立场/表演",
+    "act": "拥立",
+    "object": "身份",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "群体",
+    "polarity": "*",
+    "code": "STN-IDN-SPAN-GRP"
+  },
+  "B4": {
+    "act_family": "定义/命名",
+    "act": "命名覆盖",
+    "object": "名实",
+    "time": "*",
+    "direction": "名→实",
+    "agent": "权力方",
+    "polarity": "*",
+    "code": "DEF-MING-NONE-POW"
+  },
+  "B4a": {
+    "act_family": "定义/命名",
+    "act": "命名覆盖",
+    "object": "名实",
+    "time": "当下",
+    "direction": "名→实",
+    "agent": "权力方",
+    "polarity": "*",
+    "code": "DEF-MING-CUR-POW",
+    "medium": "称谓/动词/委婉语/程序/标签/概念",
+    "role": "叙述者/执行者/群体/体系"
+  },
+  "B4b": {
+    "act_family": "指称/符号",
+    "act": "符号换主",
+    "object": "指称",
+    "time": "*",
+    "direction": "*",
+    "agent": "群体",
+    "polarity": "*",
+    "code": "REF-REF-NONE-GRP"
+  },
+  "B5": {
+    "act_family": "共识/认知",
+    "act": "数量→共识",
+    "object": "共识",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "群体",
+    "polarity": "*",
+    "code": "COG-CON-SPAN-GRP"
+  },
+  "B6": {
+    "act_family": "反噬/反转",
+    "act": "反转/转向",
+    "object": "舆论",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "群体",
+    "polarity": "*",
+    "code": "BCK-OPN-SPAN-GRP"
+  },
+  "B7": {
+    "act_family": "反噬/反转",
+    "act": "反噬",
+    "object": "权力/力量",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "BCK-PWR-SPAN-SELF"
+  },
+  "B8": {
+    "act_family": "责任/归因",
+    "act": "归因转移",
+    "object": "责任",
+    "time": "*",
+    "direction": "外→内",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "ATR-RSP-NONE-SELF"
+  },
+  "B8a": {
+    "act_family": "依附/胁迫",
+    "act": "借名",
+    "object": "身份",
+    "time": "*",
+    "direction": "*",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "COE-IDN-NONE-SELF"
+  },
+  "B8b": {
+    "act_family": "责任/归因",
+    "act": "波及",
+    "object": "无辜者",
+    "time": "*",
+    "direction": "*",
+    "agent": "*",
+    "polarity": "*",
+    "code": "ATR-INN-NONE-NONE"
+  },
+  "B8c": {
+    "act_family": "责任/归因",
+    "act": "归因转移",
+    "object": "责任",
+    "time": "*",
+    "direction": "内→外",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "ATR-RSP-NONE-SELF"
+  },
+  "B9": {
+    "act_family": "承诺/兑现",
+    "act": "许诺脱钩",
+    "object": "承诺",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "PRM-PRM-SPAN-SELF"
+  },
+  "B10": {
+    "act_family": "共识/认知",
+    "act": "语境移植",
+    "object": "符号",
+    "time": "*",
+    "direction": "*",
+    "agent": "群体",
+    "polarity": "*",
+    "code": "COG-UNK-NONE-GRP"
+  },
+  "B11": {
+    "act_family": "依附/胁迫",
+    "act": "依附",
+    "object": "自主",
+    "time": "*",
+    "direction": "*",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "COE-AUT-NONE-SELF"
+  },
+  "B12": {
+    "act_family": "依附/胁迫",
+    "act": "胁迫",
+    "object": "道德/身份",
+    "time": "*",
+    "direction": "*",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "COE-MOR-NONE-SELF"
+  },
+  "B13": {
+    "act_family": "共识/认知",
+    "act": "站队",
+    "object": "行动",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "群体",
+    "polarity": "*",
+    "code": "COG-ACT-SPAN-GRP"
+  },
+  "B14": {
+    "act_family": "责任/归因",
+    "act": "归因",
+    "object": "制度成本",
+    "time": "*",
+    "direction": "*",
+    "agent": "制度",
+    "polarity": "*",
+    "code": "ATR-SYS-NONE-INST"
+  },
+  "B15": {
+    "act_family": "承诺/兑现",
+    "act": "延迟",
+    "object": "判断",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "PRM-JUD-SPAN-SELF"
+  },
+  "B16": {
+    "act_family": "承诺/兑现",
+    "act": "延迟兑现",
+    "object": "代价",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "PRM-CST-SPAN-SELF"
+  },
+  "B17": {
+    "act_family": "依附/胁迫",
+    "act": "替代",
+    "object": "身份/责任",
+    "time": "*",
+    "direction": "*",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "COE-RSP-NONE-SELF"
+  },
+  "B18": {
+    "act_family": "事后定性",
+    "act": "结果反推",
+    "object": "结果性质",
+    "time": "事后",
+    "direction": "实→名",
+    "agent": "权力方",
+    "polarity": "*",
+    "code": "POST-NAT-POST-POW"
+  },
+  "B19": {
+    "act_family": "资源/利益",
+    "act": "挤出",
+    "object": "质量",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "体系",
+    "polarity": "*",
+    "code": "RES-QAL-SPAN-SYS"
+  },
+  "B20": {
+    "act_family": "资源/利益",
+    "act": "过度占用",
+    "object": "共享资源",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "群体",
+    "polarity": "*",
+    "code": "RES-RES-SPAN-GRP"
+  },
+  "B21": {
+    "act_family": "共识/认知",
+    "act": "样本筛选",
+    "object": "样本",
+    "time": "*",
+    "direction": "*",
+    "agent": "体系",
+    "polarity": "*",
+    "code": "COG-SMP-NONE-SYS"
+  },
+  "B22": {
+    "act_family": "复制/扩散",
+    "act": "批量复制",
+    "object": "原创/内容",
+    "time": "跨期",
+    "direction": "*",
+    "agent": "体系",
+    "polarity": "*",
+    "code": "CPY-CNT-SPAN-SYS"
+  },
+  "B23": {
+    "act_family": "共识/认知",
+    "act": "模板回应",
+    "object": "责任",
+    "time": "*",
+    "direction": "*",
+    "agent": "机构",
+    "polarity": "*",
+    "code": "COG-RSP-NONE-ORG"
+  },
+  "B24": {
+    "act_family": "定义/命名",
+    "act": "命名覆盖",
+    "object": "规则/程序",
+    "time": "当下",
+    "direction": "名→实",
+    "agent": "机构",
+    "polarity": "*",
+    "code": "DEF-RUL-CUR-ORG"
+  },
+  "B25": {
+    "act_family": "依附/胁迫",
+    "act": "依附",
+    "object": "资格/制度",
+    "time": "*",
+    "direction": "*",
+    "agent": "制度",
+    "polarity": "*",
+    "code": "COE-STA-NONE-INST"
+  },
+  "B26": {
+    "act_family": "共识/认知",
+    "act": "样本筛选",
+    "object": "可见世界",
+    "time": "*",
+    "direction": "*",
+    "agent": "体系",
+    "polarity": "*",
+    "code": "COG-VIS-NONE-SYS"
+  },
+  "B27": {
+    "act_family": "资源/利益",
+    "act": "制造稀缺",
+    "object": "价值/机会",
+    "time": "当下",
+    "direction": "*",
+    "agent": "平台/商家",
+    "polarity": "*",
+    "code": "RES-UNK-CUR-UNK"
+  },
+  "B28": {
+    "act_family": "定义/命名",
+    "act": "规则隐藏",
+    "object": "概率/规则",
+    "time": "*",
+    "direction": "名→实",
+    "agent": "平台/机构",
+    "polarity": "*",
+    "code": "DEF-UNK-NONE-UNK"
+  },
+  "B29": {
+    "act_family": "立场/表演",
+    "act": "表演失控",
+    "object": "沟通/关系",
+    "time": "*",
+    "direction": "*",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "STN-UNK-NONE-SELF"
+  },
+  "B30": {
+    "act_family": "指称/符号",
+    "act": "符号换主",
+    "object": "符号/信息",
+    "time": "当下",
+    "direction": "*",
+    "agent": "平台/机构",
+    "polarity": "*",
+    "code": "SYM-SYM-CUR-ORG-NONE"
+  },
+  "B31": {
+    "act_family": "指称/符号",
+    "act": "形式空转",
+    "object": "沟通/形式",
+    "time": "当下",
+    "direction": "*",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "SYM-FRM-CUR-SELF-NONE"
+  },
+  "B32": {
+    "act_family": "资源/利益",
+    "act": "逆向回馈",
+    "object": "资金/资源/信任",
+    "time": "当下/事后",
+    "direction": "反向流动",
+    "agent": "资本/平台/机构",
+    "polarity": "*"
+  },
+  "B33": {
+    "act_family": "劳动/契约",
+    "act": "报酬-责任交换",
+    "object": "报酬/责任",
+    "time": "持续",
+    "direction": "双向",
+    "agent": "资本/雇主↔劳动者",
+    "polarity": "*"
+  },
+  "B34": {
+    "act_family": "责任/归因",
+    "act": "责任撤离",
+    "object": "责任",
+    "time": "当下/事后",
+    "direction": "撤出",
+    "agent": "劳动者/执行者",
+    "polarity": "负向"
+  },
+  "B35": {
+    "act_family": "定义/命名",
+    "act": "标签化定义",
+    "object": "群体/身份",
+    "time": "当下",
+    "direction": "名→实",
+    "agent": "群体/体系",
+    "polarity": "负向"
+  },
+  "B36": {
+    "act_family": "立场/表演",
+    "act": "身份地位倒置",
+    "object": "身份/地位",
+    "time": "当下",
+    "direction": "高→低/双向",
+    "agent": "当事人/群体/外部",
+    "polarity": "*"
+  },
+  "B3b1": {
+    "act_family": "立场/表演",
+    "act": "权力拥立",
+    "object": "权力",
+    "time": "跨期",
+    "direction": "群体→个人",
+    "agent": "部下/群体",
+    "polarity": "*",
+    "code": "STN-PWR-SPAN-GRP"
+  },
+  "B3b2": {
+    "act_family": "立场/表演",
+    "act": "拟人被爱",
+    "object": "品牌/产品",
+    "time": "跨期",
+    "direction": "群体→对象",
+    "agent": "用户/消费者",
+    "polarity": "*",
+    "code": "STN-BRD-SPAN-GRP"
+  },
+  "B3b3": {
+    "act_family": "立场/表演",
+    "act": "捧上神坛",
+    "object": "偶像/人设",
+    "time": "跨期",
+    "direction": "群体→个人",
+    "agent": "粉丝/围观者",
+    "polarity": "*",
+    "code": "STN-IDL-SPAN-GRP"
+  },
+  "B4a1": {
+    "act_family": "定义/命名",
+    "act": "强制定义",
+    "object": "事实/名实",
+    "time": "当下",
+    "direction": "名→实",
+    "agent": "权力方",
+    "polarity": "*",
+    "code": "DEF-MING-CUR-POW"
+  },
+  "B4a2": {
+    "act_family": "定义/命名",
+    "act": "名分/罪名",
+    "object": "罪名/名分",
+    "time": "当下",
+    "direction": "名→实",
+    "agent": "权力方",
+    "polarity": "*",
+    "code": "DEF-MING-CUR-POW2"
+  },
+  "B37": {
+    "act_family": "分配/转嫁",
+    "act": "收益私有化、代价外化",
+    "object": "代价",
+    "time": "*",
+    "direction": "内→外",
+    "agent": "当事人/平台",
+    "polarity": "*",
+    "code": "ATR-EXT-NONE-SELF"
+  },
+  "B37a": {
+    "act_family": "分配/转嫁",
+    "act": "风险转嫁",
+    "object": "交付/债务",
+    "time": "*",
+    "direction": "内→外",
+    "agent": "主体",
+    "polarity": "*",
+    "code": "ATR-EXT-NONE-SELF"
+  },
+  "B37b": {
+    "act_family": "分配/转嫁",
+    "act": "成本外化",
+    "object": "劳动/流量成本",
+    "time": "*",
+    "direction": "内→外",
+    "agent": "平台",
+    "polarity": "*",
+    "code": "ATR-EXT-NONE-GRP"
+  },
+  "B38": {
+    "act_family": "融资/循环",
+    "act": "借新还旧",
+    "object": "现金流",
+    "time": "*",
+    "direction": "自指",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "FIN-CYC-NONE-SELF"
+  },
+  "BOUND": {
+    "name": "BOUND",
+    "time": "无涉",
+    "act": "备份",
+    "object": "风险",
+    "direction": "",
+    "agent": "",
+    "polarity": "",
+    "act_family": "复制/扩散"
+  },
+  "B4a3": {
+    "act_family": "定义/命名",
+    "act": "命名覆盖",
+    "object": "负面实质/受损事实",
+    "time": "当下",
+    "direction": "名→实",
+    "agent": "叙述者/机构/个体",
+    "polarity": "*",
+    "code": "DEF-EUPH-CUR-NAR"
+  },
+  "B4a4": {
+    "act_family": "定义/命名",
+    "act": "命名覆盖",
+    "object": "情感/人际关系",
+    "time": "当下",
+    "direction": "名→实",
+    "agent": "个体/群体",
+    "polarity": "*",
+    "code": "DEF-METR-CUR-IND"
+  },
+  "B4a5": {
+    "act_family": "定义/命名",
+    "act": "暗语传讯",
+    "object": "双层受众/隐秘指令",
+    "time": "当下",
+    "direction": "名→实",
+    "agent": "发言人/上位者",
+    "polarity": "*",
+    "code": "DEF-DOGW-CUR-SPK"
+  },
+  "B39": {
+    "act_family": "责任/归因",
+    "act": "内部泄密",
+    "object": "阵营防线/保密行动",
+    "time": "当下",
+    "direction": "内→外",
+    "agent": "内部成员/卧底",
+    "polarity": "负向",
+    "code": "RSP-LEAK-CUR-INS"
+  },
+  "B3a1": {
+    "act_family": "立场/表演",
+    "act": "阳奉阴违",
+    "object": "规则/公义承诺",
+    "time": "当下",
+    "direction": "做→说",
+    "agent": "执行者/自居者",
+    "polarity": "负向",
+    "code": "STN-FEIGN-CUR-EXEC"
+  },
+  "B3a2": {
+    "act_family": "立场/表演",
+    "act": "态度自反",
+    "object": "事前誓言/姿态",
+    "time": "跨期",
+    "direction": "做→说",
+    "agent": "当事人",
+    "polarity": "*",
+    "code": "STN-FLIP-SPAN-SELF"
+  },
+  "B3a3": {
+    "act_family": "立场/表演",
+    "act": "温情掩护加害",
+    "object": "交互信任",
+    "time": "当下",
+    "direction": "名→实",
+    "agent": "施害者",
+    "polarity": "负向",
+    "code": "STN-DAGGER-CUR-SELF"
+  },
+  "B3a4": {
+    "act_family": "立场/表演",
+    "act": "人设反差表演",
+    "object": "身份/优越感",
+    "time": "当下",
+    "direction": "名→实",
+    "agent": "个体",
+    "polarity": "*",
+    "code": "STN-POSE-CUR-SELF"
+  },
+  "B7a": {
+    "act_family": "反噬/反转",
+    "act": "代理噬主",
+    "object": "宿主控制权",
+    "time": "跨期",
+    "direction": "工具→宿主",
+    "agent": "被扶持代理/工具",
+    "polarity": "负向",
+    "code": "BCK-TIGER-SPAN-TOOL"
+  },
+  "B7b": {
+    "act_family": "反噬/反转",
+    "act": "功成弃杀",
+    "object": "功臣/过渡工具",
+    "time": "事后",
+    "direction": "宿主→工具",
+    "agent": "宿主/主家",
+    "polarity": "负向",
+    "code": "BCK-PURGE-POST-HOST"
+  },
+  "B7c": {
+    "act_family": "反噬/反转",
+    "act": "同器自缚",
+    "object": "自设规则/机关",
+    "time": "跨期",
+    "direction": "自设机关→自身",
+    "agent": "设局者",
+    "polarity": "负向",
+    "code": "BCK-URN-SPAN-SELF"
+  },
+  "B7d": {
+    "act_family": "反噬/反转",
+    "act": "低成本平权",
+    "object": "中心化垄断权",
+    "time": "跨期",
+    "direction": "扩散→破垄断",
+    "agent": "分布式个体",
+    "polarity": "*",
+    "code": "BCK-DIFF-SPAN-DIST"
+  },
+  "B17a": {
+    "act_family": "依附/胁迫",
+    "act": "移赃栽赃",
+    "object": "罪证/追责靶向",
+    "time": "当下",
+    "direction": "己罪→彼身",
+    "agent": "设局者",
+    "polarity": "负向",
+    "code": "COE-FRAME-CUR-SELF"
+  },
+  "B17b": {
+    "act_family": "依附/胁迫",
+    "act": "前台代演",
+    "object": "门面身份/壳资源",
+    "time": "*",
+    "direction": "幕后→前台",
+    "agent": "幕后操盘方",
+    "polarity": "*",
+    "code": "COE-FRONT-WILD-SELF"
+  },
+  "B17c": {
+    "act_family": "依附/胁迫",
+    "act": "换位挡刀",
+    "object": "打击焦点/灾祸",
+    "time": "当下",
+    "direction": "火力转嫁",
+    "agent": "设局方",
+    "polarity": "*",
+    "code": "COE-DECOY-CUR-SELF"
+  },
+  "B12a": {
+    "act_family": "依附/胁迫",
+    "act": "示弱胁迫",
+    "object": "同情心/豁免权",
+    "time": "当下",
+    "direction": "弱姿→强索",
+    "agent": "示弱方",
+    "polarity": "负向",
+    "code": "COE-WEAK-CUR-SELF"
+  },
+  "B12b": {
+    "act_family": "依附/胁迫",
+    "act": "软肋拿捏",
+    "object": "道德/体面/考核软肋",
+    "time": "当下",
+    "direction": "持器→制强",
+    "agent": "博弈方",
+    "polarity": "负向",
+    "code": "COE-SHIELD-CUR-SELF"
+  },
+  "B31a": {
+    "act_family": "指称/符号",
+    "act": "语义抽空",
+    "object": "话语沟通",
+    "time": "当下",
+    "direction": "*",
+    "agent": "回复者",
+    "polarity": "*",
+    "code": "SYM-EMPTY-CUR-SELF"
+  },
+  "B31b": {
+    "act_family": "指称/符号",
+    "act": "留痕替实",
+    "object": "考核指标/治理实绩",
+    "time": "当下",
+    "direction": "名→实",
+    "agent": "执行机构/个体",
+    "polarity": "负向",
+    "code": "SYM-POTEM-CUR-ORG"
+  },
+  "B2a": {
+    "act_family": "资源/利益",
+    "act": "诱入敲竹杠",
+    "object": "结算定价/退场押金",
+    "time": "跨期",
+    "direction": "低诱→高宰",
+    "agent": "交易设局方",
+    "polarity": "负向",
+    "code": "RES-HOLDUP-SPAN-SELF"
+  },
+  "B2b": {
+    "act_family": "资源/利益",
+    "act": "先给后取",
+    "object": "利益总量/切分感知",
+    "time": "跨期",
+    "direction": "予名→取实",
+    "agent": "规则制定方",
+    "polarity": "*",
+    "code": "RES-ILLUS-SPAN-SELF"
+  },
+  "B40": {
+    "act_family": "信息/信号",
+    "act": "多级传递衰减",
+    "object": "指令/原始信息",
+    "time": "跨期",
+    "direction": "源头→多跳失真",
+    "agent": "多级信道/科层链",
+    "polarity": "负向",
+    "code": "INF-LOSSY-SPAN-CHAN"
+  },
+  "B41": {
+    "act_family": "信息/信号",
+    "act": "分布式反馈出清",
+    "object": "价格/供需秩序",
+    "time": "跨期",
+    "direction": "分散信号→全局均衡",
+    "agent": "分布式市场主体",
+    "polarity": "*",
+    "code": "INF-HAYEK-SPAN-MKT"
+  },
+  "B42": {
+    "act_family": "信息/信号",
+    "act": "教条套用",
+    "object": "复杂博弈现场",
+    "time": "当下",
+    "direction": "静态图纸→动态现实",
+    "agent": "教条决策者",
+    "polarity": "负向",
+    "code": "INF-DOGMA-CUR-SELF"
+  },
+  "B43": {
+    "act_family": "信息/信号",
+    "act": "高成本自证",
+    "object": "承诺可信度",
+    "time": "当下",
+    "direction": "烧成本→立信任",
+    "agent": "信号发送方",
+    "polarity": "正向",
+    "code": "INF-SIGNAL-CUR-SEND"
+  },
+  "B44": {
+    "act_family": "信息/信号",
+    "act": "设槛甄别",
+    "object": "隐藏真实类型",
+    "time": "当下",
+    "direction": "规则菜单→自选显形",
+    "agent": "机制设计方",
+    "polarity": "*",
+    "code": "INF-SCREEN-CUR-DSGN"
+  },
+  "B45": {
+    "act_family": "信息/信号",
+    "act": "冗余淹没",
+    "object": "检索算力/注意力",
+    "time": "当下",
+    "direction": "海量噪音→淹没真凭",
+    "agent": "控场方",
+    "polarity": "负向",
+    "code": "INF-FLOOD-CUR-CTRL"
+  },
+  "B46": {
+    "act_family": "契约/激励",
+    "act": "恃兜底冒进",
+    "object": "下行风险纪律",
+    "time": "跨期",
+    "direction": "兜底承诺→激进冒险",
+    "agent": "被兜底方",
+    "polarity": "负向",
+    "code": "INC-MORAL-SPAN-AGNT"
+  },
+  "B47": {
+    "act_family": "契约/激励",
+    "act": "逆向养患",
+    "object": "问题源/编制预算",
+    "time": "跨期",
+    "direction": "除害激励→人为造害",
+    "agent": "寻赏者/治乱机构",
+    "polarity": "负向",
+    "code": "INC-COBRA-SPAN-AGNT"
+  },
+  "B48": {
+    "act_family": "契约/激励",
+    "act": "砍痛点/设卡寻租",
+    "object": "刚需通道/过路租金",
+    "time": "当下",
+    "direction": "制造痛感→逼退改革",
+    "agent": "垄断官僚/平台节点",
+    "polarity": "负向",
+    "code": "INC-MONUM-CUR-BURE"
+  },
+  "B49": {
+    "act_family": "资源/利益",
+    "act": "获赐负资产",
+    "object": "高维护包袱标的",
+    "time": "跨期",
+    "direction": "名义得胜→实质拖垮",
+    "agent": "中标者/受赐方",
+    "polarity": "负向",
+    "code": "RES-WHITE-SPAN-WINR"
+  },
+  "B50": {
+    "act_family": "系统/演化",
+    "act": "高压激活进化",
+    "object": "系统韧性/竞争力",
+    "time": "跨期",
+    "direction": "外部压力→内部进化",
+    "agent": "演化系统/共同体",
+    "polarity": "正向",
+    "code": "SYS-ANTIF-SPAN-ECO"
+  },
+  "B51": {
+    "act_family": "系统/演化",
+    "act": "无压退化",
+    "object": "组织活力/生存本能",
+    "time": "跨期",
+    "direction": "安逸无压→内耗衰亡",
+    "agent": "温室群体/系统",
+    "polarity": "负向",
+    "code": "SYS-DECAY-SPAN-ECO"
+  },
+  "B52": {
+    "act_family": "系统/演化",
+    "act": "存量自锁",
+    "object": "范式转型/技术升级",
+    "time": "跨期",
+    "direction": "旧成功→扼杀新变",
+    "agent": "行业霸主/存量生态",
+    "polarity": "负向",
+    "code": "SYS-LOCK-SPAN-INCUM"
+  },
+  "B53": {
+    "act_family": "系统/演化",
+    "act": "正反馈虹吸",
+    "object": "资源/注意力分布",
+    "time": "跨期",
+    "direction": "初始优势→两极分化",
+    "agent": "系统分配机制",
+    "polarity": "负向",
+    "code": "SYS-MATTH-SPAN-SYS"
+  },
+  "B54": {
+    "act_family": "系统/演化",
+    "act": "短视透支",
+    "object": "底层造血能力",
+    "time": "跨期",
+    "direction": "短期止痛→长期断路",
+    "agent": "短视决策方",
+    "polarity": "负向",
+    "code": "SYS-FIXFAIL-SPAN-SELF"
+  },
+  "B55": {
+    "act_family": "系统/演化",
+    "act": "硬约束权衡",
+    "object": "多维互斥目标",
+    "time": "*",
+    "direction": "*",
+    "agent": "*",
+    "polarity": "*",
+    "code": "SYS-TRILEM-WILD-SYS"
+  },
+  "B56": {
+    "act_family": "共识/认知",
+    "act": "预期自证",
+    "object": "流动性/供需现实",
+    "time": "跨期",
+    "direction": "主观预期→制造现实",
+    "agent": "恐慌群体",
+    "polarity": "负向",
+    "code": "COG-SELFFUL-SPAN-GRP"
+  },
+  "B57": {
+    "act_family": "共识/认知",
+    "act": "防患反隐功",
+    "object": "预防功劳评价",
+    "time": "跨期",
+    "direction": "防患成功→被判无功",
+    "agent": "预防者/考核方",
+    "polarity": "负向",
+    "code": "COG-SELFDEF-SPAN-GRP"
+  },
+  "B58": {
+    "act_family": "信息/信号",
+    "act": "警报透支脱敏",
+    "object": "预警信道信用",
+    "time": "跨期",
+    "direction": "高频假警→真危漏判",
+    "agent": "发警者/接收群体",
+    "polarity": "负向",
+    "code": "INF-CRYWOLF-SPAN-GRP"
+  },
+  "B59": {
+    "act_family": "共识/认知",
+    "act": "偏好伪装",
+    "object": "公共表态共识",
+    "time": "当下",
+    "direction": "私疑→公赞",
+    "agent": "群体成员",
+    "polarity": "负向",
+    "code": "COG-EMPEROR-CUR-GRP"
+  },
+  "B60": {
+    "act_family": "责任/归因",
+    "act": "责任稀释搭便车",
+    "object": "公共协作义务",
+    "time": "当下",
+    "direction": "人多→无人担责",
+    "agent": "在场群体",
+    "polarity": "负向",
+    "code": "RSP-BYSTAND-CUR-GRP"
+  },
+  "B61": {
+    "act_family": "共识/认知",
+    "act": "适应性自欺",
+    "object": "受挫现实/主观偏好",
+    "time": "事后",
+    "direction": "实败→心赢",
+    "agent": "受挫个体",
+    "polarity": "负向",
+    "code": "COG-SOUR-POST-SELF"
+  },
+  "B62": {
+    "act_family": "资源/利益",
+    "act": "沉没追加",
+    "object": "止损决策",
+    "time": "跨期",
+    "direction": "旧亏→绑架新投",
+    "agent": "决策个体/组织",
+    "polarity": "负向",
+    "code": "RES-SUNK-SPAN-SELF"
+  },
+  "B63": {
+    "act_family": "共识/认知",
+    "act": "锚点抬升",
+    "object": "行业参考价/心理坐标",
+    "time": "跨期",
+    "direction": "高标锚点→基准上移",
+    "agent": "头部定价方/开价者",
+    "polarity": "负向",
+    "code": "COG-ANCHOR-SPAN-MKT"
+  },
+  "B64": {
+    "act_family": "博弈/多方",
+    "act": "双耗肥三",
+    "object": "全局份额/渔翁红利",
+    "time": "跨期",
+    "direction": "双强互耗→三方坐收",
+    "agent": "第三方渔翁/平替",
+    "polarity": "*",
+    "code": "GAM-THIRDP-SPAN-TRD"
+  },
+  "B65": {
+    "act_family": "博弈/多方",
+    "act": "微幅切边越界",
+    "object": "红线威慑阈值",
+    "time": "跨期",
+    "direction": "薄切累积→吞没底线",
+    "agent": "渐进越界方",
+    "polarity": "负向",
+    "code": "GAM-SALAMI-SPAN-AGGR"
+  },
+  "B66": {
+    "act_family": "定义/命名",
+    "act": "举证倒置逼证",
+    "object": "清白举证责任",
+    "time": "当下",
+    "direction": "零本指控→高损自证",
+    "agent": "构陷指控方",
+    "polarity": "负向",
+    "code": "DEF-KAFKA-CUR-ACCU"
+  },
+  "B67": {
+    "act_family": "定义/命名",
+    "act": "暴论退守/比烂转移",
+    "object": "论辩命题边界",
+    "time": "当下",
+    "direction": "失守事实→退守姿态",
+    "agent": "诡辩方",
+    "polarity": "负向",
+    "code": "DEF-MOTTE-CUR-SOPH"
+  },
+  "B68": {
+    "act_family": "协同/巧解",
+    "act": "破壁互通",
+    "object": "标准接口/交易摩擦",
+    "time": "跨期",
+    "direction": "拆壁互通→正和涌现",
+    "agent": "协同网络/改革者",
+    "polarity": "正向",
+    "code": "SYN-NETWK-SPAN-POS"
+  },
+  "B69": {
+    "act_family": "协同/巧解",
+    "act": "换维错位",
+    "object": "竞争维度/配对结构",
+    "time": "当下",
+    "direction": "避强换维→全局胜出",
+    "agent": "策略破局方",
+    "polarity": "正向",
+    "code": "SYN-ASYMM-CUR-POS"
+  },
+  "B70": {
+    "act_family": "协同/巧解",
+    "act": "激励相容设计",
+    "object": "分配与计酬规则",
+    "time": "跨期",
+    "direction": "自利驱动→公利达成",
+    "agent": "制度设计者",
+    "polarity": "正向",
+    "code": "SYN-INCCMP-SPAN-POS"
+  }
+}

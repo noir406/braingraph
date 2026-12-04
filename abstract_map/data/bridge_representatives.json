@@ -1,0 +1,1356 @@
+{
+  "note": "桥→代表卡（root_cards_45.csv status=existing）；子桥无直属代表卡时继承父桥，标 via_parent",
+  "date": "2026-11-29",
+  "bridges": {
+    "B1": [
+      {
+        "id": "D02",
+        "name": "孙悟空毫毛分身",
+        "layer": "base"
+      },
+      {
+        "id": "N33",
+        "name": "影分身之术",
+        "layer": "base"
+      },
+      {
+        "id": "N14",
+        "name": "哪吒三头六臂",
+        "layer": "base"
+      }
+    ],
+    "B2": [
+      {
+        "id": "D07",
+        "name": "将欲取之，必固与之",
+        "layer": "base"
+      },
+      {
+        "id": "D08",
+        "name": "朝三暮四",
+        "layer": "base"
+      },
+      {
+        "id": "L05",
+        "name": "雪糕刺客",
+        "layer": "longtail"
+      }
+    ],
+    "B3": [
+      {
+        "id": "D12",
+        "name": "叶公好龙",
+        "layer": "base"
+      },
+      {
+        "id": "K01",
+        "name": "真香",
+        "layer": "longtail"
+      },
+      {
+        "id": "L03",
+        "name": "孔乙己文学·脱不下的长衫",
+        "layer": "longtail"
+      }
+    ],
+    "B4": [
+      {
+        "id": "D15",
+        "name": "指鹿为马",
+        "layer": "base"
+      },
+      {
+        "id": "D14",
+        "name": "真假美猴王",
+        "layer": "base"
+      },
+      {
+        "id": "L01",
+        "name": "指鼠为鸭",
+        "layer": "longtail"
+      }
+    ],
+    "B5": [
+      {
+        "id": "D19",
+        "name": "三人成虎",
+        "layer": "base"
+      },
+      {
+        "id": "D18",
+        "name": "一犬吠形，百犬吠声",
+        "layer": "base"
+      },
+      {
+        "id": "N08",
+        "name": "曾参杀人",
+        "layer": "base"
+      }
+    ],
+    "B6": [
+      {
+        "id": "D20",
+        "name": "水能载舟，亦能覆舟",
+        "layer": "base"
+      },
+      {
+        "id": "D21",
+        "name": "其兴也勃焉，其亡也忽焉",
+        "layer": "base"
+      },
+      {
+        "id": "N04",
+        "name": "眼看他起朱楼",
+        "layer": "base"
+      }
+    ],
+    "B7": [
+      {
+        "id": "D23",
+        "name": "养虎为患",
+        "layer": "base"
+      },
+      {
+        "id": "N10",
+        "name": "兔死狗烹",
+        "layer": "base"
+      },
+      {
+        "id": "N24",
+        "name": "卸磨杀驴",
+        "layer": "base"
+      }
+    ],
+    "B8": [
+      {
+        "id": "B8-03",
+        "name": "狐假虎威",
+        "layer": "base"
+      },
+      {
+        "id": "B8-01",
+        "name": "城门失火，殃及池鱼",
+        "layer": "base"
+      },
+      {
+        "id": "B8-05",
+        "name": "替罪羊",
+        "layer": "base"
+      }
+    ],
+    "B9": [
+      {
+        "id": "B9-01",
+        "name": "画饼充饥",
+        "layer": "base"
+      },
+      {
+        "id": "B9-03",
+        "name": "口惠而实不至",
+        "layer": "base"
+      },
+      {
+        "id": "DC2-004",
+        "name": "让子弹飞·翻译翻译，什么叫惊喜",
+        "layer": "classic"
+      }
+    ],
+    "B11": [
+      {
+        "id": "DC-002",
+        "name": "让子弹飞·站着把钱挣了",
+        "layer": "classic"
+      }
+    ],
+    "B12": [
+      {
+        "id": "DC-004",
+        "name": "让子弹飞·好人就得让人拿枪指着",
+        "layer": "classic"
+      },
+      {
+        "id": "DC2-008",
+        "name": "让子弹飞·老汤，你是个体面人",
+        "layer": "classic"
+      }
+    ],
+    "B13": [
+      {
+        "id": "DC-003",
+        "name": "让子弹飞·谁赢他们帮谁",
+        "layer": "classic"
+      },
+      {
+        "id": "DC2-006",
+        "name": "让子弹飞·枪在手，跟我走——没人跟",
+        "layer": "classic"
+      }
+    ],
+    "B14": [
+      {
+        "id": "DC-005",
+        "name": "我不是药神·世界上只有一种病，穷病",
+        "layer": "classic"
+      }
+    ],
+    "B15": [
+      {
+        "id": "DC-001",
+        "name": "让子弹飞·让子弹飞一会儿",
+        "layer": "classic"
+      }
+    ],
+    "B4a1": [
+      {
+        "id": "D15",
+        "name": "指鹿为马",
+        "layer": "base"
+      },
+      {
+        "id": "L01",
+        "name": "指鼠为鸭",
+        "layer": "longtail"
+      }
+    ],
+    "B4a2": [
+      {
+        "id": "N01",
+        "name": "莫须有",
+        "layer": "base"
+      },
+      {
+        "id": "ST-X16",
+        "name": "提灯定损",
+        "layer": "short"
+      }
+    ],
+    "B4a3": [
+      {
+        "id": "CJ-01",
+        "name": "春秋笔法",
+        "layer": "base"
+      },
+      {
+        "id": "ST-Q6",
+        "name": "不是买不起而是更有性价比",
+        "layer": "longtail"
+      }
+    ],
+    "B4a4": [
+      {
+        "id": "ST-Q7",
+        "name": "情绪价值",
+        "layer": "longtail"
+      },
+      {
+        "id": "ST-Q8",
+        "name": "恋爱KPI",
+        "layer": "longtail"
+      }
+    ],
+    "B4a5": [
+      {
+        "id": "ST-AE1",
+        "name": "狗哨政治/狗哨话术",
+        "layer": "base"
+      },
+      {
+        "id": "WY-02",
+        "name": "狂飙·老默我想吃鱼了",
+        "layer": "longtail"
+      }
+    ],
+    "B3b1": [
+      {
+        "id": "D11",
+        "name": "黄袍加身",
+        "layer": "base"
+      }
+    ],
+    "B3b2": [
+      {
+        "id": "L06",
+        "name": "梁圣的恩情还不完",
+        "layer": "longtail"
+      }
+    ],
+    "B3b3": [
+      {
+        "id": "N11",
+        "name": "塌房",
+        "layer": "longtail"
+      },
+      {
+        "id": "N18",
+        "name": "捧杀",
+        "layer": "base"
+      }
+    ],
+    "B37a": [
+      {
+        "id": "B37-01",
+        "name": "恒大：收益内化，交付外化",
+        "layer": "base"
+      },
+      {
+        "id": "B37-03",
+        "name": "长租公寓/租金贷：拿未来租金加杠杆",
+        "layer": "base"
+      },
+      {
+        "id": "B37-05",
+        "name": "乐视：生态化反与供应商欠款",
+        "layer": "base"
+      }
+    ],
+    "B37b": [
+      {
+        "id": "B37-02",
+        "name": "美团：平台成本外化",
+        "layer": "base"
+      }
+    ],
+    "B39": [
+      {
+        "id": "ST-AF1",
+        "name": "无间道·有内鬼，终止交易",
+        "layer": "base"
+      },
+      {
+        "id": "ST-AF2",
+        "name": "特洛伊木马",
+        "layer": "base"
+      }
+    ],
+    "B3a1": [
+      {
+        "id": "D10",
+        "name": "未明子·威能",
+        "layer": "circle"
+      },
+      {
+        "id": "DC-002",
+        "name": "让子弹飞·站着把钱挣了",
+        "layer": "classic"
+      },
+      {
+        "id": "DC2-005",
+        "name": "让子弹飞·公平，公平，还是他妈的公平",
+        "layer": "classic"
+      }
+    ],
+    "B3a2": [
+      {
+        "id": "D12",
+        "name": "叶公好龙",
+        "layer": "base"
+      },
+      {
+        "id": "D13",
+        "name": "请神容易送神难",
+        "layer": "base"
+      },
+      {
+        "id": "SP2-01",
+        "name": "猫和老鼠·分两万五版税瞬间陪笑",
+        "layer": "base"
+      }
+    ],
+    "B3a3": [
+      {
+        "id": "DC-008",
+        "name": "隐秘的角落·一起去爬山吗",
+        "layer": "classic"
+      },
+      {
+        "id": "N39",
+        "name": "笑里藏刀",
+        "layer": "base"
+      },
+      {
+        "id": "N17",
+        "name": "口蜜腹剑",
+        "layer": "base"
+      },
+      {
+        "id": "ST-X12",
+        "name": "你人还怪好嘞",
+        "layer": "short"
+      }
+    ],
+    "B3a4": [
+      {
+        "id": "L03",
+        "name": "孔乙己文学·脱不下的长衫",
+        "layer": "longtail"
+      },
+      {
+        "id": "LT-03",
+        "name": "凡尔赛文学",
+        "layer": "longtail"
+      },
+      {
+        "id": "LT-11",
+        "name": "绿茶/白莲花",
+        "layer": "longtail"
+      }
+    ],
+    "B7a": [
+      {
+        "id": "D23",
+        "name": "养虎为患",
+        "layer": "base"
+      },
+      {
+        "id": "D24",
+        "name": "尾大不掉",
+        "layer": "base"
+      },
+      {
+        "id": "L10",
+        "name": "养龙虾/养虾",
+        "layer": "circle"
+      }
+    ],
+    "B7b": [
+      {
+        "id": "SP2-04",
+        "name": "韩信叹“狡兔死，良狗烹”/范蠡赐剑文种",
+        "layer": "base"
+      },
+      {
+        "id": "SP2-05",
+        "name": "猫和老鼠·宠粮涨价裁撤猫狗",
+        "layer": "base"
+      },
+      {
+        "id": "N10",
+        "name": "兔死狗烹",
+        "layer": "base"
+      }
+    ],
+    "B7c": [
+      {
+        "id": "SP2-06",
+        "name": "商鞅作法自毙（无验传不得投宿）",
+        "layer": "base"
+      },
+      {
+        "id": "SP2-07",
+        "name": "猫和老鼠·挪球袋暗管反轰自身",
+        "layer": "base"
+      },
+      {
+        "id": "N13",
+        "name": "请君入瓮",
+        "layer": "base"
+      }
+    ],
+    "B7d": [
+      {
+        "id": "ARM-01",
+        "name": "印刷术与宗教改革",
+        "layer": ""
+      },
+      {
+        "id": "ARM-03",
+        "name": "廉价枪械与AK-47",
+        "layer": ""
+      },
+      {
+        "id": "ARM-04",
+        "name": "3D打印枪/幽灵枪",
+        "layer": ""
+      }
+    ],
+    "B17a": [
+      {
+        "id": "SP2-08",
+        "name": "三国演义·周瑜群英会伪书栽赃蔡张",
+        "layer": "base"
+      },
+      {
+        "id": "SP2-09",
+        "name": "猫和老鼠·偷鸡印狗爪移赃嫁祸",
+        "layer": "base"
+      },
+      {
+        "id": "SP2-10",
+        "name": "公案移赃构陷（暗塞违禁品借刀除人）",
+        "layer": "base"
+      }
+    ],
+    "B17b": [
+      {
+        "id": "B17-03",
+        "name": "AI 数字人主播",
+        "layer": "base"
+      },
+      {
+        "id": "SP2-11",
+        "name": "唱双簧/猫和老鼠·藏唱片假弹唱充大师",
+        "layer": "base"
+      },
+      {
+        "id": "B17-02",
+        "name": "借尸还魂",
+        "layer": "base"
+      }
+    ],
+    "B17c": [
+      {
+        "id": "B17-01",
+        "name": "李代桃僵",
+        "layer": "base"
+      },
+      {
+        "id": "SP2-12",
+        "name": "猫和老鼠·吊床换位诱恶犬挡刀",
+        "layer": "base"
+      },
+      {
+        "id": "SP2-13",
+        "name": "祸水东引（诱敌误撞强权挡枪）",
+        "layer": "base"
+      }
+    ],
+    "B12a": [
+      {
+        "id": "LT-04",
+        "name": "发疯文学",
+        "layer": "longtail"
+      },
+      {
+        "id": "SP2-14",
+        "name": "猫和老鼠·流浪猫装弃婴骗同情",
+        "layer": "base"
+      },
+      {
+        "id": "WY-06",
+        "name": "甄嬛传·臣妾做不到",
+        "layer": "longtail"
+      }
+    ],
+    "B12b": [
+      {
+        "id": "DC-004",
+        "name": "让子弹飞·好人就得让人拿枪指着",
+        "layer": "classic"
+      },
+      {
+        "id": "DC2-008",
+        "name": "让子弹飞·老汤，你是个体面人",
+        "layer": "classic"
+      },
+      {
+        "id": "SP2-15",
+        "name": "投鼠忌器/猫和老鼠·端瓷盘卡死软肋",
+        "layer": "base"
+      }
+    ],
+    "B31a": [
+      {
+        "id": "LT-12",
+        "name": "废话文学",
+        "layer": "longtail"
+      },
+      {
+        "id": "ST-V4",
+        "name": "已读乱回",
+        "layer": "longtail"
+      },
+      {
+        "id": "ST-X10",
+        "name": "搞抽象",
+        "layer": "longtail"
+      }
+    ],
+    "B31b": [
+      {
+        "id": "LT2-08",
+        "name": "电子木鱼",
+        "layer": "longtail"
+      },
+      {
+        "id": "SP2-16",
+        "name": "是大臣·五百行政零病人的圣爱德华医院",
+        "layer": "base"
+      },
+      {
+        "id": "SP2-17",
+        "name": "波将金村/荒山刷绿漆迎检",
+        "layer": "base"
+      }
+    ],
+    "B2a": [
+      {
+        "id": "L02",
+        "name": "提灯定损",
+        "layer": "short"
+      },
+      {
+        "id": "L05",
+        "name": "雪糕刺客",
+        "layer": "longtail"
+      },
+      {
+        "id": "N37",
+        "name": "放长线钓大鱼",
+        "layer": "base"
+      }
+    ],
+    "B2b": [
+      {
+        "id": "D07",
+        "name": "将欲取之，必固与之",
+        "layer": "base"
+      },
+      {
+        "id": "D08",
+        "name": "朝三暮四",
+        "layer": "base"
+      },
+      {
+        "id": "D09",
+        "name": "羊毛出在羊身上",
+        "layer": "base"
+      }
+    ],
+    "B40": [
+      {
+        "id": "D24",
+        "name": "尾大不掉",
+        "layer": "base"
+      },
+      {
+        "id": "GD1-01",
+        "name": "穿井得一人",
+        "layer": "base"
+      },
+      {
+        "id": "GD1-02",
+        "name": "传话筒游戏/营长看日食",
+        "layer": "base"
+      }
+    ],
+    "B41": [
+      {
+        "id": "GD1-04",
+        "name": "哈耶克的大手",
+        "layer": "base"
+      },
+      {
+        "id": "GD1-05",
+        "name": "看不见的手",
+        "layer": "base"
+      },
+      {
+        "id": "GD1-06",
+        "name": "郁金香泡沫破灭/价格终归价值线",
+        "layer": "base"
+      }
+    ],
+    "B42": [
+      {
+        "id": "GD1-07",
+        "name": "纸上谈兵",
+        "layer": "base"
+      },
+      {
+        "id": "GD1-08",
+        "name": "郑人买履/按图索骥",
+        "layer": "base"
+      },
+      {
+        "id": "GD1-09",
+        "name": "猫和老鼠·按书抓鼠反挨揍",
+        "layer": "base"
+      }
+    ],
+    "B43": [
+      {
+        "id": "GD1-10",
+        "name": "商鞅徙木立信",
+        "layer": "base"
+      },
+      {
+        "id": "GD1-11",
+        "name": "千金买马骨",
+        "layer": "base"
+      },
+      {
+        "id": "GD1-12",
+        "name": "破釜沉舟/孔雀尾巴累赘自证",
+        "layer": "base"
+      }
+    ],
+    "B44": [
+      {
+        "id": "GD1-13",
+        "name": "所罗门王断婴/包公灰阑记",
+        "layer": "base"
+      },
+      {
+        "id": "GD1-14",
+        "name": "优惠券麻烦门槛/头等舱分流甄别",
+        "layer": "base"
+      },
+      {
+        "id": "GD1-15",
+        "name": "繁琐门槛筛羊毛党/发钱劝退试金石",
+        "layer": "base"
+      }
+    ],
+    "B45": [
+      {
+        "id": "GD1-16",
+        "name": "风骚律师·沙石养老院整车案卷淹没",
+        "layer": "base"
+      },
+      {
+        "id": "GD1-17",
+        "name": "是大臣·红盒公文海淹没大臣",
+        "layer": "base"
+      },
+      {
+        "id": "GD1-18",
+        "name": "反向审查/水军噪音淹没真焦点",
+        "layer": "base"
+      }
+    ],
+    "B46": [
+      {
+        "id": "GD2-01",
+        "name": "大而不能倒（Too Big to Fail）",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-02",
+        "name": "佩尔兹曼安全带效应",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-03",
+        "name": "刚性兑付信仰/软预算约束",
+        "layer": "base"
+      }
+    ],
+    "B47": [
+      {
+        "id": "GD2-04",
+        "name": "眼镜蛇效应/河内老鼠尾巴",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-05",
+        "name": "大明王朝·养寇自重（倭寇在则剿饷在）",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-06",
+        "name": "治乱灰产共生/猫鼠双簧保饭碗",
+        "layer": "base"
+      }
+    ],
+    "B48": [
+      {
+        "id": "GD2-07",
+        "name": "华盛顿纪念碑综合征",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-08",
+        "name": "设租寻租/要想富先设卡",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-09",
+        "name": "挟民生窗口自重/故意摆烂最显眼服务",
+        "layer": "base"
+      }
+    ],
+    "B49": [
+      {
+        "id": "D13",
+        "name": "请神容易送神难",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-10",
+        "name": "暹罗国王赐白象（White Elephant）",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-11",
+        "name": "皮洛士式胜利（惨胜如败）",
+        "layer": "base"
+      }
+    ],
+    "B50": [
+      {
+        "id": "GD2-13",
+        "name": "生于忧患",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-14",
+        "name": "鲶鱼效应",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-15",
+        "name": "红皇后假说/反脆弱免疫升级",
+        "layer": "base"
+      }
+    ],
+    "B51": [
+      {
+        "id": "GD2-16",
+        "name": "死于安乐（无敌国外患者国恒亡）",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-17",
+        "name": "25号宇宙（老鼠乌托邦行为沉沦）",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-18",
+        "name": "温水煮青蛙/目标慢滑坡",
+        "layer": "base"
+      }
+    ],
+    "B52": [
+      {
+        "id": "GD2-19",
+        "name": "柯达时刻/创新者窘境",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-20",
+        "name": "百万漕工衣食所系",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-21",
+        "name": "马屁股决定火箭宽度/QWERTY路径锁定",
+        "layer": "base"
+      }
+    ],
+    "B53": [
+      {
+        "id": "GD2-22",
+        "name": "马太效应（损不足以奉有余）",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-23",
+        "name": "旱的旱死，涝的涝死",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-24",
+        "name": "头部流量虹吸效应",
+        "layer": "base"
+      }
+    ],
+    "B54": [
+      {
+        "id": "GD2-25",
+        "name": "饮鸩止渴",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-26",
+        "name": "抱薪救火/扬汤止沸",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-27",
+        "name": "杀鸡取卵/烧钱断造血后路",
+        "layer": "base"
+      }
+    ],
+    "B55": [
+      {
+        "id": "GD2-28",
+        "name": "不可能三角（好、快、省三选二）",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-29",
+        "name": "既要马儿跑，又要马儿不吃草",
+        "layer": "base"
+      },
+      {
+        "id": "GD2-30",
+        "name": "鱼与熊掌不可兼得/甘蔗没有两头甜",
+        "layer": "base"
+      }
+    ],
+    "B56": [
+      {
+        "id": "GD4-01",
+        "name": "银行挤兑（默顿自我实现预言）",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-02",
+        "name": "抢盐囤纸恐慌（怕缺货抢成真缺货）",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-03",
+        "name": "罗森塔尔效应/俄狄浦斯预言自证",
+        "layer": "base"
+      }
+    ],
+    "B57": [
+      {
+        "id": "GD4-04",
+        "name": "扁鹊三兄弟（长兄治未病默默无闻）",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-05",
+        "name": "曲突徙薪无恩泽，焦头烂额为上客",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-06",
+        "name": "防疫悖论/运维零事故被裁",
+        "layer": "base"
+      }
+    ],
+    "B58": [
+      {
+        "id": "GD4-07",
+        "name": "烽火戏诸侯",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-08",
+        "name": "告警疲劳（弹窗麻木漏掉真故障）",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-09",
+        "name": "猫和老鼠·假炸弹鼠脱敏漏判",
+        "layer": "base"
+      }
+    ],
+    "B59": [
+      {
+        "id": "GD4-10",
+        "name": "皇帝的新衣",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-11",
+        "name": "房间里的大象",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-12",
+        "name": "偏好伪装/没人敢第一个停下鼓掌",
+        "layer": "base"
+      }
+    ],
+    "B60": [
+      {
+        "id": "GD4-13",
+        "name": "三个和尚没水吃",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-14",
+        "name": "滥竽充数（南郭先生）",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-15",
+        "name": "旁观者效应（看客围观无人报警）",
+        "layer": "base"
+      }
+    ],
+    "B61": [
+      {
+        "id": "GD4-16",
+        "name": "吃不到葡萄说葡萄酸",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-17",
+        "name": "阿Q精神胜利法",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-18",
+        "name": "认知失调合理化（1美元实验/受苦是福）",
+        "layer": "base"
+      }
+    ],
+    "B62": [
+      {
+        "id": "GD4-19",
+        "name": "来都来了（中式沉没成本咒语）",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-20",
+        "name": "协和客机谬误（沉没成本升级承诺）",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-21",
+        "name": "套牢死扛补仓/赌徒摊平执念",
+        "layer": "base"
+      }
+    ],
+    "B63": [
+      {
+        "id": "GD4-22",
+        "name": "天价标杆拉高行业价格带（价格锚定上移）",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-23",
+        "name": "鲁迅·拆屋顶与开天窗（极端开价锚定）",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-24",
+        "name": "镇店天价款诱饵（菜单折中锚定）",
+        "layer": "base"
+      }
+    ],
+    "B64": [
+      {
+        "id": "GD4-25",
+        "name": "鹬蚌相争，渔翁得利",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-26",
+        "name": "卞庄子刺虎",
+        "layer": "base"
+      },
+      {
+        "id": "GD4-27",
+        "name": "主赛道混战打烂信任，跨界平替坐收渔利",
+        "layer": "base"
+      }
+    ],
+    "B65": [
+      {
+        "id": "GD5-01",
+        "name": "是首相·切香肠战术瘫痪核按钮",
+        "layer": "base"
+      },
+      {
+        "id": "GD5-02",
+        "name": "蚕食鲸吞/得寸进尺微幅试探",
+        "layer": "base"
+      },
+      {
+        "id": "GD5-03",
+        "name": "滑坡试探/登门槛寸进术",
+        "layer": "base"
+      }
+    ],
+    "B66": [
+      {
+        "id": "GD5-04",
+        "name": "让子弹飞·两碗粉逼六子剖腹",
+        "layer": "base"
+      },
+      {
+        "id": "GD5-05",
+        "name": "卡夫卡式陷阱（否认就是心虚）",
+        "layer": "base"
+      },
+      {
+        "id": "GD5-06",
+        "name": "造谣一张嘴，辟谣跑断腿",
+        "layer": "base"
+      }
+    ],
+    "B67": [
+      {
+        "id": "GD5-07",
+        "name": "抛开事实不谈，难道你就没有一点错吗",
+        "layer": "base"
+      },
+      {
+        "id": "GD5-08",
+        "name": "莫特与贝利（进可暴论掠地，退守常识塔楼）",
+        "layer": "base"
+      },
+      {
+        "id": "GD5-09",
+        "name": "比烂逻辑/臭虫论（你怎么不说他）",
+        "layer": "base"
+      }
+    ],
+    "B68": [
+      {
+        "id": "GD5-10",
+        "name": "书同文，车同轨（标准化破除割裂摩擦）",
+        "layer": "base"
+      },
+      {
+        "id": "GD5-11",
+        "name": "梅特卡夫定律/互联互通网络效应",
+        "layer": "base"
+      },
+      {
+        "id": "GD5-12",
+        "name": "合则两利，斗则俱伤（将相和/互补结盟）",
+        "layer": "base"
+      }
+    ],
+    "B69": [
+      {
+        "id": "GD5-13",
+        "name": "田忌赛马（重排配对次序破局）",
+        "layer": "base"
+      },
+      {
+        "id": "GD5-14",
+        "name": "围魏救赵（攻其必救换维解围）",
+        "layer": "base"
+      },
+      {
+        "id": "GD5-15",
+        "name": "比较优势/错位生态位突围",
+        "layer": "base"
+      }
+    ],
+    "B70": [
+      {
+        "id": "GD5-16",
+        "name": "分粥制度（掌勺分粥者最后拿）",
+        "layer": "base"
+      },
+      {
+        "id": "GD5-17",
+        "name": "英国运囚船改按到港活人付费",
+        "layer": "base"
+      },
+      {
+        "id": "GD5-18",
+        "name": "有恒产者有恒心/权责利合一（大包干）",
+        "layer": "base"
+      }
+    ]
+  },
+  "derived_from_parent": {
+    "B8c": {
+      "via_parent": "B8",
+      "cards": [
+        {
+          "id": "B8-03",
+          "name": "狐假虎威",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "B8-01",
+          "name": "城门失火，殃及池鱼",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "B8-05",
+          "name": "替罪羊",
+          "layer": "base",
+          "via_parent": true
+        }
+      ]
+    },
+    "B8b": {
+      "via_parent": "B8",
+      "cards": [
+        {
+          "id": "B8-03",
+          "name": "狐假虎威",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "B8-01",
+          "name": "城门失火，殃及池鱼",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "B8-05",
+          "name": "替罪羊",
+          "layer": "base",
+          "via_parent": true
+        }
+      ]
+    },
+    "B4b": {
+      "via_parent": "B4",
+      "cards": [
+        {
+          "id": "D15",
+          "name": "指鹿为马",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "D14",
+          "name": "真假美猴王",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "L01",
+          "name": "指鼠为鸭",
+          "layer": "longtail",
+          "via_parent": true
+        }
+      ]
+    },
+    "B1b": {
+      "via_parent": "B1",
+      "cards": [
+        {
+          "id": "D02",
+          "name": "孙悟空毫毛分身",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "N33",
+          "name": "影分身之术",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "N14",
+          "name": "哪吒三头六臂",
+          "layer": "base",
+          "via_parent": true
+        }
+      ]
+    },
+    "B4a": {
+      "via_parent": "B4",
+      "cards": [
+        {
+          "id": "D15",
+          "name": "指鹿为马",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "D14",
+          "name": "真假美猴王",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "L01",
+          "name": "指鼠为鸭",
+          "layer": "longtail",
+          "via_parent": true
+        }
+      ]
+    },
+    "B8a": {
+      "via_parent": "B8",
+      "cards": [
+        {
+          "id": "B8-03",
+          "name": "狐假虎威",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "B8-01",
+          "name": "城门失火，殃及池鱼",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "B8-05",
+          "name": "替罪羊",
+          "layer": "base",
+          "via_parent": true
+        }
+      ]
+    },
+    "B3a": {
+      "via_parent": "B3",
+      "cards": [
+        {
+          "id": "D12",
+          "name": "叶公好龙",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "K01",
+          "name": "真香",
+          "layer": "longtail",
+          "via_parent": true
+        },
+        {
+          "id": "L03",
+          "name": "孔乙己文学·脱不下的长衫",
+          "layer": "longtail",
+          "via_parent": true
+        }
+      ]
+    },
+    "B3b": {
+      "via_parent": "B3",
+      "cards": [
+        {
+          "id": "D12",
+          "name": "叶公好龙",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "K01",
+          "name": "真香",
+          "layer": "longtail",
+          "via_parent": true
+        },
+        {
+          "id": "L03",
+          "name": "孔乙己文学·脱不下的长衫",
+          "layer": "longtail",
+          "via_parent": true
+        }
+      ]
+    },
+    "B1a": {
+      "via_parent": "B1",
+      "cards": [
+        {
+          "id": "D02",
+          "name": "孙悟空毫毛分身",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "N33",
+          "name": "影分身之术",
+          "layer": "base",
+          "via_parent": true
+        },
+        {
+          "id": "N14",
+          "name": "哪吒三头六臂",
+          "layer": "base",
+          "via_parent": true
+        }
+      ]
+    }
+  }
+}

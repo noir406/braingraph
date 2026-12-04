@@ -1,0 +1,270 @@
+{
+  "version": "card-facets-delta-v2.0",
+  "note": "卡级最小要素增量与多读法表：默认继承所在叶桥要素，显式记录方向对偶消歧及同一梗的多视角观测读法（L02 提灯定损、GD1-04 哈耶克的大手）。",
+  "cards": {
+    "D23": {
+      "bridge": "B7a",
+      "facets_delta": {
+        "direction": "工具→宿主"
+      },
+      "note": "养虎为患：被培育力量反噬宿主"
+    },
+    "L10": {
+      "bridge": "B7a",
+      "facets_delta": {
+        "direction": "工具→宿主"
+      },
+      "note": "养龙虾/养虾：引入自动化/Agent 越权反噬"
+    },
+    "N23": {
+      "bridge": "B7a",
+      "facets_delta": {
+        "direction": "工具→宿主"
+      },
+      "note": "姑息养奸：纵容隐患做大反噬"
+    },
+    "N50": {
+      "bridge": "B7a",
+      "facets_delta": {
+        "direction": "工具→宿主"
+      },
+      "note": "引狼入室：引入外部力量反噬主家"
+    },
+    "SP2-03": {
+      "bridge": "B7a",
+      "facets_delta": {
+        "direction": "工具→宿主"
+      },
+      "note": "机械猫失控拆家：强力外包越界反噬"
+    },
+    "N10": {
+      "bridge": "B7b",
+      "facets_delta": {
+        "direction": "宿主→工具"
+      },
+      "note": "兔死狗烹：目标达成后宿主清算功臣"
+    },
+    "N24": {
+      "bridge": "B7b",
+      "facets_delta": {
+        "direction": "宿主→工具"
+      },
+      "note": "卸磨杀驴：用完工具反手抛弃处理"
+    },
+    "SP2-04": {
+      "bridge": "B7b",
+      "facets_delta": {
+        "direction": "宿主→工具"
+      },
+      "note": "韩信叹狡兔死良狗烹：外患灭后清洗统帅"
+    },
+    "SP2-05": {
+      "bridge": "B7b",
+      "facets_delta": {
+        "direction": "宿主→工具"
+      },
+      "note": "宠粮涨价裁猫狗：降本周期淘汰老功臣"
+    },
+    "N13": {
+      "bridge": "B7c",
+      "facets_delta": {
+        "direction": "自设机关→自身"
+      },
+      "note": "请君入瓮：自设酷法原路落回设计者"
+    },
+    "N51": {
+      "bridge": "B7c",
+      "facets_delta": {
+        "direction": "自设机关→自身"
+      },
+      "note": "玩火自焚：玩弄危险手段反伤自身"
+    },
+    "SP2-06": {
+      "bridge": "B7c",
+      "facets_delta": {
+        "direction": "自设机关→自身"
+      },
+      "note": "商鞅作法自毙：亲立连坐法反困自身"
+    },
+    "SP2-07": {
+      "bridge": "B7c",
+      "facets_delta": {
+        "direction": "自设机关→自身"
+      },
+      "note": "挪球袋暗管反轰自身"
+    },
+    "ARM-01": {
+      "bridge": "B7d",
+      "facets_delta": {
+        "direction": "扩散→破垄断"
+      },
+      "note": "印刷术扩散瓦解教廷垄断"
+    },
+    "ARM-03": {
+      "bridge": "B7d",
+      "facets_delta": {
+        "direction": "扩散→破垄断"
+      },
+      "note": "廉价武器扩散改写武力垄断"
+    },
+    "ARM-04": {
+      "bridge": "B1b",
+      "facets_delta": {
+        "direction": "扩散→破垄断"
+      },
+      "note": "分布式制造令单点禁令失效"
+    },
+    "ARM-05": {
+      "bridge": "B7d",
+      "facets_delta": {
+        "direction": "扩散→破垄断"
+      },
+      "note": "廉价FPV无人机消解昂贵装甲垄断"
+    },
+    "D24": {
+      "bridge": "B40",
+      "facets_delta": {
+        "direction": "源头→多跳失真"
+      },
+      "note": "尾大不掉：层级与分支过长导致信息传递有损、中枢调度衰减（纵使上下无逆反亦转不动）"
+    },
+    "L02": {
+      "bridge": "B2a",
+      "readings": [
+        {
+          "reading_id": "L02-R1",
+          "focus": "程序借口/验收掠夺",
+          "bridge": "B24",
+          "facets_delta": {
+            "time": "当下",
+            "act": "命名覆盖",
+            "object": "规则/程序",
+            "direction": "名→实"
+          },
+          "irony_pair": "严谨逐寸验收 vs 借合规程序行敲诈之实",
+          "signals": [
+            "程序",
+            "验收",
+            "检查",
+            "规则",
+            "标准",
+            "合理化",
+            "借口",
+            "合规"
+          ]
+        },
+        {
+          "reading_id": "L02-R2",
+          "focus": "退场关门索赔",
+          "bridge": "B2a",
+          "facets_delta": {
+            "time": "跨期",
+            "act": "诱入敲竹杠",
+            "object": "结算定价/退场押金",
+            "direction": "低诱→高宰"
+          },
+          "irony_pair": "明码标价正常租住 vs 退租离场时天价暗标索赔",
+          "signals": [
+            "退租",
+            "押金",
+            "退场",
+            "结算",
+            "离开",
+            "刺客",
+            "宰客"
+          ]
+        },
+        {
+          "reading_id": "L02-R3",
+          "focus": "违建自爆回旋镖",
+          "bridge": "B18",
+          "facets_delta": {
+            "time": "事后",
+            "act": "结果反推",
+            "object": "结果性质",
+            "direction": "实→名"
+          },
+          "irony_pair": "拿放大镜挑租客瑕疵 vs 官方通报自家房屋本属违建",
+          "signals": [
+            "违建",
+            "通报",
+            "反噬",
+            "回旋镖",
+            "查处",
+            "搬起石头",
+            "事后"
+          ]
+        }
+      ]
+    },
+    "GD1-04": {
+      "bridge": "B41",
+      "readings": [
+        {
+          "reading_id": "GD1-04-R1",
+          "focus": "分布式价格负反馈刺破虚高泡沫",
+          "bridge": "B41",
+          "facets_delta": {
+            "time": "跨期",
+            "act": "分布式反馈出清",
+            "object": "价格/供需秩序",
+            "direction": "分散信号→全局均衡"
+          },
+          "irony_pair": "网红高溢价人为控盘 vs 用脚投票滞销破产强制拉回价值线",
+          "signals": [
+            "滞销",
+            "破产",
+            "价值线",
+            "泡沫",
+            "出清",
+            "供需",
+            "降价",
+            "买不起"
+          ]
+        },
+        {
+          "reading_id": "GD1-04-R2",
+          "focus": "反讽借“市场自然规律”为垄断掠夺或监管缺位洗地",
+          "bridge": "B4a3",
+          "facets_delta": {
+            "time": "当下",
+            "act": "命名覆盖",
+            "object": "负面实质/受损事实",
+            "direction": "名→实"
+          },
+          "irony_pair": "人为垄断哄抬与失职纵容 vs 甩锅给高大上的“市场无形大手”免责",
+          "signals": [
+            "洗地",
+            "免责",
+            "监管",
+            "黄牛",
+            "垄断",
+            "甩锅",
+            "自由市场",
+            "不管"
+          ]
+        },
+        {
+          "reading_id": "GD1-04-R3",
+          "focus": "把亚当·斯密看不见的手张冠李戴安到哈耶克头上的网梗漂移",
+          "bridge": "B10",
+          "facets_delta": {
+            "time": "当下",
+            "act": "语境漂移",
+            "object": "概念指称",
+            "direction": "*"
+          },
+          "irony_pair": "斯密《国富论》原典概念 vs 网络玩梗错配给哈耶克反成固定新词",
+          "signals": [
+            "亚当斯密",
+            "斯密",
+            "国富论",
+            "张冠李戴",
+            "误传",
+            "原意"
+          ]
+        }
+      ]
+    }
+  }
+}

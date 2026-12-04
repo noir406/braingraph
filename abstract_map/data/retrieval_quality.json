@@ -1,0 +1,63 @@
+{
+ "version": "1.0",
+ "date": "2026-11-04",
+ "note": "检索质量层开关/阈值（retriever.py 读取；缺文件时用代码默认值）",
+ "alias_expansion": {
+  "enabled": true,
+  "max_label_terms": 10,
+  "max_maps_to": 8,
+  "append_scene_hint": true,
+  "pattern_hints": true,
+  "expanded_channel_weight": 0.45,
+  "short_query_chars": 6,
+  "short_query_weight": 0.7
+ },
+ "lexical": {
+  "enabled": true,
+  "weight": 0.25,
+  "ngram": 2,
+  "min_term_len": 2
+ },
+ "status_weight": {
+  "active": 1.0,
+  "pending": 0.95,
+  "lexicon": 0.92,
+  "deprecated": 0.55
+ },
+ "deprecated": {
+  "mode": "signal",
+  "note": "signal=主结果保留但降权并标 status；hidden=主结果剔除只进 reactivate 层",
+  "main_keep": true
+ },
+ "card_bridge_closure": {
+  "enabled": true,
+  "from_top_cards": 6,
+  "max_closure": 4
+ },
+ "bridge_representatives": {
+  "enabled": true,
+  "max_rep_per_bridge": 2,
+  "bonus": 0.1
+ },
+ "relevance_gate": {
+  "enabled": true,
+  "delta": 4.0,
+  "min_keep": 3,
+  "min_abs_cos": 0.3,
+  "note": "标定见 audit_v1/_tune_gate.py；delta=4.0 时 dev hit3 9/9、holdout hit5 5/5（v1 基线 4/5）"
+ },
+ "sentinel_blacklist": [
+  "BOUND",
+  "BOUND_FIELD",
+  "bound",
+  "候选池"
+ ],
+ "bridge_output": {
+  "require_name_one_line": true,
+  "note": "桥列表只输出 bridge_names.json 中存在的桥；BOUND/候选池不出现在正式桥列表"
+ },
+ "idiom_filter": {
+  "enabled": true,
+  "note": "true=主结果与多跳预测代表卡屏蔽成语/俗语/古典原典词条卡，仅留现代梗、现实事件、影视ACG与学科机制卡"
+ }
+}

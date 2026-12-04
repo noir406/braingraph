@@ -1,0 +1,32 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8765,
+    "cors_origin": "*"
+  },
+  "llm": {
+    "provider": "deepseek",
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "api_key": "",
+    "temperature_collide": 0.75,
+    "temperature_hop": 0.65,
+    "max_tokens_collide": 2048,
+    "max_tokens_hop": 2048,
+    "timeout_sec": 60,
+    "extra_body": {}
+  },
+  "sandbox": {
+    "exclude_idioms_default": true,
+    "auto_load_bge_on_start": false,
+    "mascot_enabled": false,
+    "mascot_img": ""
+  },
+  "storage": {
+    "data_dir": "data",
+    "ledger_file": "ledger.jsonl",
+    "notes_file": "private_notes.json",
+    "chains_file": "annotated_chains.jsonl",
+    "custom_edges_file": "custom_edges.jsonl"
+  }
+}

@@ -1,0 +1,2574 @@
+{
+  "B1a": {
+    "text": "被定点清除的主体复制出大量不可区分副本，使打击失去唯一目标，本体被保护",
+    "members": [
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06",
+      "N14",
+      "N32",
+      "N33",
+      "LT2-06"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "复制/扩散",
+      "act": "复制扩散",
+      "object": "指称/名称",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "群体",
+      "polarity": "*",
+      "code": "CPY-UNK-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 10
+  },
+  "B1b": {
+    "text": "一源多副本多账号，封掉单点无效，治理失效或真假难辨",
+    "members": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N15",
+      "N34",
+      "N35",
+      "ARM-04"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "复制/扩散",
+      "act": "复制扩散",
+      "object": "治理/规则",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "制度",
+      "polarity": "*",
+      "code": "CPY-RUL-SPAN-INST"
+    },
+    "active": true,
+    "card_count": 8
+  },
+  "B2": {
+    "text": "先让渡利益或改变形式，接受方感知获益，实际总量不变或从未来消费回收",
+    "members": [
+      "D07",
+      "D08",
+      "D09",
+      "L02",
+      "L05",
+      "L07",
+      "N16",
+      "N36",
+      "N37",
+      "ST-X06"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "资源/利益",
+      "act": "先给后取",
+      "object": "利益",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "RES-BEN-SPAN-SELF"
+    },
+    "active": true,
+    "card_count": 10,
+    "container": true,
+    "subtypes": [
+      "B2a",
+      "B2b"
+    ]
+  },
+  "B3a": {
+    "text": "声称按规则/口头服从，实际行为违背承诺与规则（阳奉阴违、口是心非）；立场与行为不一致。",
+    "members": [
+      "D10",
+      "D12",
+      "L03",
+      "N17",
+      "N38",
+      "N39",
+      "K01",
+      "K02",
+      "K03",
+      "K04",
+      "K05",
+      "K06",
+      "DC-008",
+      "DC2-005",
+      "LT-03",
+      "LT-11",
+      "WY-01",
+      "ST-P1",
+      "ST-P2",
+      "ST-V6",
+      "ST-X03",
+      "ST-X12",
+      "ST-X15",
+      "SP2-01",
+      "SP2-02"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "立场/表演",
+      "act": "立场背离",
+      "object": "立场",
+      "time": "*",
+      "direction": "做→说",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "STN-STN-NONE-SELF"
+    },
+    "active": true,
+    "card_count": 25,
+    "container": true,
+    "subtypes": [
+      "B3a1",
+      "B3a2",
+      "B3a3",
+      "B3a4"
+    ]
+  },
+  "B3b": {
+    "text": "被拥立：只用于“群体主动把某人放到被关爱/被拥立的位置，并持续供养其中心性”——位置由他人给予，不是自我表演。",
+    "members": [
+      "D11",
+      "B3b1-01",
+      "B3b1-02",
+      "L06",
+      "L08",
+      "L09",
+      "N11",
+      "N18",
+      "N40",
+      "N41"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "立场/表演",
+      "act": "拥立",
+      "object": "身份",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "群体",
+      "polarity": "*",
+      "code": "STN-IDN-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 10,
+    "subtypes": [
+      "B3b1",
+      "B3b2",
+      "B3b3"
+    ],
+    "container": true
+  },
+  "B4a": {
+    "text": "名实重定义：用称谓、动词、委婉语、程序或标签/概念改写事实性质；medium/role 是 facet，不单独拆桥。",
+    "members": [
+      "D15",
+      "ST-X16",
+      "L01",
+      "N01",
+      "N02",
+      "N19",
+      "N42",
+      "N43",
+      "DC2-001",
+      "WY-02",
+      "CJ-01",
+      "ST-V5",
+      "ST-V7",
+      "ST-V8",
+      "ST-X09",
+      "ST-Q6",
+      "ST-Q7",
+      "ST-Q8",
+      "ST-AE1",
+      "WY-09",
+      "DC-009"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "定义/命名",
+      "act": "命名覆盖",
+      "object": "名实",
+      "time": "当下",
+      "direction": "名→实",
+      "agent": "权力方",
+      "polarity": "*",
+      "code": "DEF-MING-CUR-POW",
+      "medium": "称谓/动词/委婉语/程序/标签/概念",
+      "role": "叙述者/执行者/群体/体系"
+    },
+    "active": true,
+    "card_count": 21,
+    "subtypes": [
+      "B4a1",
+      "B4a2",
+      "B4a3",
+      "B4a4",
+      "B4a5"
+    ],
+    "container": true
+  },
+  "B4b": {
+    "text": "同一名字被大量副本使用导致指称失效，需要外部权威裁定",
+    "members": [
+      "D14",
+      "D16",
+      "D17",
+      "N03",
+      "N20",
+      "N44",
+      "N45",
+      "DC-007",
+      "DC-010",
+      "DC2-007",
+      "ST-B1",
+      "ST-B2"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "指称/符号",
+      "act": "符号换主",
+      "object": "指称",
+      "time": "*",
+      "direction": "*",
+      "agent": "群体",
+      "polarity": "*",
+      "code": "REF-REF-NONE-GRP"
+    },
+    "active": true,
+    "card_count": 12
+  },
+  "B5": {
+    "text": "少数源头产生大量同质复制，数量被误读为共识，源头不可辨",
+    "members": [
+      "D18",
+      "D19",
+      "L04",
+      "L11",
+      "N08",
+      "N09",
+      "N21",
+      "N46",
+      "N47",
+      "DC-003",
+      "DC2-006",
+      "LT-10",
+      "ST-X14"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "共识/认知",
+      "act": "数量→共识",
+      "object": "共识",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "群体",
+      "polarity": "*",
+      "code": "COG-CON-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 13
+  },
+  "B6": {
+    "text": "同一来源/同一批人在短时间内快速转向：先声讨后反转、从捧到踩，舆论同源速转、双向反噬。",
+    "members": [
+      "D20",
+      "D21",
+      "N04",
+      "N22",
+      "N48",
+      "N49",
+      "K08",
+      "K09",
+      "K10",
+      "LT-08"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "反噬/反转",
+      "act": "反转/转向",
+      "object": "舆论",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "群体",
+      "polarity": "*",
+      "code": "BCK-OPN-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 10
+  },
+  "B7": {
+    "text": "培育或引入某种力量并放大规模，超过可控后反噬主体",
+    "members": [
+      "D23",
+      "L10",
+      "N10",
+      "N13",
+      "N23",
+      "N24",
+      "N50",
+      "N51",
+      "ARM-01",
+      "ARM-03",
+      "ARM-05",
+      "SP2-03",
+      "SP2-04",
+      "SP2-05",
+      "SP2-06",
+      "SP2-07"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "反噬/反转",
+      "act": "反噬",
+      "object": "权力/力量",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "BCK-PWR-SPAN-SELF"
+    },
+    "active": true,
+    "card_count": 16,
+    "container": true,
+    "subtypes": [
+      "B7a",
+      "B7b",
+      "B7c",
+      "B7d"
+    ]
+  },
+  "B8a": {
+    "text": "借被代表者之名行动，代价归被代表者",
+    "members": [
+      "B8-03",
+      "B8-04",
+      "N07",
+      "N25",
+      "N52",
+      "N53",
+      "WY-05"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "依附/胁迫",
+      "act": "借名",
+      "object": "身份",
+      "time": "*",
+      "direction": "*",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "COE-IDN-NONE-SELF"
+    },
+    "active": true,
+    "card_count": 7
+  },
+  "B8b": {
+    "text": "个别人的恶行/事故外溢，无辜者被牵连、被限制、被指责，承担不属于自己的代价（无辜波及）。",
+    "members": [
+      "B8-01",
+      "B8-02",
+      "N05",
+      "N26",
+      "N30",
+      "N54",
+      "N55",
+      "DC-006"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "责任/归因",
+      "act": "波及",
+      "object": "无辜者",
+      "time": "*",
+      "direction": "*",
+      "agent": "*",
+      "polarity": "*",
+      "code": "ATR-INN-NONE-NONE"
+    },
+    "active": true,
+    "card_count": 8
+  },
+  "B8c": {
+    "text": "集体行为的责任被归因到单一主体头上",
+    "members": [
+      "B8-05",
+      "N01",
+      "N06",
+      "N27",
+      "N56",
+      "N57",
+      "DC2-002"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "责任/归因",
+      "act": "归因转移",
+      "object": "责任",
+      "time": "*",
+      "direction": "内→外",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "ATR-RSP-NONE-SELF"
+    },
+    "active": true,
+    "card_count": 7
+  },
+  "B9": {
+    "text": "口头许诺未来的收益或权益，而兑现条件不在许诺者控制内；承诺的价值在表态而非交付",
+    "members": [
+      "B9-01",
+      "B9-02",
+      "B9-03",
+      "B9-04",
+      "B9-05",
+      "B9-06",
+      "B9-07",
+      "B9-08",
+      "B9-09",
+      "DC2-004"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "承诺/兑现",
+      "act": "许诺脱钩",
+      "object": "承诺",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "PRM-PRM-SPAN-SELF"
+    },
+    "active": true,
+    "card_count": 10
+  },
+  "B16": {
+    "text": "代价/惩罚确定存在，但兑现时点被推后，且随时间加码（利息、复利、时机选择）",
+    "members": [
+      "B16-01",
+      "B16-02",
+      "B16-03"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "承诺/兑现",
+      "act": "延迟兑现",
+      "object": "代价",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "PRM-CST-SPAN-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B17": {
+    "text": "一个主体被另一个主体代表/顶替/借壳行动，载体与主体分离，责任归属模糊",
+    "members": [
+      "B17-01",
+      "B17-02",
+      "B17-03",
+      "SP2-08",
+      "SP2-09",
+      "SP2-10",
+      "SP2-11",
+      "SP2-12",
+      "SP2-13"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "依附/胁迫",
+      "act": "替代",
+      "object": "身份/责任",
+      "time": "*",
+      "direction": "*",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "COE-RSP-NONE-SELF"
+    },
+    "active": true,
+    "card_count": 9,
+    "container": true,
+    "subtypes": [
+      "B17a",
+      "B17b",
+      "B17c"
+    ]
+  },
+  "B18": {
+    "text": "事后定义：只用于“先有结果、后用结果重新定义先前行为/角色”，让结果反过来赋予原因合法性。",
+    "members": [
+      "L02",
+      "WY-08",
+      "B18-01",
+      "B18-02",
+      "B18-03",
+      "ST-V10",
+      "ST-V12"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "事后定性",
+      "act": "结果反推",
+      "object": "结果性质",
+      "time": "事后",
+      "direction": "实→名",
+      "agent": "权力方",
+      "polarity": "*",
+      "code": "POST-NAT-POST-POW"
+    },
+    "active": true,
+    "card_count": 7
+  },
+  "B1": {
+    "text": "一源多副本，打击/治理失去唯一目标（B1a 靶心消失 / B1b 治理失效）",
+    "members": [
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N14",
+      "N15",
+      "N32",
+      "N33",
+      "N34",
+      "N35",
+      "ARM-02",
+      "ARM-04",
+      "ARM-06",
+      "ARM-07"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "复制/扩散",
+      "act": "复制扩散",
+      "object": "符号/信息",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "群体",
+      "polarity": "*",
+      "code": "CPY-SYM-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 20,
+    "container": true
+  },
+  "B3": {
+    "text": "声称与实际背离（B3a），或被群体拥立成符号（B3b）",
+    "members": [
+      "D11",
+      "L06",
+      "L08",
+      "L09",
+      "N11",
+      "N18",
+      "N40",
+      "N41"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "立场/表演",
+      "act": "立场背离",
+      "object": "立场",
+      "time": "*",
+      "direction": "说→做",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "STN-STN-NONE-SELF"
+    },
+    "active": true,
+    "card_count": 8,
+    "container": true
+  },
+  "B4": {
+    "text": "权力重定义事实（B4a），或同名副本多到指称失效（B4b）",
+    "members": [
+      "D14",
+      "D15",
+      "D16",
+      "D17",
+      "L01",
+      "N01",
+      "N02",
+      "N03",
+      "N19",
+      "N20",
+      "N42",
+      "N43",
+      "N44",
+      "N45",
+      "K07",
+      "DC-001",
+      "DC-005",
+      "DC-007",
+      "DC-010",
+      "DC2-001",
+      "DC2-007",
+      "CJ-01",
+      "ST-AE1"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "定义/命名",
+      "act": "命名覆盖",
+      "object": "名实",
+      "time": "*",
+      "direction": "名→实",
+      "agent": "权力方",
+      "polarity": "*",
+      "code": "DEF-MING-NONE-POW"
+    },
+    "active": true,
+    "card_count": 23,
+    "container": true
+  },
+  "B8": {
+    "text": "借名行动（B8a）/ 无辜波及（B8b）/ 归因转移（B8c）",
+    "members": [
+      "B8-01",
+      "B8-02",
+      "B8-03",
+      "B8-04",
+      "B8-05",
+      "N01",
+      "N05",
+      "N06",
+      "N07",
+      "N25",
+      "N26",
+      "N27",
+      "N30",
+      "N52",
+      "N53",
+      "N54",
+      "N55",
+      "N56",
+      "N57",
+      "DC-006",
+      "DC2-002"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "责任/归因",
+      "act": "归因转移",
+      "object": "责任",
+      "time": "*",
+      "direction": "外→内",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "ATR-RSP-NONE-SELF"
+    },
+    "active": true,
+    "card_count": 21,
+    "container": true
+  },
+  "B10": {
+    "text": "语境漂移：只用于“引用被截取/误读/换境”这一动作——原话语片段脱离原语境后产生新义并被传播（不包含符号换主、标签化、形式空转）。",
+    "members": [
+      "B10-01",
+      "B10-02",
+      "B10-03",
+      "B10-04",
+      "B10-05",
+      "ST-X11"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "共识/认知",
+      "act": "语境移植",
+      "object": "符号",
+      "time": "*",
+      "direction": "*",
+      "agent": "群体",
+      "polarity": "*",
+      "code": "COG-UNK-NONE-GRP"
+    },
+    "active": true,
+    "card_count": 6
+  },
+  "B11": {
+    "text": "在依附中保持自主，或拒绝跪着获利",
+    "members": [
+      "DC-002",
+      "LT-02",
+      "WY-03",
+      "LT2-05",
+      "ST-V2",
+      "ST-V3"
+    ],
+    "level": "个体行动",
+    "facets": {
+      "act_family": "依附/胁迫",
+      "act": "依附",
+      "object": "自主",
+      "time": "*",
+      "direction": "*",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "COE-AUT-NONE-SELF"
+    },
+    "active": true,
+    "card_count": 6
+  },
+  "B12": {
+    "text": "用弱者姿态/道德/身份逼对方让步",
+    "members": [
+      "DC-004",
+      "DC2-008",
+      "LT-04",
+      "WY-06",
+      "SP2-14",
+      "SP2-15"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "依附/胁迫",
+      "act": "胁迫",
+      "object": "道德/身份",
+      "time": "*",
+      "direction": "*",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "COE-MOR-NONE-SELF"
+    },
+    "active": true,
+    "card_count": 6,
+    "container": true,
+    "subtypes": [
+      "B12a",
+      "B12b"
+    ]
+  },
+  "B13": {
+    "text": "行动取决于预期胜负，尘埃落定后站队",
+    "members": [
+      "DC-003",
+      "DC2-006",
+      "WY-10",
+      "LT2-07",
+      "ST-X07"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "共识/认知",
+      "act": "站队",
+      "object": "行动",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "群体",
+      "polarity": "*",
+      "code": "COG-ACT-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 5
+  },
+  "B14": {
+    "text": "制度成本被归因为个人问题",
+    "members": [
+      "DC-005",
+      "DC-006",
+      "LT-05",
+      "LT2-01",
+      "LT2-02",
+      "LT2-04",
+      "ST-V1",
+      "ST-X05"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "责任/归因",
+      "act": "归因",
+      "object": "制度成本",
+      "time": "*",
+      "direction": "*",
+      "agent": "制度",
+      "polarity": "*",
+      "code": "ATR-SYS-NONE-INST"
+    },
+    "active": true,
+    "card_count": 8
+  },
+  "B15": {
+    "text": "先让后果显形，再定性/行动",
+    "members": [
+      "DC-001",
+      "WY-04",
+      "WY-07"
+    ],
+    "level": "个体行动",
+    "facets": {
+      "act_family": "承诺/兑现",
+      "act": "延迟",
+      "object": "判断",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "PRM-JUD-SPAN-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B19": {
+    "text": "逆向淘汰：只用于“劣质/低成本者挤出优质者”——因成本或信息不对称导致劣币胜出、优质退出。",
+    "members": [
+      "ST-X1",
+      "ST-X2",
+      "ST-X3",
+      "ST-Q4",
+      "ST-Q5"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "资源/利益",
+      "act": "挤出",
+      "object": "质量",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "体系",
+      "polarity": "*",
+      "code": "RES-QAL-SPAN-SYS"
+    },
+    "active": true,
+    "card_count": 5
+  },
+  "B20": {
+    "text": "共享资源无产权、无协调：每个个体理性加码，成本共担，注意力/公共空间/内容生态被耗尽（公地悲剧）。",
+    "members": [
+      "LT-01",
+      "ST-G1",
+      "ST-G2",
+      "ST-G3"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "资源/利益",
+      "act": "过度占用",
+      "object": "共享资源",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "群体",
+      "polarity": "*",
+      "code": "RES-RES-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B21": {
+    "text": "只统计被筛选出来的成功样本：失败样本不可见，只看到返航飞机/爆款，忽略沉默的失败者，据此推断成功原因必错（幸存者偏差）。",
+    "members": [
+      "ST-S1",
+      "ST-S2",
+      "ST-S3",
+      "ST-V9"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "共识/认知",
+      "act": "样本筛选",
+      "object": "样本",
+      "time": "*",
+      "direction": "*",
+      "agent": "体系",
+      "polarity": "*",
+      "code": "COG-SMP-NONE-SYS"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B22": {
+    "text": "同模板批量换皮生产、流水线复制：复制品挤占原创曝光，产能反噬内容类型本身，观众审美疲劳（工业化量产）。",
+    "members": [
+      "ST-I1",
+      "ST-I2",
+      "ST-I3",
+      "ST-X01"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "复制/扩散",
+      "act": "批量复制",
+      "object": "原创/内容",
+      "time": "跨期",
+      "direction": "*",
+      "agent": "体系",
+      "polarity": "*",
+      "code": "CPY-CNT-SPAN-SYS"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B23": {
+    "text": "程序化话术：只用于“用模板回应替代实质答复”——面对具体追问时给出可复用的套话/模板，形式闭环但问题未解决。",
+    "members": [
+      "ST-Q1",
+      "ST-Q2",
+      "ST-Q3"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "共识/认知",
+      "act": "模板回应",
+      "object": "责任",
+      "time": "*",
+      "direction": "*",
+      "agent": "机构",
+      "polarity": "*",
+      "code": "COG-RSP-NONE-ORG"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B24": {
+    "text": "用规则/流程/程序把个体困境收束为合规结论：每个环节都合规、事却办不成（证明我妈是我妈、按章办事踢皮球、系统要求本人到场）。",
+    "members": [
+      "L02",
+      "ST-R1",
+      "ST-R2",
+      "ST-R3"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "定义/命名",
+      "act": "命名覆盖",
+      "object": "规则/程序",
+      "time": "当下",
+      "direction": "名→实",
+      "agent": "机构",
+      "polarity": "*",
+      "code": "DEF-RUL-CUR-ORG"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B25": {
+    "text": "制度/资格绑定使个体难以退出：考编上岸、学区房绑定、平台账号资产无法迁移，退出即失去基本资格。",
+    "members": [
+      "ST-D1",
+      "ST-D2",
+      "ST-D3"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "依附/胁迫",
+      "act": "依附",
+      "object": "资格/制度",
+      "time": "*",
+      "direction": "*",
+      "agent": "制度",
+      "polarity": "*",
+      "code": "COE-STA-NONE-INST"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B26": {
+    "text": "平台用推荐/分发/排序机制塑造用户可见世界：信息茧房、大数据杀熟、热搜买榜，用户把算法结果当成自主判断或共识。",
+    "members": [
+      "LT2-03",
+      "ST-A1",
+      "ST-A2",
+      "ARM-02",
+      "ARM-06",
+      "ARM-07"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "共识/认知",
+      "act": "样本筛选",
+      "object": "可见世界",
+      "time": "*",
+      "direction": "*",
+      "agent": "体系",
+      "polarity": "*",
+      "code": "COG-VIS-NONE-SYS"
+    },
+    "active": true,
+    "card_count": 6
+  },
+  "B27": {
+    "text": "稀缺定义价值：只用于“人为制造稀缺（限量/截止/错过成本）并把稀缺当作价值证明”。",
+    "members": [
+      "ST-W1",
+      "ST-W4",
+      "ST-W5"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "资源/利益",
+      "act": "制造稀缺",
+      "object": "价值/机会",
+      "time": "当下",
+      "direction": "*",
+      "agent": "平台/商家",
+      "polarity": "*",
+      "code": "RES-UNK-CUR-UNK"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B28": {
+    "text": "规则隐藏/概率黑箱：抽卡概率、保底、综合概率披着公开外衣但不可验证。",
+    "members": [
+      "ST-W2",
+      "ST-W6",
+      "ST-W10"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "定义/命名",
+      "act": "规则隐藏",
+      "object": "概率/规则",
+      "time": "*",
+      "direction": "名→实",
+      "agent": "平台/机构",
+      "polarity": "*",
+      "code": "DEF-UNK-NONE-UNK"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B29": {
+    "text": "表演性失控：发疯文学、网上发疯式维权、闹大才解决。",
+    "members": [
+      "ST-W3",
+      "ST-W7",
+      "ST-W8",
+      "ST-W9"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "立场/表演",
+      "act": "表演失控",
+      "object": "沟通/关系",
+      "time": "*",
+      "direction": "*",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "STN-UNK-NONE-SELF"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B30": {
+    "text": "符号易主：只用于“符号/梗/作品的归属或解释权被另一方接管改义”，原使用者仍沿用旧名。",
+    "members": [
+      "LT-06",
+      "ST-V11",
+      "ST-Z1",
+      "ST-Z2",
+      "ST-Z3"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "指称/符号",
+      "act": "符号换主",
+      "object": "符号/信息",
+      "time": "当下",
+      "direction": "*",
+      "agent": "平台/机构",
+      "polarity": "*",
+      "code": "SYM-SYM-CUR-ORG-NONE"
+    },
+    "active": true,
+    "card_count": 5
+  },
+  "B31": {
+    "text": "形式空转：只用于“形式完整、意义被抽空”的沟通/表达——回复、句子、动作都在，但不承载实际信息。",
+    "members": [
+      "LT-09",
+      "LT-12",
+      "LT2-08",
+      "ST-V4",
+      "ST-X10",
+      "SP2-16",
+      "SP2-17"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "指称/符号",
+      "act": "形式空转",
+      "object": "沟通/形式",
+      "time": "当下",
+      "direction": "*",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "SYM-FRM-CUR-SELF-NONE"
+    },
+    "active": true,
+    "card_count": 7,
+    "container": true,
+    "subtypes": [
+      "B31a",
+      "B31b"
+    ]
+  },
+  "B32": {
+    "text": "资源从接收方反向回流支付方（补偿/返利/让利），以实际让渡换取信任、责任或合法性。",
+    "members": [
+      "L07",
+      "ST-AA1",
+      "ST-AA2",
+      "ST-AA3"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "资源/利益",
+      "act": "逆向回馈",
+      "object": "资金/资源/信任",
+      "time": "当下/事后",
+      "direction": "反向流动",
+      "agent": "资本/平台/机构",
+      "polarity": "*"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B33": {
+    "text": "付酬换取责任承担：报酬与责任对等则责任卷入，报酬显著低于岗位应得则责任撤离。",
+    "members": [
+      "ST-AB1",
+      "ST-AB2",
+      "ST-AB3"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "劳动/契约",
+      "act": "报酬-责任交换",
+      "object": "报酬/责任",
+      "time": "持续",
+      "direction": "双向",
+      "agent": "资本/雇主↔劳动者",
+      "polarity": "*"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B34": {
+    "text": "劳动者主动收回或降低责任承担（消极、质量下降、去责），作为对低报酬/低保障的结构性回应。",
+    "members": [
+      "ST-AC1",
+      "ST-AC2",
+      "ST-AC3"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "责任/归因",
+      "act": "责任撤离",
+      "object": "责任",
+      "time": "当下/事后",
+      "direction": "撤出",
+      "agent": "劳动者/执行者",
+      "polarity": "负向"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B35": {
+    "text": "标签化：只用于把某个群体或身份用类型/等级标签压缩成可比较、可嘲弄的类别（个人特质、单次行为不算）。",
+    "members": [
+      "K07",
+      "LT-07",
+      "ST-X02",
+      "ST-X04",
+      "ST-X08",
+      "ST-X13",
+      "ST-AD1",
+      "ST-AD4",
+      "ST-AD5"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "定义/命名",
+      "act": "标签化定义",
+      "object": "群体/身份",
+      "time": "当下",
+      "direction": "名→实",
+      "agent": "群体/体系",
+      "polarity": "负向"
+    },
+    "active": true,
+    "card_count": 9
+  },
+  "B36": {
+    "text": "身份倒错：只用于高地位符号与低身份并置、或高位城市被低位/异域名命名，形成身份/地位错配（单纯身份困惑/个人自嘲不算）。",
+    "members": [
+      "ST-AD1",
+      "ST-AD2",
+      "ST-AD3"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "立场/表演",
+      "act": "身份地位倒置",
+      "object": "身份/地位",
+      "time": "当下",
+      "direction": "高→低/双向",
+      "agent": "当事人/群体/外部",
+      "polarity": "*"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B37": {
+    "text": "收益内化、代价外化：收益/上行归当事人，代价/下行转给购房者、供应商、员工、公众；法律形式可能完全合规。",
+    "members": [
+      "B37-01",
+      "B37-02",
+      "B37-03",
+      "B37-04",
+      "B37-05",
+      "B37-06"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "分配/转嫁",
+      "act": "收益私有化、代价外化",
+      "object": "代价",
+      "time": "*",
+      "direction": "内→外",
+      "agent": "当事人/平台",
+      "polarity": "*",
+      "code": "ATR-EXT-NONE-SELF"
+    },
+    "active": true,
+    "card_count": 6,
+    "container": true
+  },
+  "B37a": {
+    "text": "主体风险转嫁：主体保留收益与分红，把交付、债务、供应商与员工代价转给外部。",
+    "members": [
+      "B37-01",
+      "B37-03",
+      "B37-05"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "分配/转嫁",
+      "act": "风险转嫁",
+      "object": "交付/债务",
+      "time": "*",
+      "direction": "内→外",
+      "agent": "主体",
+      "polarity": "*",
+      "code": "ATR-EXT-NONE-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B37b": {
+    "text": "平台成本外化：平台用规则/合同/算法把骑手成本、商家毛利、交通安全等代价转给骑手、商家、公众，平台保留抽租与数据收益。",
+    "members": [
+      "B37-02",
+      "B37-04",
+      "B37-06"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "分配/转嫁",
+      "act": "成本外化",
+      "object": "劳动/流量成本",
+      "time": "*",
+      "direction": "内→外",
+      "agent": "平台",
+      "polarity": "*",
+      "code": "ATR-EXT-NONE-GRP"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B38": {
+    "text": "借新还旧、自指融资：新流入资金用于支付旧债/旧承诺，规模依赖滚动，没有外部价值创造；十个锅九个盖。",
+    "members": [
+      "B38-01",
+      "B38-02",
+      "B38-03"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "融资/循环",
+      "act": "借新还旧",
+      "object": "现金流",
+      "time": "*",
+      "direction": "自指",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "FIN-CYC-NONE-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B3b1": {
+    "text": "权力拥立：部下/群体把某人推到权力位置，形式上被迫，实质完成权力转移。",
+    "members": [
+      "D11",
+      "B3b1-01",
+      "B3b1-02"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "立场/表演",
+      "act": "权力拥立",
+      "object": "权力",
+      "time": "跨期",
+      "direction": "群体→个人",
+      "agent": "部下/群体",
+      "polarity": "*",
+      "code": "STN-PWR-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B3b2": {
+    "text": "品牌拟人化：品牌/产品被当成人来对待、赋予人格与中心性；被爱/被供养是 stance，不是桥名。",
+    "members": [
+      "L06",
+      "L08",
+      "L09"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "立场/表演",
+      "act": "拟人被爱",
+      "object": "品牌/产品",
+      "time": "跨期",
+      "direction": "群体→对象",
+      "agent": "用户/消费者",
+      "polarity": "*",
+      "code": "STN-BRD-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B3b3": {
+    "text": "偶像被捧高：粉丝/围观者把偶像/人设捧上高位，期待超过实际；捧杀/跌落是 outcome，不是桥名。",
+    "members": [
+      "N11",
+      "N18",
+      "N40",
+      "N41"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "立场/表演",
+      "act": "捧上神坛",
+      "object": "偶像/人设",
+      "time": "跨期",
+      "direction": "群体→个人",
+      "agent": "粉丝/围观者",
+      "polarity": "*",
+      "code": "STN-IDL-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B4a1": {
+    "text": "强制定义：权力方把 X 说成 Y，要求对方接受或自证；名覆盖实。",
+    "members": [
+      "D15",
+      "L01",
+      "N42",
+      "N43",
+      "WY-09"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "定义/命名",
+      "act": "强制定义",
+      "object": "事实/名实",
+      "time": "当下",
+      "direction": "名→实",
+      "agent": "权力方",
+      "polarity": "*",
+      "code": "DEF-MING-CUR-POW"
+    },
+    "active": true,
+    "card_count": 5
+  },
+  "B4a2": {
+    "text": "名分与罪名：用模糊罪名、双重尺度或概念拆分，让名分与惩罚随权力变化。",
+    "members": [
+      "ST-X16",
+      "N01",
+      "N02",
+      "N19"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "定义/命名",
+      "act": "名分/罪名",
+      "object": "罪名/名分",
+      "time": "当下",
+      "direction": "名→实",
+      "agent": "权力方",
+      "polarity": "*",
+      "code": "DEF-MING-CUR-POW2"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B4a3": {
+    "text": "委婉包装/负向美化：用体面、理性、美德或褒贬修辞重新命名削减、压榨、降级或草台实质，以降低阻力或自我合理化。",
+    "members": [
+      "DC2-001",
+      "CJ-01",
+      "ST-V5",
+      "ST-V7",
+      "ST-X09",
+      "ST-Q6",
+      "DC-009"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "定义/命名",
+      "act": "命名覆盖",
+      "object": "负面实质/受损事实",
+      "time": "当下",
+      "direction": "名→实",
+      "agent": "叙述者/机构/个体",
+      "polarity": "*",
+      "code": "DEF-EUPH-CUR-NAR"
+    },
+    "active": true,
+    "card_count": 7
+  },
+  "B4a4": {
+    "text": "关系指标化/交易重编码：把原本非功利的情感、陪伴或亲密关系改写成成本核算、功能模块或KPI考核语言。",
+    "members": [
+      "ST-V8",
+      "ST-Q7",
+      "ST-Q8"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "定义/命名",
+      "act": "命名覆盖",
+      "object": "情感/人际关系",
+      "time": "当下",
+      "direction": "名→实",
+      "agent": "个体/群体",
+      "polarity": "*",
+      "code": "DEF-METR-CUR-IND"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B4a5": {
+    "text": "双层编码/狗哨隐语：字面使用日常无害合规措辞保留免责空间，特定受众或执行者凭默契精准解码出越界指令、威胁或排他信号。",
+    "members": [
+      "DC-008",
+      "WY-02",
+      "ST-AE1"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "定义/命名",
+      "act": "暗语传讯",
+      "object": "双层受众/隐秘指令",
+      "time": "当下",
+      "direction": "名→实",
+      "agent": "发言人/上位者",
+      "polarity": "*",
+      "code": "DEF-DOGW-CUR-SPK"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B39": {
+    "text": "内部渗透/内鬼熔断：防线未败于外部强攻，而因阵营内部混入卧底、内鬼泄密或自己人反水导致信任崩塌、行动紧急叫停。",
+    "members": [
+      "ST-AF1",
+      "ST-AF2",
+      "ST-AF3"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "责任/归因",
+      "act": "内部泄密",
+      "object": "阵营防线/保密行动",
+      "time": "当下",
+      "direction": "内→外",
+      "agent": "内部成员/卧底",
+      "polarity": "负向",
+      "code": "RSP-LEAK-CUR-INS"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "BOUND": {
+    "text": "多据点备份降低风险；或无法复制分身",
+    "members": [
+      "D22",
+      "N12",
+      "N28",
+      "N29",
+      "N58",
+      "N59",
+      "DC-004",
+      "DC2-003"
+    ],
+    "level": "关系互动",
+    "active": true,
+    "card_count": 8
+  },
+  "B3a1": {
+    "text": "阳奉阴违/口头合规暗违：口头高调宣称拥护规则或自居公义领袖，执行层暗中变通架空或把利益装进私囊。",
+    "members": [
+      "D10",
+      "N38",
+      "DC-002",
+      "DC2-005",
+      "DC2-008",
+      "WY-01",
+      "ST-P1",
+      "ST-P2"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "立场/表演",
+      "act": "阳奉阴违",
+      "object": "规则/公义承诺",
+      "time": "当下",
+      "direction": "做→说",
+      "agent": "执行者/自居者",
+      "polarity": "负向",
+      "code": "STN-FEIGN-CUR-EXEC"
+    },
+    "active": true,
+    "card_count": 8
+  },
+  "B3a2": {
+    "text": "真香打脸/立Flag回旋镖：先高调放狠话抵制、立誓或叶公好龙，遇现实诱惑或真货降临时光速自我推翻。",
+    "members": [
+      "D12",
+      "D13",
+      "K01",
+      "K02",
+      "K03",
+      "K04",
+      "K05",
+      "K06",
+      "SP2-01",
+      "SP2-02"
+    ],
+    "level": "个体行动",
+    "facets": {
+      "act_family": "立场/表演",
+      "act": "态度自反",
+      "object": "事前誓言/姿态",
+      "time": "跨期",
+      "direction": "做→说",
+      "agent": "当事人",
+      "polarity": "*",
+      "code": "STN-FLIP-SPAN-SELF"
+    },
+    "active": true,
+    "card_count": 10
+  },
+  "B3a3": {
+    "text": "笑里藏刀/温情杀局：以礼貌客套、关怀询问或友好邀约作表层掩护，在同一交互里推进排挤或加害。",
+    "members": [
+      "N17",
+      "N39",
+      "DC-008",
+      "ST-X12"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "立场/表演",
+      "act": "温情掩护加害",
+      "object": "交互信任",
+      "time": "当下",
+      "direction": "名→实",
+      "agent": "施害者",
+      "polarity": "负向",
+      "code": "STN-DAGGER-CUR-SELF"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B3a4": {
+    "text": "欲扬先抑/姿态人设表演：借自贬抱怨暗晒优越（凡尔赛），或被体面身段/松弛人设捆绑而与真实处境脱节。",
+    "members": [
+      "L03",
+      "LT-03",
+      "LT-11",
+      "ST-V6",
+      "ST-X03",
+      "ST-X15"
+    ],
+    "level": "个体行动",
+    "facets": {
+      "act_family": "立场/表演",
+      "act": "人设反差表演",
+      "object": "身份/优越感",
+      "time": "当下",
+      "direction": "名→实",
+      "agent": "个体",
+      "polarity": "*",
+      "code": "STN-POSE-CUR-SELF"
+    },
+    "active": true,
+    "card_count": 6
+  },
+  "B7a": {
+    "text": "养虎失控/代理噬主：宿主主动培育、纵容或引入强力外部代理与自动化工具，其坐大越界后反噬宿主。",
+    "members": [
+      "D23",
+      "D24",
+      "L10",
+      "N23",
+      "N50",
+      "SP2-03"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "反噬/反转",
+      "act": "代理噬主",
+      "object": "宿主控制权",
+      "time": "跨期",
+      "direction": "工具→宿主",
+      "agent": "被扶持代理/工具",
+      "polarity": "负向",
+      "code": "BCK-TIGER-SPAN-TOOL"
+    },
+    "active": true,
+    "card_count": 6
+  },
+  "B7b": {
+    "text": "鸟尽弓藏/卸磨杀驴：攻坚期重用倚仗功臣或工具，外部威胁消除或降本周期到来后主家违约将其清洗抛弃。",
+    "members": [
+      "N10",
+      "N24",
+      "SP2-04",
+      "SP2-05"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "反噬/反转",
+      "act": "功成弃杀",
+      "object": "功臣/过渡工具",
+      "time": "事后",
+      "direction": "宿主→工具",
+      "agent": "宿主/主家",
+      "polarity": "负向",
+      "code": "BCK-PURGE-POST-HOST"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B7c": {
+    "text": "请君入瓮/作法自毙：设局者亲手制定的严苛规则、后门暗管或危险手段，最终原路落回设计者自身头上。",
+    "members": [
+      "N13",
+      "N51",
+      "SP2-06",
+      "SP2-07"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "反噬/反转",
+      "act": "同器自缚",
+      "object": "自设规则/机关",
+      "time": "跨期",
+      "direction": "自设机关→自身",
+      "agent": "设局者",
+      "polarity": "负向",
+      "code": "BCK-URN-SPAN-SELF"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B7d": {
+    "text": "技术平权/扩散破垄断：廉价、低门槛可复制工具向基层扩散，瓦解原本由中心强权独占的武力或话语垄断。",
+    "members": [
+      "ARM-01",
+      "ARM-03",
+      "ARM-04",
+      "ARM-05"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "反噬/反转",
+      "act": "低成本平权",
+      "object": "中心化垄断权",
+      "time": "跨期",
+      "direction": "扩散→破垄断",
+      "agent": "分布式个体",
+      "polarity": "*",
+      "code": "BCK-DIFF-SPAN-DIST"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B17a": {
+    "text": "伪证栽赃/移赃嫁祸：肇事者或设局者将赃物、伪证暗塞给目标，诱导第三方强权按表面铁证清除无辜者。",
+    "members": [
+      "SP2-08",
+      "SP2-09",
+      "SP2-10"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "依附/胁迫",
+      "act": "移赃栽赃",
+      "object": "罪证/追责靶向",
+      "time": "当下",
+      "direction": "己罪→彼身",
+      "agent": "设局者",
+      "polarity": "负向",
+      "code": "COE-FRAME-CUR-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B17b": {
+    "text": "借壳代演/双簧充门面：前台摆放挂名替身、数字空壳或新招牌出镜揽誉，后台由隐身主体操控或延续旧结构。",
+    "members": [
+      "B17-03",
+      "SP2-11",
+      "B17-02"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "依附/胁迫",
+      "act": "前台代演",
+      "object": "门面身份/壳资源",
+      "time": "*",
+      "direction": "幕后→前台",
+      "agent": "幕后操盘方",
+      "polarity": "*",
+      "code": "COE-FRONT-WILD-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B17c": {
+    "text": "诱敌盲打/替身挡刀：推出顶替者代受灾祸，或悄然把强权第三方换入敌方盲打靶位借力反制攻击者。",
+    "members": [
+      "B17-01",
+      "SP2-12",
+      "SP2-13"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "依附/胁迫",
+      "act": "换位挡刀",
+      "object": "打击焦点/灾祸",
+      "time": "当下",
+      "direction": "火力转嫁",
+      "agent": "设局方",
+      "polarity": "*",
+      "code": "COE-DECOY-CUR-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B12a": {
+    "text": "装弱卖惨/失控碰瓷索取：主动伪装无能为力、病弱弃婴或发疯崩溃姿态，绑架同情心或用失控感逼对方让步。",
+    "members": [
+      "LT-04",
+      "WY-06",
+      "SP2-14"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "依附/胁迫",
+      "act": "示弱胁迫",
+      "object": "同情心/豁免权",
+      "time": "当下",
+      "direction": "弱姿→强索",
+      "agent": "示弱方",
+      "polarity": "负向",
+      "code": "COE-WEAK-CUR-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B12b": {
+    "text": "投鼠忌器/借软肋反向拿捏：利用好人讲道义、体面人重面子或执行者零容忍KPI软肋，反向捆住强者手脚。",
+    "members": [
+      "DC-004",
+      "DC2-008",
+      "SP2-15"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "依附/胁迫",
+      "act": "软肋拿捏",
+      "object": "道德/体面/考核软肋",
+      "time": "当下",
+      "direction": "持器→制强",
+      "agent": "博弈方",
+      "polarity": "负向",
+      "code": "COE-SHIELD-CUR-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B31a": {
+    "text": "废话敷衍/沟通语义抽空：保留完整语法回复或已读动作，但故意抽空实质信息量或答非所问以消解沟通压力。",
+    "members": [
+      "LT-09",
+      "LT-12",
+      "ST-V4",
+      "ST-X10"
+    ],
+    "level": "个体行动",
+    "facets": {
+      "act_family": "指称/符号",
+      "act": "语义抽空",
+      "object": "话语沟通",
+      "time": "当下",
+      "direction": "*",
+      "agent": "回复者",
+      "polarity": "*",
+      "code": "SYM-EMPTY-CUR-SELF"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B31b": {
+    "text": "刷漆迎检/留痕台账空转：为应付僵化抽检或痕迹主义考核，用拍照台账、表面涂装或空转仪式替代解决实际问题。",
+    "members": [
+      "LT2-08",
+      "SP2-16",
+      "SP2-17"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "指称/符号",
+      "act": "留痕替实",
+      "object": "考核指标/治理实绩",
+      "time": "当下",
+      "direction": "名→实",
+      "agent": "执行机构/个体",
+      "polarity": "负向",
+      "code": "SYM-POTEM-CUR-ORG"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B2a": {
+    "text": "刺客宰客/低槛诱入高索赔：前期隐瞒真实高价或凭低门槛诱使对方发生沉没绑定，在结账交割或退场时祭出暗标重锤宰割。",
+    "members": [
+      "L02",
+      "L05",
+      "N16",
+      "N37"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "资源/利益",
+      "act": "诱入敲竹杠",
+      "object": "结算定价/退场押金",
+      "time": "跨期",
+      "direction": "低诱→高宰",
+      "agent": "交易设局方",
+      "polarity": "负向",
+      "code": "RES-HOLDUP-SPAN-SELF"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B2b": {
+    "text": "朝三暮四/切分幻觉与先予后取：调整给付次序或形式让接受方误以为占了便宜，实则总量未变或从后续规则与消费中全额收回。",
+    "members": [
+      "D07",
+      "D08",
+      "D09",
+      "L07",
+      "N36",
+      "ST-X06"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "资源/利益",
+      "act": "先给后取",
+      "object": "利益总量/切分感知",
+      "time": "跨期",
+      "direction": "予名→取实",
+      "agent": "规则制定方",
+      "polarity": "*",
+      "code": "RES-ILLUS-SPAN-SELF"
+    },
+    "active": true,
+    "card_count": 6
+  },
+  "B40": {
+    "text": "信息传递有损/科层衰减：指令或事实经多级科层与链式转述按指数率衰减变形，纵使上下无逆反亦导致末端失真与尾大不掉。",
+    "members": [
+      "D24",
+      "N21",
+      "N46",
+      "LT2-06",
+      "GD1-01",
+      "GD1-02",
+      "GD1-03"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "信息/信号",
+      "act": "多级传递衰减",
+      "object": "指令/原始信息",
+      "time": "跨期",
+      "direction": "源头→多跳失真",
+      "agent": "多级信道/科层链",
+      "polarity": "负向",
+      "code": "INF-LOSSY-SPAN-CHAN"
+    },
+    "active": true,
+    "card_count": 7
+  },
+  "B41": {
+    "text": "自发秩序/价格出清：无需中央全知指令，分散供需与价格负反馈自发协调资源并刺破虚高泡沫（反讽时指甩锅市场免责）。",
+    "members": [
+      "GD1-04",
+      "GD1-05",
+      "GD1-06"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "信息/信号",
+      "act": "分布式反馈出清",
+      "object": "价格/供需秩序",
+      "time": "跨期",
+      "direction": "分散信号→全局均衡",
+      "agent": "分布式市场主体",
+      "polarity": "*",
+      "code": "INF-HAYEK-SPAN-MKT"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B42": {
+    "text": "教条越界/纸上谈兵：迷信静态书本公式、尺码图纸或顶层极简指标，强行套用于高摩擦动态现场而惨败。",
+    "members": [
+      "GD1-07",
+      "GD1-08",
+      "GD1-09"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "信息/信号",
+      "act": "教条套用",
+      "object": "复杂博弈现场",
+      "time": "当下",
+      "direction": "静态图纸→动态现实",
+      "agent": "教条决策者",
+      "polarity": "负向",
+      "code": "INF-DOGMA-CUR-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B43": {
+    "text": "昂贵信号/徙木立信：主动先行承担骗子伪造不起的真金白银成本或自断退路，击穿信息不对称建立绝对可信度。",
+    "members": [
+      "GD1-10",
+      "GD1-11",
+      "GD1-12"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "信息/信号",
+      "act": "高成本自证",
+      "object": "承诺可信度",
+      "time": "当下",
+      "direction": "烧成本→立信任",
+      "agent": "信号发送方",
+      "polarity": "正向",
+      "code": "INF-SIGNAL-CUR-SEND"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B44": {
+    "text": "机制甄别/试金石分流：无信息优势方主动设计差异化成本或痛感菜单，迫使隐藏真实类型的对象自选分流自曝底牌。",
+    "members": [
+      "GD1-13",
+      "GD1-14",
+      "GD1-15"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "信息/信号",
+      "act": "设槛甄别",
+      "object": "隐藏真实类型",
+      "time": "当下",
+      "direction": "规则菜单→自选显形",
+      "agent": "机制设计方",
+      "polarity": "*",
+      "code": "INF-SCREEN-CUR-DSGN"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B45": {
+    "text": "信息洪流藏针/噪音淹没：不隐瞒封禁核心信息，反而100%形式公开并倾倒海量冗余废纸或八卦噪音，耗尽对手检索与注意力带宽。",
+    "members": [
+      "GD1-16",
+      "GD1-17",
+      "GD1-18"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "信息/信号",
+      "act": "冗余淹没",
+      "object": "检索算力/注意力",
+      "time": "当下",
+      "direction": "海量噪音→淹没真凭",
+      "agent": "控场方",
+      "polarity": "负向",
+      "code": "INF-FLOOD-CUR-CTRL"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B46": {
+    "text": "道德风险/刚兑飙车：外部救市兜底或安全防护消除了下行惩罚，诱发当事人在事前加倍鲁莽冒险与软预算扩张。",
+    "members": [
+      "GD2-01",
+      "GD2-02",
+      "GD2-03"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "契约/激励",
+      "act": "恃兜底冒进",
+      "object": "下行风险纪律",
+      "time": "跨期",
+      "direction": "兜底承诺→激进冒险",
+      "agent": "被兜底方",
+      "polarity": "负向",
+      "code": "INC-MORAL-SPAN-AGNT"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B47": {
+    "text": "眼镜蛇效应/养寇自重：按治乱除害数量发赏或拨款，反诱发执行方人工繁育祸患、与灰产乱源共生以保预算与抽成。",
+    "members": [
+      "GD2-04",
+      "GD2-05",
+      "GD2-06"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "契约/激励",
+      "act": "逆向养患",
+      "object": "问题源/编制预算",
+      "time": "跨期",
+      "direction": "除害激励→人为造害",
+      "agent": "寻赏者/治乱机构",
+      "polarity": "负向",
+      "code": "INC-COBRA-SPAN-AGNT"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B48": {
+    "text": "华盛顿纪念碑/设卡寻租：遇精简改革故意保冗员而专砍最痛民生刚需逼停裁撤，或在必经通道人为设卡收买路钱。",
+    "members": [
+      "GD2-07",
+      "GD2-08",
+      "GD2-09"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "契约/激励",
+      "act": "砍痛点/设卡寻租",
+      "object": "刚需通道/过路租金",
+      "time": "当下",
+      "direction": "制造痛感→逼退改革",
+      "agent": "垄断官僚/平台节点",
+      "polarity": "负向",
+      "code": "INC-MONUM-CUR-BURE"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B49": {
+    "text": "赢家诅咒/白象包袱：费尽心机竞拍或获赐的名义战利品与排面资产，因养护与退出成本远超收益，反把赢家拖入泥潭。",
+    "members": [
+      "D13",
+      "GD2-10",
+      "GD2-11",
+      "GD2-12"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "资源/利益",
+      "act": "获赐负资产",
+      "object": "高维护包袱标的",
+      "time": "跨期",
+      "direction": "名义得胜→实质拖垮",
+      "agent": "中标者/受赐方",
+      "polarity": "负向",
+      "code": "RES-WHITE-SPAN-WINR"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B50": {
+    "text": "高压淬火/鲶鱼反脆弱：适度外部天敌、竞争冲击与生存危机打破内部惰性，激活系统负反馈调节与超量进化。",
+    "members": [
+      "GD2-13",
+      "GD2-14",
+      "GD2-15"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "系统/演化",
+      "act": "高压激活进化",
+      "object": "系统韧性/竞争力",
+      "time": "跨期",
+      "direction": "外部压力→内部进化",
+      "agent": "演化系统/共同体",
+      "polarity": "正向",
+      "code": "SYS-ANTIF-SPAN-ECO"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B51": {
+    "text": "温室退化/死于安乐：外部天敌与负反馈彻底消失或危险以慢变量腐蚀，使共同体在绝对安逸中警觉丧失、内耗沉沦而自亡。",
+    "members": [
+      "N48",
+      "GD2-16",
+      "GD2-17",
+      "GD2-18"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "系统/演化",
+      "act": "无压退化",
+      "object": "组织活力/生存本能",
+      "time": "跨期",
+      "direction": "安逸无压→内耗衰亡",
+      "agent": "温室群体/系统",
+      "polarity": "负向",
+      "code": "SYS-DECAY-SPAN-ECO"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B52": {
+    "text": "成功陷阱/路径自锁：旧范式主业越成功、存量利益链越庞大，转换成本与内部既得利益越自动绞杀自我革新的新芽。",
+    "members": [
+      "GD2-19",
+      "GD2-20",
+      "GD2-21"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "系统/演化",
+      "act": "存量自锁",
+      "object": "范式转型/技术升级",
+      "time": "跨期",
+      "direction": "旧成功→扼杀新变",
+      "agent": "行业霸主/存量生态",
+      "polarity": "负向",
+      "code": "SYS-LOCK-SPAN-INCUM"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B53": {
+    "text": "马太效应/头部虹吸：初始微弱排名或规模优势持续撬动新增资源倾斜，形成富者愈富、长尾枯竭的正反馈极化。",
+    "members": [
+      "GD2-22",
+      "GD2-23",
+      "GD2-24"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "系统/演化",
+      "act": "正反馈虹吸",
+      "object": "资源/注意力分布",
+      "time": "跨期",
+      "direction": "初始优势→两极分化",
+      "agent": "系统分配机制",
+      "polarity": "负向",
+      "code": "SYS-MATTH-SPAN-SYS"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B54": {
+    "text": "饮鸩止渴/短视补丁：依赖外部输血或止痛猛药短期压住表面危机，却废掉自身造血机能并在延迟后引爆更大崩盘。",
+    "members": [
+      "GD2-25",
+      "GD2-26",
+      "GD2-27"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "系统/演化",
+      "act": "短视透支",
+      "object": "底层造血能力",
+      "time": "跨期",
+      "direction": "短期止痛→长期断路",
+      "agent": "短视决策方",
+      "polarity": "负向",
+      "code": "SYS-FIXFAIL-SPAN-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B55": {
+    "text": "不可能三角/守恒硬约束：受物理守恒与逻辑结构硬约束限制，多项极值目标无法同时拉满，强求既要又要必然崩盘或逼出造假。",
+    "members": [
+      "GD2-28",
+      "GD2-29",
+      "GD2-30"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "系统/演化",
+      "act": "硬约束权衡",
+      "object": "多维互斥目标",
+      "time": "*",
+      "direction": "*",
+      "agent": "*",
+      "polarity": "*",
+      "code": "SYS-TRILEM-WILD-SYS"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B56": {
+    "text": "自我实现预言/恐慌挤兑：原本不成立的崩盘或缺货传言驱动群体预防性抢跑自保，集体行动本身亲手把假恐慌变成真现实。",
+    "members": [
+      "GD4-01",
+      "GD4-02",
+      "GD4-03"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "共识/认知",
+      "act": "预期自证",
+      "object": "流动性/供需现实",
+      "time": "跨期",
+      "direction": "主观预期→制造现实",
+      "agent": "恐慌群体",
+      "polarity": "负向",
+      "code": "COG-SELFFUL-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B57": {
+    "text": "自我挫败预言/曲突徙薪：事前预警与根源防御太成功使灾祸根本未发生，防御者反因“没惊险场面”被质疑无功甚至遭裁撤。",
+    "members": [
+      "GD4-04",
+      "GD4-05",
+      "GD4-06"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "共识/认知",
+      "act": "防患反隐功",
+      "object": "预防功劳评价",
+      "time": "跨期",
+      "direction": "防患成功→被判无功",
+      "agent": "预防者/考核方",
+      "polarity": "负向",
+      "code": "COG-SELFDEF-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B58": {
+    "text": "预警疲劳/狼来了脱敏：虚假、戏谑或过度敏感的高危警报反复触发耗尽信道信任，导致真灰犀牛降临时遭全员麻木漏判。",
+    "members": [
+      "N31",
+      "GD4-07",
+      "GD4-08",
+      "GD4-09"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "信息/信号",
+      "act": "警报透支脱敏",
+      "object": "预警信道信用",
+      "time": "跨期",
+      "direction": "高频假警→真危漏判",
+      "agent": "发警者/接收群体",
+      "polarity": "负向",
+      "code": "INF-CRYWOLF-SPAN-GRP"
+    },
+    "active": true,
+    "card_count": 4
+  },
+  "B59": {
+    "text": "多数无知/皇帝的新衣：并无单源水军刷量，但每个真人因怕显得愚蠢或异类而隐藏怀疑、互相配合表忠，维持一戳即破的伪共识。",
+    "members": [
+      "GD4-10",
+      "GD4-11",
+      "GD4-12"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "共识/认知",
+      "act": "偏好伪装",
+      "object": "公共表态共识",
+      "time": "当下",
+      "direction": "私疑→公赞",
+      "agent": "群体成员",
+      "polarity": "负向",
+      "code": "COG-EMPEROR-CUR-GRP"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B60": {
+    "text": "责任分散/三个和尚：人人在场却缺乏排他单点主责，每个人都指望别人出手或混在编制里搭便车，终致集体停摆。",
+    "members": [
+      "GD4-13",
+      "GD4-14",
+      "GD4-15"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "责任/归因",
+      "act": "责任稀释搭便车",
+      "object": "公共协作义务",
+      "time": "当下",
+      "direction": "人多→无人担责",
+      "agent": "在场群体",
+      "polarity": "负向",
+      "code": "RSP-BYSTAND-CUR-GRP"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B61": {
+    "text": "酸葡萄/阿Q精神胜利：客观求而不得或受挫受辱却无力改变现实时，自动篡改主观评价标准宣称“本来就不稀罕/精神上我赢了”。",
+    "members": [
+      "GD4-16",
+      "GD4-17",
+      "GD4-18"
+    ],
+    "level": "个体行动",
+    "facets": {
+      "act_family": "共识/认知",
+      "act": "适应性自欺",
+      "object": "受挫现实/主观偏好",
+      "time": "事后",
+      "direction": "实败→心赢",
+      "agent": "受挫个体",
+      "polarity": "负向",
+      "code": "COG-SOUR-POST-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B62": {
+    "text": "沉没成本死扛/来都来了：并非外部规则禁止退出，纯因舍不得过去已付出的不可收回时间、金钱或面子，继续往败局里追加投入。",
+    "members": [
+      "GD4-19",
+      "GD4-20",
+      "GD4-21"
+    ],
+    "level": "个体行动",
+    "facets": {
+      "act_family": "资源/利益",
+      "act": "沉没追加",
+      "object": "止损决策",
+      "time": "跨期",
+      "direction": "旧亏→绑架新投",
+      "agent": "决策个体/组织",
+      "polarity": "负向",
+      "code": "RES-SUNK-SPAN-SELF"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B63": {
+    "text": "价格锚定/参考系漂移：极端高价标杆或先发漫天开价重塑受众与行业的心理参考坐标，把原本嫌贵的次高价衬托得合理并挤出平价带。",
+    "members": [
+      "GD4-22",
+      "GD4-23",
+      "GD4-24"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "共识/认知",
+      "act": "锚点抬升",
+      "object": "行业参考价/心理坐标",
+      "time": "跨期",
+      "direction": "高标锚点→基准上移",
+      "agent": "头部定价方/开价者",
+      "polarity": "负向",
+      "code": "COG-ANCHOR-SPAN-MKT"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B64": {
+    "text": "鹬蚌相争/渔翁得利：对立双强或同赛道玩家恶性死磕打烂主战场与信任，未卷入消耗的第三方或跨界平替零成本坐收全局。",
+    "members": [
+      "GD4-25",
+      "GD4-26",
+      "GD4-27"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "博弈/多方",
+      "act": "双耗肥三",
+      "object": "全局份额/渔翁红利",
+      "time": "跨期",
+      "direction": "双强互耗→三方坐收",
+      "agent": "第三方渔翁/平替",
+      "polarity": "*",
+      "code": "GAM-THIRDP-SPAN-TRD"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B65": {
+    "text": "切香肠渐进越界：不一次性触碰全面反击红线，而是把越界拆成单次不值得翻脸的极薄切片，渐进吞噬整条防线。",
+    "members": [
+      "GD5-01",
+      "GD5-02",
+      "GD5-03"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "博弈/多方",
+      "act": "微幅切边越界",
+      "object": "红线威慑阈值",
+      "time": "跨期",
+      "direction": "薄切累积→吞没底线",
+      "agent": "渐进越界方",
+      "polarity": "负向",
+      "code": "GAM-SALAMI-SPAN-AGGR"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B66": {
+    "text": "举证倒置/自证清白陷阱：指控方零成本抛出不可证伪污蔑（且将辩解定性为心虚），诱逼重名节者付出自毁代价自证清白。",
+    "members": [
+      "GD5-04",
+      "GD5-05",
+      "GD5-06"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "定义/命名",
+      "act": "举证倒置逼证",
+      "object": "清白举证责任",
+      "time": "当下",
+      "direction": "零本指控→高损自证",
+      "agent": "构陷指控方",
+      "polarity": "负向",
+      "code": "DEF-KAFKA-CUR-ACCU"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B67": {
+    "text": "莫特与贝利/进退双层话术：顺风抛极端暴论吸睛，一旦核心事实被锤穿立刻喊“抛开事实不谈”退守无害常识高地或拉人比烂转移。",
+    "members": [
+      "GD5-07",
+      "GD5-08",
+      "GD5-09"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "定义/命名",
+      "act": "暴论退守/比烂转移",
+      "object": "论辩命题边界",
+      "time": "当下",
+      "direction": "失守事实→退守姿态",
+      "agent": "诡辩方",
+      "polarity": "负向",
+      "code": "DEF-MOTTE-CUR-SOPH"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B68": {
+    "text": "破壁合流/网络正外部性：拆除割裂壁垒、统一接口标准或互补结盟，大幅削减交易摩擦并激发全网指数级正和增益。",
+    "members": [
+      "GD5-10",
+      "GD5-11",
+      "GD5-12"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "协同/巧解",
+      "act": "破壁互通",
+      "object": "标准接口/交易摩擦",
+      "time": "跨期",
+      "direction": "拆壁互通→正和涌现",
+      "agent": "协同网络/改革者",
+      "polarity": "正向",
+      "code": "SYN-NETWK-SPAN-POS"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B69": {
+    "text": "错位竞争/换维破局：不在强敌优势主维度硬拼消耗，通过重排资源配对次序、攻其必救或深耕比较优势生态位实现破局。",
+    "members": [
+      "GD5-13",
+      "GD5-14",
+      "GD5-15"
+    ],
+    "level": "关系互动",
+    "facets": {
+      "act_family": "协同/巧解",
+      "act": "换维错位",
+      "object": "竞争维度/配对结构",
+      "time": "当下",
+      "direction": "避强换维→全局胜出",
+      "agent": "策略破局方",
+      "polarity": "正向",
+      "code": "SYN-ASYMM-CUR-POS"
+    },
+    "active": true,
+    "card_count": 3
+  },
+  "B70": {
+    "text": "激励相容/分粥巧制：不靠道德说教或高压盯防，通过重设分配次序与权责利绑定，让自利者唯有公平行事才最符合私利。",
+    "members": [
+      "GD5-16",
+      "GD5-17",
+      "GD5-18"
+    ],
+    "level": "系统聚合",
+    "facets": {
+      "act_family": "协同/巧解",
+      "act": "激励相容设计",
+      "object": "分配与计酬规则",
+      "time": "跨期",
+      "direction": "自利驱动→公利达成",
+      "agent": "制度设计者",
+      "polarity": "正向",
+      "code": "SYN-INCCMP-SPAN-POS"
+    },
+    "active": true,
+    "card_count": 3
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "cards": [
+    "../allusion_cards.jsonl",
+    "../l3_cards.jsonl",
+    "../b1_modern_cards.jsonl",
+    "../b8_cards.jsonl",
+    "../new_cards_batch1.jsonl",
+    "../new_cards_batch2.jsonl",
+    "../new_cards_batch3.jsonl",
+    "../new_cards_batch4.jsonl",
+    "../new_cards_meme_demo.jsonl",
+    "../new_cards_deep_batch1.jsonl",
+    "../new_cards_deep_batch2.jsonl",
+    "../b10_extra_cards.jsonl",
+    "../longtail_extra_cards.jsonl",
+    "../wenyu_extra_cards.jsonl",
+    "../longtail2_extra_cards.jsonl",
+    "../b16_b18_cards.jsonl",
+    "../chunqiu_cards.jsonl",
+    "../system_cards.jsonl",
+    "../family_gap_cards.jsonl",
+    "../supplement_cards.jsonl",
+    "../supplement_cards2.jsonl",
+    "../supplement_cards3.jsonl",
+    "../supplement_cards4.jsonl",
+    "../supplement_cards5.jsonl",
+    "../supplement_cards6.jsonl",
+    "../supplement_cards7.jsonl",
+    "../supplement_cards8.jsonl",
+    "../supplement_split_v2.jsonl",
+    "../gap_cards_d1_info.jsonl",
+    "../gap_cards_d2_d3_sys.jsonl",
+    "../gap_cards_d4_psych.jsonl",
+    "../gap_cards_d5_d6_rhet_pos.jsonl"
+  ],
+  "bridges": "data/bridges.json",
+  "queries": "data/queries.json",
+  "hf_home": "",
+  "device": "cpu",
+  "models": {
+    "embedder": "BAAI/bge-small-zh-v1.5",
+    "reranker": "BAAI/bge-reranker-base"
+  },
+  "retrieval": {
+    "topk": 10,
+    "rrf_k": 60
+  },
+  "weights": {
+    "event": 1.0,
+    "view": 1.0,
+    "bridge_bonus": 0.15
+  },
+  "rerank": {
+    "enabled": true,
+    "mode": "top10",
+    "candidates": 10
+  },
+  "output_dir": "runs"
+}

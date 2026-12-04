@@ -1,0 +1,15 @@
+{"from": "B3b", "to": "B3b1", "type": "subtype_of", "directed": true, "weight": 1.0, "condition": "always", "source": "2026-11-10 B3b split", "verified": true}
+{"from": "B3b", "to": "B3b2", "type": "subtype_of", "directed": true, "weight": 1.0, "condition": "always", "source": "2026-11-10 B3b split", "verified": true}
+{"from": "B3b", "to": "B3b3", "type": "subtype_of", "directed": true, "weight": 1.0, "condition": "always", "source": "2026-11-10 B3b split", "verified": true}
+{"from": "B4a", "to": "B4a1", "type": "subtype_of", "directed": true, "weight": 1.0, "condition": "always", "source": "2026-11-10 B4a split", "verified": true}
+{"from": "B4a", "to": "B4a2", "type": "subtype_of", "directed": true, "weight": 1.0, "condition": "always", "source": "2026-11-10 B4a split", "verified": true}
+{"from": "B37", "to": "B37a", "type": "subtype_of", "directed": true, "weight": 1.0, "condition": "always", "source": "2026-11-10 B37 split", "verified": true}
+{"from": "B37", "to": "B37b", "type": "subtype_of", "directed": true, "weight": 1.0, "condition": "always", "source": "2026-11-10 B37 split", "verified": true}
+{"from": "B4a", "to": "B18", "type": "contrasts_with", "directed": false, "weight": 0.8, "condition": "判断是名→实还是实→名", "source": "方向相反", "verified": true}
+{"from": "B4a", "to": "B3a", "type": "contrasts_with", "directed": false, "weight": 0.7, "condition": "判断改的是定义还是行为", "source": "定义 vs 行为背离", "verified": true}
+{"from": "B3b2", "to": "B32", "type": "overlaps_with", "directed": false, "weight": 0.7, "condition": "存在让渡利益换信任", "source": "L06 梁圣恩情", "verified": true}
+{"from": "B3b3", "to": "B6", "type": "overlaps_with", "directed": false, "weight": 0.8, "condition": "存在捧后踩", "source": "N18/N41", "verified": true}
+{"from": "B4a2", "to": "B8c", "type": "overlaps_with", "directed": false, "weight": 0.4, "condition": "罪名从集体归到单一主体", "source": "N01 莫须有", "verified": true}
+{"from": "B18", "to": "B6", "type": "precedes", "directed": true, "weight": 0.6, "condition": "先事后定义，再舆论反转", "source": "定名→反转链", "verified": false}
+{"from": "B37", "to": "B38", "type": "overlaps_with", "directed": false, "weight": 0.6, "condition": "收益外化与借新还旧共现", "source": "2026-11-10 path run", "verified": true}
+{"from": "B37b", "to": "B26", "type": "overlaps_with", "directed": false, "weight": 0.7, "condition": "平台成本外化通过算法/分发实现", "source": "2026-11-10 path run", "verified": true}

@@ -1,0 +1,2918 @@
+{
+  "note": "桥名称+含义+域 的唯一来源。数据文件里保留 ID，人脸展示/输出一律带『ID 名称』。",
+  "bridges": {
+    "B1": {
+      "name": "扩散与复制",
+      "domain": "存在论",
+      "one_line": "一源多副本，打击/治理失去唯一目标（B1a 靶心消失 / B1b 治理失效）",
+      "level": "系统聚合",
+      "facets": {
+        "act_family": "复制/扩散",
+        "act": "复制扩散",
+        "object": "符号/信息",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "群体",
+        "polarity": "*",
+        "code": "CPY-SYM-SPAN-GRP"
+      },
+      "active": true,
+      "card_count": 20,
+      "container": true
+    },
+    "B3": {
+      "name": "立场与被拥立",
+      "domain": "认识论",
+      "one_line": "声称与实际背离（B3a），或被群体拥立成符号（B3b）",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "立场/表演",
+        "act": "立场背离",
+        "object": "立场",
+        "time": "*",
+        "direction": "说→做",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "STN-STN-NONE-SELF"
+      },
+      "active": true,
+      "card_count": 8,
+      "container": true
+    },
+    "B4": {
+      "name": "名实与指称",
+      "domain": "认识论",
+      "one_line": "权力重定义事实（B4a），或同名副本多到指称失效（B4b）",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "定义/命名",
+        "act": "命名覆盖",
+        "object": "名实",
+        "time": "*",
+        "direction": "名→实",
+        "agent": "权力方",
+        "polarity": "*",
+        "code": "DEF-MING-NONE-POW"
+      },
+      "active": true,
+      "card_count": 23,
+      "container": true
+    },
+    "B8": {
+      "name": "责任错位",
+      "domain": "政治/伦理",
+      "one_line": "借名行动（B8a）/ 无辜波及（B8b）/ 归因转移（B8c）",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "责任/归因",
+        "act": "归因转移",
+        "object": "责任",
+        "time": "*",
+        "direction": "外→内",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "ATR-RSP-NONE-SELF"
+      },
+      "active": true,
+      "card_count": 21,
+      "container": true
+    },
+    "B1a": {
+      "name": "扩散与复制·靶心消失",
+      "domain": "存在论",
+      "one_line": "一源多副本，打击依赖唯一目标",
+      "level": "系统聚合",
+      "facets": {
+        "act_family": "复制/扩散",
+        "act": "复制扩散",
+        "object": "指称/名称",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "群体",
+        "polarity": "*",
+        "code": "CPY-UNK-SPAN-GRP"
+      },
+      "active": true,
+      "card_count": 10
+    },
+    "B1b": {
+      "name": "扩散与复制·治理失效",
+      "domain": "存在论",
+      "one_line": "一源多副本，治理依赖封单点",
+      "level": "系统聚合",
+      "facets": {
+        "act_family": "复制/扩散",
+        "act": "复制扩散",
+        "object": "治理/规则",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "制度",
+        "polarity": "*",
+        "code": "CPY-RUL-SPAN-INST"
+      },
+      "active": true,
+      "card_count": 8
+    },
+    "B2": {
+      "name": "先给后取",
+      "domain": "价值论",
+      "one_line": "先让渡利益或改形式，感知获益，实际总量不变或从未来回收",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "资源/利益",
+        "act": "先给后取",
+        "object": "利益",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "RES-BEN-SPAN-SELF"
+      },
+      "active": true,
+      "card_count": 10,
+      "container": true,
+      "subtypes": [
+        "B2a",
+        "B2b"
+      ]
+    },
+    "B3a": {
+      "name": "立场背离",
+      "domain": "认识论",
+      "one_line": "声称/自居的立场与实际行为背离",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "立场/表演",
+        "act": "立场背离",
+        "object": "立场",
+        "time": "*",
+        "direction": "做→说",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "STN-STN-NONE-SELF"
+      },
+      "active": true,
+      "card_count": 26,
+      "layer": "宣称",
+      "medium": "话语",
+      "subject": "被供养者",
+      "container": true,
+      "subtypes": [
+        "B3a1",
+        "B3a2",
+        "B3a3",
+        "B3a4"
+      ]
+    },
+    "B3b": {
+      "name": "被拥立/被爱",
+      "domain": "政治/伦理",
+      "one_line": "群体主动赋位（关爱/崇拜），被拥立者接受并维持其中心性。",
+      "level": "系统聚合",
+      "facets": {
+        "act_family": "立场/表演",
+        "act": "拥立",
+        "object": "身份",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "群体",
+        "polarity": "*",
+        "code": "STN-IDN-SPAN-GRP"
+      },
+      "active": true,
+      "card_count": 10,
+      "conditions": [
+        "群体主动赋位（关爱/崇拜/供奉）",
+        "被拥立者接受/利用该位置",
+        "不是自我营销/自我加冕"
+      ],
+      "exclusions": [
+        "自我营销/买热搜（→B26）",
+        "按章程任命（→B24）",
+        "粉丝打榜但未被赋位"
+      ],
+      "text": "被拥立：只用于“群体主动把某人放到被关爱/被拥立的位置，并持续供养其中心性”——位置由他人给予，不是自我表演。",
+      "container": true
+    },
+    "B4a": {
+      "name": "定义名实",
+      "domain": "认识论",
+      "one_line": "用称谓、动词、委婉语、程序或标签/概念改写事实性质；medium/role 是 facet。",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "定义/命名",
+        "act": "命名覆盖",
+        "object": "名实",
+        "time": "当下",
+        "direction": "名→实",
+        "agent": "权力方",
+        "polarity": "*",
+        "code": "DEF-MING-CUR-POW",
+        "medium": "称谓/动词/委婉语/程序/标签/概念",
+        "role": "叙述者/执行者/群体/体系"
+      },
+      "active": true,
+      "card_count": 19,
+      "layer": "宣称",
+      "medium": "话语",
+      "subject": "权力方",
+      "exclusions": [
+        "规则/程序合规但事办不成（→B24）",
+        "群体身份标签压缩（→B35）",
+        "权力直接强制命名（→B4a1）"
+      ],
+      "text": "名实重定义：用称谓、动词、委婉语、程序或标签/概念改写事实性质；medium/role 是 facet，不单独拆桥。",
+      "conditions": [
+        "用叙述/程序/标签改写事实性质",
+        "形式完整但性质被改"
+      ],
+      "container": true
+    },
+    "B4b": {
+      "name": "同名失指",
+      "domain": "语言/符号",
+      "one_line": "同名/副本多到指称失效",
+      "level": "系统聚合",
+      "facets": {
+        "act_family": "指称/符号",
+        "act": "符号换主",
+        "object": "指称",
+        "time": "*",
+        "direction": "*",
+        "agent": "群体",
+        "polarity": "*",
+        "code": "REF-REF-NONE-GRP"
+      },
+      "active": true,
+      "card_count": 12
+    },
+    "B5": {
+      "name": "伪共识",
+      "domain": "认识论",
+      "one_line": "少数源头大量复制，数量被误读为共识",
+      "level": "系统聚合",
+      "facets": {
+        "act_family": "共识/认知",
+        "act": "数量→共识",
+        "object": "共识",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "群体",
+        "polarity": "*",
+        "code": "COG-CON-SPAN-GRP"
+      },
+      "active": true,
+      "card_count": 13
+    },
+    "B6": {
+      "name": "同源速转",
+      "domain": "政治/伦理",
+      "one_line": "同一群体短时间从托举转为倾覆",
+      "level": "系统聚合",
+      "facets": {
+        "act_family": "反噬/反转",
+        "act": "反转/转向",
+        "object": "舆论",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "群体",
+        "polarity": "*",
+        "code": "BCK-OPN-SPAN-GRP"
+      },
+      "active": true,
+      "card_count": 10
+    },
+    "B7": {
+      "name": "养大反噬",
+      "domain": "因果/反馈",
+      "one_line": "培育/放大出的力量超出可控，反噬主体",
+      "level": "系统聚合",
+      "facets": {
+        "act_family": "反噬/反转",
+        "act": "反噬",
+        "object": "权力/力量",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "BCK-PWR-SPAN-SELF"
+      },
+      "active": true,
+      "card_count": 16,
+      "container": true,
+      "subtypes": [
+        "B7a",
+        "B7b",
+        "B7c",
+        "B7d"
+      ]
+    },
+    "B8a": {
+      "name": "借名行动",
+      "domain": "政治/伦理",
+      "one_line": "借一个不可证伪的名行动",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "依附/胁迫",
+        "act": "借名",
+        "object": "身份",
+        "time": "*",
+        "direction": "*",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "COE-IDN-NONE-SELF"
+      },
+      "active": true,
+      "card_count": 7
+    },
+    "B8b": {
+      "name": "无辜波及",
+      "domain": "政治/伦理",
+      "one_line": "无辜者被事件的因果外溢波及",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "责任/归因",
+        "act": "波及",
+        "object": "无辜者",
+        "time": "*",
+        "direction": "*",
+        "agent": "*",
+        "polarity": "*",
+        "code": "ATR-INN-NONE-NONE"
+      },
+      "active": true,
+      "card_count": 8
+    },
+    "B8c": {
+      "name": "归因转移",
+      "domain": "政治/伦理",
+      "one_line": "系统问题被归因到单一主体",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "责任/归因",
+        "act": "归因转移",
+        "object": "责任",
+        "time": "*",
+        "direction": "内→外",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "ATR-RSP-NONE-SELF"
+      },
+      "active": true,
+      "card_count": 7
+    },
+    "B9": {
+      "name": "许诺-兑现脱钩",
+      "domain": "价值论",
+      "one_line": "许诺的兑现条件不在许诺者控制内",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "承诺/兑现",
+        "act": "许诺脱钩",
+        "object": "承诺",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "PRM-PRM-SPAN-SELF"
+      },
+      "active": true,
+      "card_count": 10
+    },
+    "B10": {
+      "name": "语境漂移",
+      "domain": "语言/符号",
+      "one_line": "引用被截取、误读或换境后脱离原语境，原义被改写。",
+      "level": "系统聚合",
+      "facets": {
+        "act_family": "共识/认知",
+        "act": "语境移植",
+        "object": "符号",
+        "time": "*",
+        "direction": "*",
+        "agent": "群体",
+        "polarity": "*",
+        "code": "COG-UNK-NONE-GRP"
+      },
+      "active": true,
+      "card_count": 6,
+      "conditions": [
+        "引用的是具体文本/片段",
+        "片段脱离原语境、被截取或误读",
+        "产生新义并被传播"
+      ],
+      "exclusions": [
+        "双方清楚原意、没有误读（→B31）",
+        "单纯翻译且语义对等",
+        "符号换主（→B30）"
+      ],
+      "text": "语境漂移：只用于“引用被截取/误读/换境”这一动作——原话语片段脱离原语境后产生新义并被传播（不包含符号换主、标签化、形式空转）。"
+    },
+    "B11": {
+      "name": "自主与依附",
+      "domain": "政治/伦理",
+      "one_line": "在依附中保持自主，或拒绝跪着获利",
+      "level": "个体行动",
+      "facets": {
+        "act_family": "依附/胁迫",
+        "act": "依附",
+        "object": "自主",
+        "time": "*",
+        "direction": "*",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "COE-AUT-NONE-SELF"
+      },
+      "active": true,
+      "card_count": 6
+    },
+    "B12": {
+      "name": "道德/身份胁迫",
+      "domain": "政治/伦理",
+      "one_line": "用弱者姿态/道德/身份逼对方让步",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "依附/胁迫",
+        "act": "胁迫",
+        "object": "道德/身份",
+        "time": "*",
+        "direction": "*",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "COE-MOR-NONE-SELF"
+      },
+      "active": true,
+      "card_count": 7,
+      "container": true,
+      "subtypes": [
+        "B12a",
+        "B12b"
+      ]
+    },
+    "B13": {
+      "name": "从众/观望",
+      "domain": "政治/伦理",
+      "one_line": "行动取决于预期胜负，尘埃落定后站队",
+      "level": "系统聚合",
+      "facets": {
+        "act_family": "共识/认知",
+        "act": "站队",
+        "object": "行动",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "群体",
+        "polarity": "*",
+        "code": "COG-ACT-SPAN-GRP"
+      },
+      "active": true,
+      "card_count": 5
+    },
+    "B14": {
+      "name": "制度归因/个人化",
+      "domain": "政治/伦理",
+      "one_line": "制度成本被归因为个人问题",
+      "level": "系统聚合",
+      "facets": {
+        "act_family": "责任/归因",
+        "act": "归因",
+        "object": "制度成本",
+        "time": "*",
+        "direction": "*",
+        "agent": "制度",
+        "polarity": "*",
+        "code": "ATR-SYS-NONE-INST"
+      },
+      "active": true,
+      "card_count": 8
+    },
+    "B15": {
+      "name": "延迟判断",
+      "domain": "时间/行动",
+      "one_line": "先让后果显形，再定性/行动",
+      "level": "个体行动",
+      "facets": {
+        "act_family": "承诺/兑现",
+        "act": "延迟",
+        "object": "判断",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "PRM-JUD-SPAN-SELF"
+      },
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "先有结果/后果",
+        "判断/定性发生在事后（顺序性）",
+        "存在明确的判断动作"
+      ],
+      "exclusions": [
+        "单纯拖延、不做判断",
+        "按事先定好的标准判定（→B24/B13）",
+        "推迟发布但无定性（→B16）"
+      ]
+    },
+    "B16": {
+      "name": "延迟兑现",
+      "domain": "价值论",
+      "one_line": "代价确定，时点推后，金额/力度随时间加码",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "承诺/兑现",
+        "act": "延迟兑现",
+        "object": "代价",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "PRM-CST-SPAN-SELF"
+      },
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "存在确定的代价/补偿承诺",
+        "兑现时点被推后，或金额/力度加码",
+        "不是按时兑现"
+      ],
+      "exclusions": [
+        "按时足额兑现",
+        "单纯活动延期且无补偿安排",
+        "承诺脱钩（→B9）"
+      ]
+    },
+    "B17": {
+      "name": "替身/代理人",
+      "domain": "存在论",
+      "one_line": "A 被 B 代表或顶替，责任与代价落在替身身上",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "依附/胁迫",
+        "act": "替代",
+        "object": "身份/责任",
+        "time": "*",
+        "direction": "*",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "COE-RSP-NONE-SELF"
+      },
+      "active": true,
+      "card_count": 9,
+      "container": true,
+      "subtypes": [
+        "B17a",
+        "B17b",
+        "B17c"
+      ]
+    },
+    "B18": {
+      "name": "事后定义",
+      "domain": "认识论",
+      "one_line": "用事后结果重新定义先前行为，使结果反过来定义原因。",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "事后定性",
+        "act": "结果反推",
+        "object": "结果性质",
+        "time": "事后",
+        "direction": "实→名",
+        "agent": "权力方",
+        "polarity": "*",
+        "code": "POST-NAT-POST-POW"
+      },
+      "active": true,
+      "card_count": 7,
+      "conditions": [
+        "先发生结果/结局",
+        "叙事在事后重排",
+        "为结果赋予原因或正当性"
+      ],
+      "exclusions": [
+        "事前明确判断",
+        "单纯归因制度（→B14）",
+        "延迟判断（→B15）"
+      ],
+      "text": "事后定义：只用于“先有结果、后用结果重新定义先前行为/角色”，让结果反过来赋予原因合法性。"
+    },
+    "B19": {
+      "name": "逆向淘汰/格雷欣",
+      "domain": "价值论",
+      "level": "系统聚合",
+      "one_line": "劣币/低成本者挤出良币，优质者退出。",
+      "status": "active",
+      "facets": {
+        "act_family": "资源/利益",
+        "act": "挤出",
+        "object": "质量",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "体系",
+        "polarity": "*",
+        "code": "RES-QAL-SPAN-SYS"
+      },
+      "active": true,
+      "card_count": 5,
+      "conditions": [
+        "劣质/低成本方获得市场优势",
+        "优质方被迫退出或降质",
+        "机制是成本或信息不对称"
+      ],
+      "exclusions": [
+        "正常优胜劣汰",
+        "单纯降价",
+        "公地占用（→B20）"
+      ],
+      "text": "逆向淘汰：只用于“劣质/低成本者挤出优质者”——因成本或信息不对称导致劣币胜出、优质退出。"
+    },
+    "B20": {
+      "name": "公地悲剧/共享资源枯竭",
+      "domain": "政治/伦理",
+      "level": "系统聚合",
+      "one_line": "个体理性使用耗尽无产权的共享资源",
+      "status": "active",
+      "facets": {
+        "act_family": "资源/利益",
+        "act": "过度占用",
+        "object": "共享资源",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "群体",
+        "polarity": "*",
+        "code": "RES-RES-SPAN-GRP"
+      },
+      "active": true,
+      "card_count": 4
+    },
+    "B21": {
+      "name": "幸存者偏差/可见性偏差",
+      "domain": "认识论",
+      "level": "系统聚合",
+      "one_line": "只看到被筛选出来的成功样本，失败样本不可见",
+      "status": "active",
+      "facets": {
+        "act_family": "共识/认知",
+        "act": "样本筛选",
+        "object": "样本",
+        "time": "*",
+        "direction": "*",
+        "agent": "体系",
+        "polarity": "*",
+        "code": "COG-SMP-NONE-SYS"
+      },
+      "active": true,
+      "card_count": 4
+    },
+    "B22": {
+      "name": "工业化量产/复制品挤占",
+      "domain": "价值论",
+      "level": "系统聚合",
+      "one_line": "批量换皮/同质复制挤占原创空间，产能反噬类型本身",
+      "status": "active",
+      "facets": {
+        "act_family": "复制/扩散",
+        "act": "批量复制",
+        "object": "原创/内容",
+        "time": "跨期",
+        "direction": "*",
+        "agent": "体系",
+        "polarity": "*",
+        "code": "CPY-CNT-SPAN-SYS"
+      },
+      "active": true,
+      "card_count": 4
+    },
+    "B23": {
+      "name": "程序化话术/模板回应",
+      "domain": "语言/符号",
+      "level": "关系互动",
+      "one_line": "用可复用模板回应替代实质答复，形式闭环、问题未闭环。",
+      "status": "active",
+      "facets": {
+        "act_family": "共识/认知",
+        "act": "模板回应",
+        "object": "责任",
+        "time": "*",
+        "direction": "*",
+        "agent": "机构",
+        "polarity": "*",
+        "code": "COG-RSP-NONE-ORG"
+      },
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "回应内容是模板/套话",
+        "不针对提问的具体内容",
+        "流程形式上完成"
+      ],
+      "exclusions": [
+        "真实答复并承担责任",
+        "单纯沉默/不回应",
+        "对流程本身的技术性说明"
+      ],
+      "text": "程序化话术：只用于“用模板回应替代实质答复”——面对具体追问时给出可复用的套话/模板，形式闭环但问题未解决。",
+      "layer": "宣称",
+      "medium": "话语",
+      "subject": "机构"
+    },
+    "B24": {
+      "name": "规则/程序定义",
+      "domain": "语言/符号",
+      "level": "关系互动",
+      "one_line": "掌握规则解释权的一方用流程/程序把个体困境收束为合规结论，用规则语言替代实质讨论",
+      "status": "active",
+      "facets": {
+        "act_family": "定义/命名",
+        "act": "命名覆盖",
+        "object": "规则/程序",
+        "time": "当下",
+        "direction": "名→实",
+        "agent": "机构",
+        "polarity": "*",
+        "code": "DEF-RUL-CUR-ORG"
+      },
+      "conditions": [
+        "存在可援引的规则/流程/程序",
+        "解释权在机构或权力方",
+        "个体诉求被翻译成流程结论"
+      ],
+      "exclusions": [
+        "直接违法/违约争议（→B3a/B4a）",
+        "无规则依据的自由裁量（→B14 制度归因）"
+      ],
+      "active": true,
+      "card_count": 4
+    },
+    "B25": {
+      "name": "制度性依附/绑定",
+      "domain": "政治/伦理",
+      "level": "系统聚合",
+      "one_line": "制度安排或资格绑定使个体难以退出，只能在依附中求存",
+      "status": "active",
+      "facets": {
+        "act_family": "依附/胁迫",
+        "act": "依附",
+        "object": "资格/制度",
+        "time": "*",
+        "direction": "*",
+        "agent": "制度",
+        "polarity": "*",
+        "code": "COE-STA-NONE-INST"
+      },
+      "conditions": [
+        "依附对象是制度/资格（户口、编制、平台账号、学区）",
+        "退出成本极高或退出即失去基本资格",
+        "个体理性选择仍是依附"
+      ],
+      "exclusions": [
+        "个体情感/人际依附（→B11）",
+        "单纯经济合同（→B9）"
+      ],
+      "active": true,
+      "card_count": 3
+    },
+    "B26": {
+      "name": "算法塑造/平台投喂",
+      "domain": "认识论",
+      "level": "系统聚合",
+      "one_line": "平台用推荐/分发机制塑造用户可见的世界与偏好，用户误以为是自主选择或共识",
+      "status": "active",
+      "facets": {
+        "act_family": "共识/认知",
+        "act": "样本筛选",
+        "object": "可见世界",
+        "time": "*",
+        "direction": "*",
+        "agent": "体系",
+        "polarity": "*",
+        "code": "COG-VIS-NONE-SYS"
+      },
+      "conditions": [
+        "存在算法/分发机制",
+        "用户可见信息被筛选或排序",
+        "用户把筛选结果当成自主判断或共识"
+      ],
+      "exclusions": [
+        "只是同质信息重复→B5",
+        "只是失败样本不可见→B21"
+      ],
+      "active": true,
+      "card_count": 6
+    },
+    "B27": {
+      "name": "稀缺定义价值",
+      "domain": "经济/消费",
+      "level": "系统聚合",
+      "one_line": "用人为稀缺把“少/错过”变成价值证明，逼人现在买单。",
+      "status": "active",
+      "facets": {
+        "act_family": "资源/利益",
+        "act": "制造稀缺",
+        "object": "价值/机会",
+        "time": "当下",
+        "direction": "*",
+        "agent": "平台/商家",
+        "polarity": "*",
+        "code": "RES-UNK-CUR-UNK"
+      },
+      "conditions": [
+        "稀缺是人为设定（限量/截止/绝版）",
+        "错过成本被强调",
+        "价值判断被稀缺替代"
+      ],
+      "exclusions": [
+        "自然稀缺",
+        "单纯价格歧视（→B26）",
+        "先给后取（→B2）"
+      ],
+      "active": true,
+      "card_count": 3,
+      "text": "稀缺定义价值：只用于“人为制造稀缺（限量/截止/错过成本）并把稀缺当作价值证明”。"
+    },
+    "B28": {
+      "name": "概率黑箱",
+      "domain": "经济/消费",
+      "level": "系统聚合",
+      "one_line": "规则/概率被复杂化或隐藏，用户无法验证，结果由平台单方解释。",
+      "status": "active",
+      "facets": {
+        "act_family": "定义/命名",
+        "act": "规则隐藏",
+        "object": "概率/规则",
+        "time": "*",
+        "direction": "名→实",
+        "agent": "平台/机构",
+        "polarity": "*",
+        "code": "DEF-UNK-NONE-UNK"
+      },
+      "conditions": [
+        "概率/规则对用户不透明或不可验证",
+        "结果解释权在平台/机构",
+        "用户只能依据包装后的术语做决策"
+      ],
+      "exclusions": [
+        "概率公开且可复核",
+        "单纯承诺兑现脱钩（→B9）",
+        "纯粹信息不足（→B21）"
+      ],
+      "active": true,
+      "card_count": 3
+    },
+    "B29": {
+      "name": "表演性失控",
+      "domain": "语言/符号",
+      "level": "关系互动",
+      "one_line": "正常沟通无效后，主动表演失控/极端，用“闹大”换取对方让步。",
+      "status": "active",
+      "facets": {
+        "act_family": "立场/表演",
+        "act": "表演失控",
+        "object": "沟通/关系",
+        "time": "*",
+        "direction": "*",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "STN-UNK-NONE-SELF"
+      },
+      "conditions": [
+        "常规沟通/申诉已失效",
+        "主动展示失控或极端表达",
+        "对方为避免升级而回应/让步"
+      ],
+      "exclusions": [
+        "真实情绪崩溃（非表演）",
+        "单纯从众（→B13）",
+        "道德胁迫（→B12）"
+      ],
+      "active": true,
+      "card_count": 4
+    },
+    "B30": {
+      "name": "符号易主",
+      "domain": "指称/符号",
+      "level": "关系互动",
+      "one_line": "符号被平台/官方/商家接管改义，原使用者仍用旧名。",
+      "facets": {
+        "act_family": "指称/符号",
+        "act": "符号换主",
+        "object": "符号/信息",
+        "time": "当下",
+        "direction": "*",
+        "agent": "平台/机构",
+        "polarity": "*",
+        "code": "SYM-SYM-CUR-ORG-NONE"
+      },
+      "conditions": [
+        "归属或解释权被另一方接管",
+        "原使用者仍用旧名但意义已变",
+        "接管方从符号获益"
+      ],
+      "exclusions": [
+        "单纯语境移植（→B10）",
+        "同名失指（→B4b）",
+        "官方原创而非接管"
+      ],
+      "active": true,
+      "status": "active",
+      "card_count": 5,
+      "text": "符号易主：只用于“符号/梗/作品的归属或解释权被另一方接管改义”，原使用者仍沿用旧名。"
+    },
+    "B31": {
+      "name": "形式空转",
+      "domain": "指称/符号",
+      "level": "关系互动",
+      "one_line": "形式还在，意义被抽空，只剩程序性表演。",
+      "facets": {
+        "act_family": "指称/符号",
+        "act": "形式空转",
+        "object": "沟通/形式",
+        "time": "当下",
+        "direction": "*",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "SYM-FRM-CUR-SELF-NONE"
+      },
+      "conditions": [
+        "形式完整（有回应/句子/动作）",
+        "实质或信息为空",
+        "形式与实质分离"
+      ],
+      "exclusions": [
+        "形式与实质一致、有明确信息",
+        "真实但简短的答复",
+        "模板话术但解决了问题（→B23）"
+      ],
+      "status": "active",
+      "active": true,
+      "card_count": 7,
+      "text": "形式空转：只用于“形式完整、意义被抽空”的沟通/表达——回复、句子、动作都在，但不承载实际信息。",
+      "container": true,
+      "subtypes": [
+        "B31a",
+        "B31b"
+      ]
+    },
+    "B32": {
+      "name": "反流/逆向流动",
+      "domain": "资源/利益",
+      "level": "关系互动",
+      "one_line": "资源从接收方反向回流支付方（补偿/返利/让利），以实际让渡换取信任、责任或合法性。",
+      "status": "active",
+      "active": true,
+      "conditions": [
+        "资源从收方反向回到付方/弱者",
+        "主动或制度性让渡",
+        "换信任/责任/合法性"
+      ],
+      "exclusions": [
+        "先给后取（→B2）",
+        "承诺脱钩（→B9）",
+        "正常退货/优惠（未改流向关系）"
+      ],
+      "facets": {
+        "act_family": "资源/利益",
+        "act": "逆向回馈",
+        "object": "资金/资源/信任",
+        "time": "当下/事后",
+        "direction": "反向流动",
+        "agent": "资本/平台/机构",
+        "polarity": "*"
+      },
+      "card_count": 4
+    },
+    "B33": {
+      "name": "报酬—责任契约",
+      "domain": "劳动/契约",
+      "level": "关系互动",
+      "one_line": "付酬换取责任承担：报酬与责任对等则责任卷入，报酬显著低于岗位应得则责任撤离。",
+      "status": "active",
+      "active": true,
+      "conditions": [
+        "报酬与责任挂钩",
+        "支付方与承担方分离",
+        "持续关系",
+        "可观测性影响强度"
+      ],
+      "exclusions": [
+        "单次交易（→B2）",
+        "责任错位（→B8）",
+        "纯依附（→B11）",
+        "承诺不兑现（→B9）"
+      ],
+      "facets": {
+        "act_family": "劳动/契约",
+        "act": "报酬-责任交换",
+        "object": "报酬/责任",
+        "time": "持续",
+        "direction": "双向",
+        "agent": "资本/雇主↔劳动者",
+        "polarity": "*"
+      },
+      "card_count": 3
+    },
+    "B34": {
+      "name": "责任撤离/去责",
+      "domain": "责任/归因",
+      "level": "关系互动",
+      "one_line": "劳动者主动收回或降低责任承担（消极、质量下降、去责），作为对低报酬/低保障的结构性回应。",
+      "status": "active",
+      "active": true,
+      "conditions": [
+        "仍在岗/仍在关系中",
+        "主动降低责任承担（消极、只走流程）",
+        "不是离职/退出"
+      ],
+      "exclusions": [
+        "离职/辞职/退出（→B32）",
+        "组织责任外移（→B8/B17）",
+        "消费者不购买"
+      ],
+      "facets": {
+        "act_family": "责任/归因",
+        "act": "责任撤离",
+        "object": "责任",
+        "time": "当下/事后",
+        "direction": "撤出",
+        "agent": "劳动者/执行者",
+        "polarity": "负向"
+      },
+      "card_count": 3
+    },
+    "B35": {
+      "name": "标签化/等级化定义",
+      "domain": "定义/命名",
+      "level": "关系互动",
+      "one_line": "标签化：只用于把某个群体或身份用类型/等级标签压缩成可比较、可嘲弄的类别（个人特质、单次行为不算）。",
+      "status": "active",
+      "active": true,
+      "conditions": [
+        "对象是群体/身份（不是个人特质）",
+        "用类型/等级标签压缩对象",
+        "标签取代具体判断",
+        "标签可外显识别"
+      ],
+      "exclusions": [
+        "个人特质/单次行为（→B4a/B31）",
+        "单纯命名覆盖（→B4a）",
+        "规则/程序定义（→B24）",
+        "归因转移（→B8c）"
+      ],
+      "facets": {
+        "act_family": "定义/命名",
+        "act": "标签化定义",
+        "object": "群体/身份",
+        "time": "当下",
+        "direction": "名→实",
+        "agent": "群体/体系",
+        "polarity": "负向"
+      },
+      "card_count": 9
+    },
+    "B36": {
+      "name": "身份倒错/地位倒置",
+      "domain": "立场/表演",
+      "level": "关系互动",
+      "one_line": "身份倒错：只用于高地位符号与低身份并置、或高位城市被低位/异域名命名，形成身份/地位错配（单纯身份困惑/个人自嘲不算）。",
+      "status": "active",
+      "active": true,
+      "conditions": [
+        "低位群体占高位符号，或高位城市被低位/异域名命名",
+        "发展程度/身份与命名错配",
+        "有高低地位差（不只是身份困惑）",
+        "stance=自嘲/嘲讽"
+      ],
+      "exclusions": [
+        "单纯标签化（→B35）",
+        "命名覆盖（→B4a）",
+        "符号易主（→B30）",
+        "被拥立/被爱（→B3b）",
+        "无高低地位差的纯自嘲"
+      ],
+      "facets": {
+        "act_family": "立场/表演",
+        "act": "身份地位倒置",
+        "object": "身份/地位",
+        "time": "当下",
+        "direction": "高→低/双向",
+        "agent": "当事人/群体/外部",
+        "polarity": "*"
+      },
+      "card_count": 3
+    },
+    "B3b1": {
+      "name": "权力拥立",
+      "domain": "立场/表演",
+      "one_line": "部下/群体把某人推到权力位置，形式上被迫，实质完成权力转移。",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "立场/表演",
+        "act": "权力拥立",
+        "object": "权力",
+        "time": "跨期",
+        "direction": "群体→个人",
+        "agent": "部下/群体",
+        "polarity": "*",
+        "code": "STN-PWR-SPAN-GRP"
+      },
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "群体把某人推上权力位置",
+        "被拥立者获得群众基础但失去退路"
+      ],
+      "exclusions": [
+        "粉丝追捧（→B3b3）",
+        "品牌拟人（→B3b2）"
+      ],
+      "text": "权力拥立：部下/群体把某人推到权力位置，形式上被迫，实质完成权力转移。",
+      "medium": "权力",
+      "subject": "部下/群体",
+      "layer": "叶子"
+    },
+    "B3b2": {
+      "name": "品牌拟人化",
+      "domain": "立场/表演",
+      "one_line": "品牌/产品被当成人来对待、赋予人格与中心性；被爱/被供养是 stance。",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "立场/表演",
+        "act": "拟人被爱",
+        "object": "品牌/产品",
+        "time": "跨期",
+        "direction": "群体→对象",
+        "agent": "用户/消费者",
+        "polarity": "*",
+        "code": "STN-BRD-SPAN-GRP"
+      },
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "对象是品牌/产品",
+        "群体用拟人/养育/宠爱叙事赋位"
+      ],
+      "exclusions": [
+        "偶像人设（→B3b3）",
+        "权力位置（→B3b1）"
+      ],
+      "text": "品牌拟人化：品牌/产品被当成人来对待、赋予人格与中心性；被爱/被供养是 stance，不是桥名。",
+      "medium": "品牌",
+      "subject": "用户/消费者",
+      "layer": "叶子"
+    },
+    "B3b3": {
+      "name": "偶像被捧高",
+      "domain": "立场/表演",
+      "one_line": "粉丝/围观者把偶像/人设捧上高位，期待超过实际，落差后拉下。",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "立场/表演",
+        "act": "捧上神坛",
+        "object": "偶像/人设",
+        "time": "跨期",
+        "direction": "群体→个人",
+        "agent": "粉丝/围观者",
+        "polarity": "*",
+        "code": "STN-IDL-SPAN-GRP"
+      },
+      "active": true,
+      "card_count": 4,
+      "conditions": [
+        "对象是偶像/人设",
+        "群体持续捧高并赋位"
+      ],
+      "exclusions": [
+        "品牌拟人（→B3b2）",
+        "纯塌房结果（→B6）"
+      ],
+      "text": "偶像被捧高：粉丝/围观者把偶像/人设捧上高位，期待超过实际；捧杀/跌落是 outcome，不是桥名。",
+      "medium": "偶像",
+      "subject": "粉丝/围观者",
+      "layer": "叶子"
+    },
+    "B4a1": {
+      "name": "强制定义",
+      "domain": "定义/命名",
+      "one_line": "权力方把 X 说成 Y，要求对方接受或自证；名覆盖实。",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "定义/命名",
+        "act": "强制定义",
+        "object": "事实/名实",
+        "time": "当下",
+        "direction": "名→实",
+        "agent": "权力方",
+        "polarity": "*",
+        "code": "DEF-MING-CUR-POW"
+      },
+      "active": true,
+      "card_count": 4,
+      "conditions": [
+        "权力方掌握定义权",
+        "名与实相反/被强制改写"
+      ],
+      "exclusions": [
+        "群体身份标签（→B35）",
+        "叙述/程序改写（→B4a）"
+      ],
+      "text": "强制定义：权力方把 X 说成 Y，要求对方接受或自证；名覆盖实。",
+      "medium": "事实",
+      "subject": "权力方",
+      "layer": "叶子"
+    },
+    "B4a2": {
+      "name": "名分罪名",
+      "domain": "定义/命名",
+      "one_line": "用模糊罪名、双重尺度或概念拆分，让名分与惩罚随权力变化。",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "定义/命名",
+        "act": "名分/罪名",
+        "object": "罪名/名分",
+        "time": "当下",
+        "direction": "名→实",
+        "agent": "权力方",
+        "polarity": "*",
+        "code": "DEF-MING-CUR-POW2"
+      },
+      "active": true,
+      "card_count": 4,
+      "conditions": [
+        "罪名/名分被权力定义",
+        "尺度/概念可随权力变化"
+      ],
+      "exclusions": [
+        "直接命名事实（→B4a1）",
+        "规则程序改写（→B4a）"
+      ],
+      "text": "名分与罪名：用模糊罪名、双重尺度或概念拆分，让名分与惩罚随权力变化。",
+      "medium": "罪名/名分",
+      "subject": "权力方",
+      "layer": "叶子"
+    },
+    "B37": {
+      "name": "收益内化代价外化",
+      "domain": "资源/利益",
+      "one_line": "收益/上行归当事人，代价/下行转给购房者、供应商、员工、公众。",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "分配/转嫁",
+        "act": "收益私有化、代价外化",
+        "object": "代价",
+        "time": "*",
+        "direction": "内→外",
+        "agent": "当事人/平台",
+        "polarity": "*",
+        "code": "ATR-EXT-NONE-SELF"
+      },
+      "active": true,
+      "card_count": 6,
+      "conditions": [
+        "收益与代价被拆给两拨人",
+        "当事人保留收益/上行"
+      ],
+      "exclusions": [
+        "单纯让利（→B32）",
+        "借新还旧（→B38）"
+      ],
+      "text": "收益内化、代价外化：收益/上行归当事人，代价/下行转给购房者、供应商、员工、公众；法律形式可能完全合规。",
+      "medium": "收益/代价",
+      "subject": "当事人/平台",
+      "layer": "父层",
+      "container": true
+    },
+    "B37a": {
+      "name": "主体风险转嫁",
+      "domain": "资源/利益",
+      "one_line": "主体保留收益与分红，把交付、债务、供应商与员工代价转给外部。",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "分配/转嫁",
+        "act": "风险转嫁",
+        "object": "交付/债务",
+        "time": "*",
+        "direction": "内→外",
+        "agent": "主体",
+        "polarity": "*",
+        "code": "ATR-EXT-NONE-SELF"
+      },
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "主体保留收益/分红",
+        "交付/债务代价外移"
+      ],
+      "exclusions": [
+        "平台成本外化（→B37b）",
+        "借新还旧（→B38）"
+      ],
+      "text": "主体风险转嫁：主体保留收益与分红，把交付、债务、供应商与员工代价转给外部。",
+      "medium": "交付/债务",
+      "subject": "主体",
+      "layer": "叶子"
+    },
+    "B37b": {
+      "name": "平台成本外化",
+      "domain": "资源/利益",
+      "one_line": "平台用规则/合同/算法把骑手成本、商家毛利、交通安全等代价转给外部。",
+      "level": "关系互动",
+      "facets": {
+        "act_family": "分配/转嫁",
+        "act": "成本外化",
+        "object": "劳动/流量成本",
+        "time": "*",
+        "direction": "内→外",
+        "agent": "平台",
+        "polarity": "*",
+        "code": "ATR-EXT-NONE-GRP"
+      },
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "平台用规则/算法分配成本",
+        "劳动/流量成本外移"
+      ],
+      "exclusions": [
+        "主体风险转嫁（→B37a）",
+        "平台分发机制（→B26）"
+      ],
+      "text": "平台成本外化：平台用规则/合同/算法把骑手成本、商家毛利、交通安全等代价转给骑手、商家、公众，平台保留抽租与数据收益。",
+      "medium": "劳动/流量",
+      "subject": "平台",
+      "layer": "叶子"
+    },
+    "B38": {
+      "name": "借新还旧自指融资",
+      "domain": "融资/循环",
+      "one_line": "新流入资金用于支付旧债/旧承诺，规模依赖滚动，没有外部价值创造。",
+      "level": "系统聚合",
+      "facets": {
+        "act_family": "融资/循环",
+        "act": "借新还旧",
+        "object": "现金流",
+        "time": "*",
+        "direction": "自指",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "FIN-CYC-NONE-SELF"
+      },
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "新钱主要用于还旧账",
+        "现金流依赖新增/滚动"
+      ],
+      "exclusions": [
+        "代价延后（→B16）",
+        "先给后取（→B2）"
+      ],
+      "text": "借新还旧、自指融资：新流入资金用于支付旧债/旧承诺，规模依赖滚动，没有外部价值创造；十个锅九个盖。",
+      "medium": "现金流",
+      "subject": "当事人",
+      "layer": "父层"
+    },
+    "BOUND": {
+      "name": "BOUND",
+      "domain": "复制/扩散",
+      "one_line": "多据点备份降低风险；或无法复制分身。",
+      "level": "关系互动",
+      "facets": {},
+      "active": true,
+      "card_count": 8,
+      "conditions": [
+        "存在多据点/备份",
+        "风险被分散"
+      ],
+      "exclusions": [
+        "一源多副本治理失效（→B1）"
+      ],
+      "text": "多据点备份降低风险；或无法复制分身",
+      "medium": "据点",
+      "subject": "主体",
+      "layer": "叶子"
+    },
+    "B4a3": {
+      "name": "委婉包装/负向美化",
+      "domain": "语言/修辞",
+      "one_line": "用体面、理性、美德或褒贬修辞重新命名削减、压榨、降级或草台实质，以降低阻力或自我合理化。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 6,
+      "conditions": [
+        "存在受损、削减、压榨、降级、自私或草台拼凑等负面实质",
+        "使用体面、中性、美德或褒贬字眼对其重新命名包装"
+      ],
+      "exclusions": [
+        "强权指黑为白逼迫众人指认相反事实（→B4a1 强制定义）",
+        "给特定群体贴刻板等级标签（→B35 标签化定义）",
+        "仅圈内人可解码、局外人听不出异常的双层暗号（→B4a5 狗哨隐语）"
+      ],
+      "text": "委婉包装/负向美化：用体面、理性、美德或褒贬修辞重新命名削减、压榨、降级或草台实质，以降低阻力或自我合理化。",
+      "facets": {
+        "act_family": "定义/命名",
+        "act": "命名覆盖",
+        "object": "负面实质/受损事实",
+        "time": "当下",
+        "direction": "名→实",
+        "agent": "叙述者/机构/个体",
+        "polarity": "*",
+        "code": "DEF-EUPH-CUR-NAR"
+      }
+    },
+    "B4a4": {
+      "name": "关系指标化/交易重编码",
+      "domain": "语言/社会关系",
+      "one_line": "把原本非功利的情感、陪伴或亲密关系改写成成本核算、功能模块或KPI考核语言。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "对象原本属于情感、陪伴或人际亲密关系",
+        "被改写为商业价值核算、KPI指标或模块化工具关系"
+      ],
+      "exclusions": [
+        "真实雇佣劳动中的报酬与责任对价（→B33 报酬—责任契约）"
+      ],
+      "text": "关系指标化/交易重编码：把原本非功利的情感、陪伴或亲密关系改写成成本核算、功能模块或KPI考核语言。",
+      "facets": {
+        "act_family": "定义/命名",
+        "act": "命名覆盖",
+        "object": "情感/人际关系",
+        "time": "当下",
+        "direction": "名→实",
+        "agent": "个体/群体",
+        "polarity": "*",
+        "code": "DEF-METR-CUR-IND"
+      }
+    },
+    "B4a5": {
+      "name": "双层编码/狗哨隐语",
+      "domain": "语言/博弈",
+      "one_line": "字面使用日常无害合规措辞保留免责空间，特定受众或执行者凭默契精准解码出越界指令、威胁或排他信号。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "表层话语字面日常、合规无害，被追问时可退回字面义免责",
+        "特定受众或知情人能凭共享默契解码出隐秘指令、威胁或排他动员"
+      ],
+      "exclusions": [
+        "字面直白的秘密警报或保密通信（→B39 内部渗透/内鬼熔断）",
+        "全社会明知字面即委婉代称的公开粉饰（→B4a3 委婉包装）"
+      ],
+      "text": "双层编码/狗哨隐语：字面使用日常无害合规措辞保留免责空间，特定受众或执行者凭默契精准解码出越界指令、威胁或排他信号。",
+      "facets": {
+        "act_family": "定义/命名",
+        "act": "暗语传讯",
+        "object": "双层受众/隐秘指令",
+        "time": "当下",
+        "direction": "名→实",
+        "agent": "发言人/上位者",
+        "polarity": "*",
+        "code": "DEF-DOGW-CUR-SPK"
+      }
+    },
+    "B39": {
+      "name": "内部渗透/内鬼熔断",
+      "domain": "组织/博弈",
+      "one_line": "防线未败于外部强攻，而因阵营内部混入卧底、内鬼泄密或自己人反水导致信任崩塌、行动紧急叫停。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "存在内外阵营边界、保密计划或防护体系",
+        "关键泄密或防线瓦解来自内部成员/潜伏卧底而非外部正面强攻"
+      ],
+      "exclusions": [
+        "单主体自身前后言行打脸（→B3a 立场背离）",
+        "自己培育扶持的力量壮大后失控反噬（→B7 养大反噬）",
+        "找外部替身或白手套顶包背锅（→B17 替身/代理人）"
+      ],
+      "text": "内部渗透/内鬼熔断：防线未败于外部强攻，而因阵营内部混入卧底、内鬼泄密或自己人反水导致信任崩塌、行动紧急叫停。",
+      "facets": {
+        "act_family": "责任/归因",
+        "act": "内部泄密",
+        "object": "阵营防线/保密行动",
+        "time": "当下",
+        "direction": "内→外",
+        "agent": "内部成员/卧底",
+        "polarity": "负向",
+        "code": "RSP-LEAK-CUR-INS"
+      }
+    },
+    "B3a1": {
+      "name": "阳奉阴违/口头合规暗违",
+      "domain": "制度/权力",
+      "one_line": "口头高调宣称拥护规则或自居公义领袖，执行层暗中变通架空或把利益装进私囊。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 8,
+      "conditions": [
+        "公开场合口头表忠、喊公平口号或立清廉人设",
+        "实际执行动作与口头承诺相反，架空上级规则或私下牟利"
+      ],
+      "exclusions": [
+        "先放狠话拒绝后因利益/体验改口真香（→B3a2 真香打脸）",
+        "以温情礼貌邀约掩护致命加害（→B3a3 笑里藏刀）",
+        "无逆反意图、纯因多级传话失真走样（→B40 信息传递有损）"
+      ],
+      "text": "阳奉阴违/口头合规暗违：口头高调宣称拥护规则或自居公义领袖，执行层暗中变通架空或把利益装进私囊。",
+      "facets": {
+        "act_family": "立场/表演",
+        "act": "阳奉阴违",
+        "object": "规则/公义承诺",
+        "time": "当下",
+        "direction": "做→说",
+        "agent": "执行者/自居者",
+        "polarity": "负向",
+        "code": "STN-FEIGN-CUR-EXEC"
+      }
+    },
+    "B3a2": {
+      "name": "真香打脸/立Flag回旋镖",
+      "domain": "心理/行为",
+      "one_line": "先高调放狠话抵制、立誓或叶公好龙，遇现实诱惑或真货降临时光速自我推翻。",
+      "level": "个体行动",
+      "active": true,
+      "card_count": 10,
+      "conditions": [
+        "事前公开立下排斥、拒绝、不怕或热爱的强硬表态（Flag）",
+        "真货或利益兑现时态度180度反转，亲手推翻前话"
+      ],
+      "exclusions": [
+        "同一时间嘴上一套背地一套蓄意欺瞒（→B3a1 阳奉阴违）",
+        "因败局已定由外部对其事后翻案定性（→B18 事后翻案）"
+      ],
+      "text": "真香打脸/立Flag回旋镖：先高调放狠话抵制、立誓或叶公好龙，遇现实诱惑或真货降临时光速自我推翻。",
+      "facets": {
+        "act_family": "立场/表演",
+        "act": "态度自反",
+        "object": "事前誓言/姿态",
+        "time": "跨期",
+        "direction": "做→说",
+        "agent": "当事人",
+        "polarity": "*",
+        "code": "STN-FLIP-SPAN-SELF"
+      }
+    },
+    "B3a3": {
+      "name": "笑里藏刀/温情杀局",
+      "domain": "博弈/人际",
+      "one_line": "以礼貌客套、关怀询问或友好邀约作表层掩护，在同一交互里推进排挤或加害。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 5,
+      "conditions": [
+        "表层呈现温和、礼貌、体贴或给对方选择权的友善姿态",
+        "暗藏排挤、设局算计或实质伤害意图"
+      ],
+      "exclusions": [
+        "面向双层受众传递圈内暗号而局外人无感（→B4a5 狗哨隐语）",
+        "纯抱怨式炫耀优越感、无加害对手意图（→B3a4 姿态人设表演）"
+      ],
+      "text": "笑里藏刀/温情杀局：以礼貌客套、关怀询问或友好邀约作表层掩护，在同一交互里推进排挤或加害。",
+      "facets": {
+        "act_family": "立场/表演",
+        "act": "温情掩护加害",
+        "object": "交互信任",
+        "time": "当下",
+        "direction": "名→实",
+        "agent": "施害者",
+        "polarity": "负向",
+        "code": "STN-DAGGER-CUR-SELF"
+      }
+    },
+    "B3a4": {
+      "name": "欲扬先抑/姿态人设表演",
+      "domain": "话语/文化",
+      "one_line": "借自贬抱怨暗晒优越（凡尔赛），或被体面身段/松弛人设捆绑而与真实处境脱节。",
+      "level": "个体行动",
+      "active": true,
+      "card_count": 6,
+      "conditions": [
+        "表面呈现苦恼抱怨、无辜清纯、云淡风轻或体面矜持的人设包装",
+        "实质目的在于炫耀优越、维持格调身段或逃避体面落差"
+      ],
+      "exclusions": [
+        "故意卖惨装可怜以胁迫他人让渡利益（→B12a 装弱卖惨）",
+        "用官方委婉词掩盖裁员降薪事实（→B4a3 委婉包装）"
+      ],
+      "text": "欲扬先抑/姿态人设表演：借自贬抱怨暗晒优越（凡尔赛），或被体面身段/松弛人设捆绑而与真实处境脱节。",
+      "facets": {
+        "act_family": "立场/表演",
+        "act": "人设反差表演",
+        "object": "身份/优越感",
+        "time": "当下",
+        "direction": "名→实",
+        "agent": "个体",
+        "polarity": "*",
+        "code": "STN-POSE-CUR-SELF"
+      }
+    },
+    "B7a": {
+      "name": "养虎失控/代理噬主",
+      "domain": "制度/委托代理",
+      "one_line": "宿主主动培育、纵容或引入强力外部代理与自动化工具，其坐大越界后反噬宿主。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 6,
+      "conditions": [
+        "宿主为借力除患或图省事，主动引入/喂养外部力量或自主工具",
+        "被引入力量规模或权限越界失控，反过来吞噬或拆毁宿主（工具→宿主）"
+      ],
+      "exclusions": [
+        "外敌平定后宿主反手诛杀抛弃功臣（→B7b 鸟尽弓藏，方向相反）",
+        "无叛乱意图，仅因层级过长导致指令传递衰减调度不动（→B40 信息传递有损）",
+        "自设规则陷阱被对手顺原路反打（→B7c 请君入瓮）"
+      ],
+      "text": "养虎失控/代理噬主：宿主主动培育、纵容或引入强力外部代理与自动化工具，其坐大越界后反噬宿主。",
+      "facets": {
+        "act_family": "反噬/反转",
+        "act": "代理噬主",
+        "object": "宿主控制权",
+        "time": "跨期",
+        "direction": "工具→宿主",
+        "agent": "被扶持代理/工具",
+        "polarity": "负向",
+        "code": "BCK-TIGER-SPAN-TOOL"
+      }
+    },
+    "B7b": {
+      "name": "鸟尽弓藏/卸磨杀驴",
+      "domain": "制度/契约承诺",
+      "one_line": "攻坚期重用倚仗功臣或工具，外部威胁消除或降本周期到来后主家违约将其清洗抛弃。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 4,
+      "conditions": [
+        "功臣、老员工或工具已帮助宿主扫平外患或完成阶段攻坚",
+        "因事后承诺不可信、忌惮功高或嫌养护成本贵，宿主主动清算抛弃工具（宿主→工具）"
+      ],
+      "exclusions": [
+        "工具坐大反咬宿主（→B7a 养虎失控，方向相反）",
+        "常态化把用工/债务成本转嫁给外部公众（→B37a 主体风险转嫁）"
+      ],
+      "text": "鸟尽弓藏/卸磨杀驴：攻坚期重用倚仗功臣或工具，外部威胁消除或降本周期到来后主家违约将其清洗抛弃。",
+      "facets": {
+        "act_family": "反噬/反转",
+        "act": "功成弃杀",
+        "object": "功臣/过渡工具",
+        "time": "事后",
+        "direction": "宿主→工具",
+        "agent": "宿主/主家",
+        "polarity": "负向",
+        "code": "BCK-PURGE-POST-HOST"
+      }
+    },
+    "B7c": {
+      "name": "请君入瓮/作法自毙",
+      "domain": "博弈/规则反噬",
+      "one_line": "设局者亲手制定的严苛规则、后门暗管或危险手段，最终原路落回设计者自身头上。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 4,
+      "conditions": [
+        "主体亲自设计苛法、私改规则通道或启用高危损人手段",
+        "局势翻转或链路闭合后，同一规则/机关原封不动反制设计者本人（自设机关→自身）"
+      ],
+      "exclusions": [
+        "被独立第三方代理叛变吞噬（→B7a 养虎失控）",
+        "早年普通言论立Flag事后打脸（→B3a2 真香打脸）"
+      ],
+      "text": "请君入瓮/作法自毙：设局者亲手制定的严苛规则、后门暗管或危险手段，最终原路落回设计者自身头上。",
+      "facets": {
+        "act_family": "反噬/反转",
+        "act": "同器自缚",
+        "object": "自设规则/机关",
+        "time": "跨期",
+        "direction": "自设机关→自身",
+        "agent": "设局者",
+        "polarity": "负向",
+        "code": "BCK-URN-SPAN-SELF"
+      }
+    },
+    "B7d": {
+      "name": "技术平权/扩散破垄断",
+      "domain": "技术/系统结构",
+      "one_line": "廉价、低门槛可复制工具向基层扩散，瓦解原本由中心强权独占的武力或话语垄断。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 4,
+      "conditions": [
+        "原本高门槛的能力被压缩为廉价、易获取的标准化工具或开源件",
+        "小微个体广泛掌握该能力，令中心化高成本垄断防线失灵"
+      ],
+      "exclusions": [
+        "单一主体靠分身副本逃避定点清除（→B1a 靶心消失）",
+        "打通行业标准产生正和网络效应（→B68 破壁合流）"
+      ],
+      "text": "技术平权/扩散破垄断：廉价、低门槛可复制工具向基层扩散，瓦解原本由中心强权独占的武力或话语垄断。",
+      "facets": {
+        "act_family": "反噬/反转",
+        "act": "低成本平权",
+        "object": "中心化垄断权",
+        "time": "跨期",
+        "direction": "扩散→破垄断",
+        "agent": "分布式个体",
+        "polarity": "*",
+        "code": "BCK-DIFF-SPAN-DIST"
+      }
+    },
+    "B17a": {
+      "name": "伪证栽赃/移赃嫁祸",
+      "domain": "博弈/归因操纵",
+      "one_line": "肇事者或设局者将赃物、伪证暗塞给目标，诱导第三方强权按表面铁证清除无辜者。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "存在伪造的违规铁证或真实肇事留下的赃物痕迹",
+        "将其转移至替罪目标处，借执法者/强权之手实施打击"
+      ],
+      "exclusions": [
+        "机构出事后官方主动推临时工顶锅（→B8c 归因转移）",
+        "零成本口头泼脏水逼对方自残自证（→B66 举证倒置陷阱）"
+      ],
+      "text": "伪证栽赃/移赃嫁祸：肇事者或设局者将赃物、伪证暗塞给目标，诱导第三方强权按表面铁证清除无辜者。",
+      "facets": {
+        "act_family": "依附/胁迫",
+        "act": "移赃栽赃",
+        "object": "罪证/追责靶向",
+        "time": "当下",
+        "direction": "己罪→彼身",
+        "agent": "设局者",
+        "polarity": "负向",
+        "code": "COE-FRAME-CUR-SELF"
+      }
+    },
+    "B17b": {
+      "name": "借壳代演/双簧充门面",
+      "domain": "传播/组织",
+      "one_line": "前台摆放挂名替身、数字空壳或新招牌出镜揽誉，后台由隐身主体操控或延续旧结构。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "前台展示主体与后台实际输出/控制主体分离",
+        "借新壳、假替身或双簧配合掩盖真实操盘方与责任归属"
+      ],
+      "exclusions": [
+        "假借不可核实的外部高阶权威吓人（→B8a 借名行动）",
+        "把强权诱入火力点替自己挨揍（→B17c 诱敌盲打挡刀）"
+      ],
+      "text": "借壳代演/双簧充门面：前台摆放挂名替身、数字空壳或新招牌出镜揽誉，后台由隐身主体操控或延续旧结构。",
+      "facets": {
+        "act_family": "依附/胁迫",
+        "act": "前台代演",
+        "object": "门面身份/壳资源",
+        "time": "*",
+        "direction": "幕后→前台",
+        "agent": "幕后操盘方",
+        "polarity": "*",
+        "code": "COE-FRONT-WILD-SELF"
+      }
+    },
+    "B17c": {
+      "name": "诱敌盲打/替身挡刀",
+      "domain": "博弈/策略",
+      "one_line": "推出顶替者代受灾祸，或悄然把强权第三方换入敌方盲打靶位借力反制攻击者。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "攻击或灾祸即将落向原定位置",
+        "通过李代桃僵顶替或换位诱导，让替代方承接火力（或诱使攻击者误击强权）"
+      ],
+      "exclusions": [
+        "伪造罪证诬告对方违规（→B17a 伪证栽赃）",
+        "对立双方自发死磕让旁观渔翁捡漏（→B64 鹬蚌相争）"
+      ],
+      "text": "诱敌盲打/替身挡刀：推出顶替者代受灾祸，或悄然把强权第三方换入敌方盲打靶位借力反制攻击者。",
+      "facets": {
+        "act_family": "依附/胁迫",
+        "act": "换位挡刀",
+        "object": "打击焦点/灾祸",
+        "time": "当下",
+        "direction": "火力转嫁",
+        "agent": "设局方",
+        "polarity": "*",
+        "code": "COE-DECOY-CUR-SELF"
+      }
+    },
+    "B12a": {
+      "name": "装弱卖惨/失控碰瓷索取",
+      "domain": "博弈/心理胁迫",
+      "one_line": "主动伪装无能为力、病弱弃婴或发疯崩溃姿态，绑架同情心或用失控感逼对方让步。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "主体刻意展现“臣妾做不到”、弱小无助或情绪失控表演",
+        "以此豁免自身责任或迫使对方让渡资源与特权"
+      ],
+      "exclusions": [
+        "真把事态闹成公共危机触发维稳妥协（→B29 按闹分配）",
+        "揪住对方考核/体面软肋令其投鼠忌器（→B12b 投鼠忌器拿捏）"
+      ],
+      "text": "装弱卖惨/失控碰瓷索取：主动伪装无能为力、病弱弃婴或发疯崩溃姿态，绑架同情心或用失控感逼对方让步。",
+      "facets": {
+        "act_family": "依附/胁迫",
+        "act": "示弱胁迫",
+        "object": "同情心/豁免权",
+        "time": "当下",
+        "direction": "弱姿→强索",
+        "agent": "示弱方",
+        "polarity": "负向",
+        "code": "COE-WEAK-CUR-SELF"
+      }
+    },
+    "B12b": {
+      "name": "投鼠忌器/借软肋反向拿捏",
+      "domain": "博弈/制度软肋",
+      "one_line": "利用好人讲道义、体面人重面子或执行者零容忍KPI软肋，反向捆住强者手脚。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 4,
+      "conditions": [
+        "强者受制于道义规则、体面身份或“碎一盘即受罚”的考核红线",
+        "对手精准卡住该软肋施压、扣道德大帽或贴身护盘，令强者不敢还手"
+      ],
+      "exclusions": [
+        "单纯装可怜博取同情（→B12a 装弱卖惨）",
+        "面临削减预算故意砍民生刚需逼停改革（→B48 华盛顿纪念碑）"
+      ],
+      "text": "投鼠忌器/借软肋反向拿捏：利用好人讲道义、体面人重面子或执行者零容忍KPI软肋，反向捆住强者手脚。",
+      "facets": {
+        "act_family": "依附/胁迫",
+        "act": "软肋拿捏",
+        "object": "道德/体面/考核软肋",
+        "time": "当下",
+        "direction": "持器→制强",
+        "agent": "博弈方",
+        "polarity": "负向",
+        "code": "COE-SHIELD-CUR-SELF"
+      }
+    },
+    "B31a": {
+      "name": "废话敷衍/沟通语义抽空",
+      "domain": "语言/人际沟通",
+      "one_line": "保留完整语法回复或已读动作，但故意抽空实质信息量或答非所问以消解沟通压力。",
+      "level": "个体行动",
+      "active": true,
+      "card_count": 4,
+      "conditions": [
+        "存在明确提问、追问或严肃沟通场景",
+        "用同义反复废话、错位乱回或抽象梗完成“形式回复”，实质信息为零"
+      ],
+      "exclusions": [
+        "机构危机公关统一套用免责八股模板（→B23 模板话术）",
+        "基层摆拍造台账、刷绿漆应付上级考核验收（→B31b 刷漆迎检/留痕空转）"
+      ],
+      "text": "废话敷衍/沟通语义抽空：保留完整语法回复或已读动作，但故意抽空实质信息量或答非所问以消解沟通压力。",
+      "facets": {
+        "act_family": "指称/符号",
+        "act": "语义抽空",
+        "object": "话语沟通",
+        "time": "当下",
+        "direction": "*",
+        "agent": "回复者",
+        "polarity": "*",
+        "code": "SYM-EMPTY-CUR-SELF"
+      }
+    },
+    "B31b": {
+      "name": "刷漆迎检/留痕台账空转",
+      "domain": "制度/科层考核",
+      "one_line": "为应付僵化抽检或痕迹主义考核，用拍照台账、表面涂装或空转仪式替代解决实际问题。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "面临上级指标验收、工作留痕要求或形式化绩效考核",
+        "留痕台账、表面布景或点击仪式完备满分，但核心业务实质进展为零"
+      ],
+      "exclusions": [
+        "日常聊天用废话敷衍（→B31a 废话敷衍）",
+        "为刷除害赏金故意人工繁殖害虫制造真祸患（→B47 眼镜蛇效应）"
+      ],
+      "text": "刷漆迎检/留痕台账空转：为应付僵化抽检或痕迹主义考核，用拍照台账、表面涂装或空转仪式替代解决实际问题。",
+      "facets": {
+        "act_family": "指称/符号",
+        "act": "留痕替实",
+        "object": "考核指标/治理实绩",
+        "time": "当下",
+        "direction": "名→实",
+        "agent": "执行机构/个体",
+        "polarity": "负向",
+        "code": "SYM-POTEM-CUR-ORG"
+      }
+    },
+    "B2a": {
+      "name": "刺客宰客/低槛诱入高索赔",
+      "domain": "契约/交易锁定",
+      "one_line": "前期隐瞒真实高价或凭低门槛诱使对方发生沉没绑定，在结账交割或退场时祭出暗标重锤宰割。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 4,
+      "conditions": [
+        "进入或拿取阶段隐藏真实价格/苛刻扣费标准，或对熟客暗中加价",
+        "待交易既成事实或退租离场时单方高价索赔（Hold-up 敲竹杠）"
+      ],
+      "exclusions": [
+        "总量明牌不变、仅靠改切分顺序制造划算幻觉（→B2b 朝三暮四）",
+        "公开标天价把全行业心理参考价往上拉（→B63 价格锚定）"
+      ],
+      "text": "刺客宰客/低槛诱入高索赔：前期隐瞒真实高价或凭低门槛诱使对方发生沉没绑定，在结账交割或退场时祭出暗标重锤宰割。",
+      "facets": {
+        "act_family": "资源/利益",
+        "act": "诱入敲竹杠",
+        "object": "结算定价/退场押金",
+        "time": "跨期",
+        "direction": "低诱→高宰",
+        "agent": "交易设局方",
+        "polarity": "负向",
+        "code": "RES-HOLDUP-SPAN-SELF"
+      }
+    },
+    "B2b": {
+      "name": "朝三暮四/切分幻觉与先予后取",
+      "domain": "契约/心理账户",
+      "one_line": "调整给付次序或形式让接受方误以为占了便宜，实则总量未变或从后续规则与消费中全额收回。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 6,
+      "conditions": [
+        "先给小利/代金券，或调换早晚/休假调休切分形式",
+        "实际总净收益未增加，成本由受众自身买单或后续规则回收"
+      ],
+      "exclusions": [
+        "隐瞒标价在结账退场时突袭天价罚单（→B2a 刺客宰客）",
+        "真金白银先行销毁沉没成本自证诚信（→B43 昂贵信号）"
+      ],
+      "text": "朝三暮四/切分幻觉与先予后取：调整给付次序或形式让接受方误以为占了便宜，实则总量未变或从后续规则与消费中全额收回。",
+      "facets": {
+        "act_family": "资源/利益",
+        "act": "先给后取",
+        "object": "利益总量/切分感知",
+        "time": "跨期",
+        "direction": "予名→取实",
+        "agent": "规则制定方",
+        "polarity": "*",
+        "code": "RES-ILLUS-SPAN-SELF"
+      }
+    },
+    "B40": {
+      "name": "信息传递有损/科层衰减",
+      "domain": "信息/组织协调",
+      "one_line": "指令或事实经多级科层与链式转述按指数率衰减变形，纵使上下无逆反亦导致末端失真与尾大不掉。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 7,
+      "conditions": [
+        "信息、政策或原貌需跨越多个中间层级或长链节点逐跳传递",
+        "每跳产生微小截断、迎合滤波或层层加码，累积致末端严重走样或中枢调度失灵"
+      ],
+      "exclusions": [
+        "下级蓄意抗命搞对抗或架空夺权（→B3a1 阳奉阴违 / B7a 养虎失控）",
+        "单一源头水军故意复制刷屏造假（→B5 伪共识）",
+        "故意截取半句话换语境曲解原意（→B10 语境漂移）"
+      ],
+      "text": "信息传递有损/科层衰减：指令或事实经多级科层与链式转述按指数率衰减变形，纵使上下无逆反亦导致末端失真与尾大不掉。",
+      "facets": {
+        "act_family": "信息/信号",
+        "act": "多级传递衰减",
+        "object": "指令/原始信息",
+        "time": "跨期",
+        "direction": "源头→多跳失真",
+        "agent": "多级信道/科层链",
+        "polarity": "负向",
+        "code": "INF-LOSSY-SPAN-CHAN"
+      }
+    },
+    "B41": {
+      "name": "自发秩序/价格出清",
+      "domain": "信息/市场协调",
+      "one_line": "无需中央全知指令，分散供需与价格负反馈自发协调资源并刺破虚高泡沫（反讽时指甩锅市场免责）。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "成千上万分散个体依据局部价格与性价比信号自主用脚投票",
+        "偏离真实价值的虚高定价或短缺经滞销、贬值与竞争自发出清回归均衡"
+      ],
+      "exclusions": [
+        "科层多级指令衰减失灵（→B40 信息传递有损，对偶反极）",
+        "高价标杆把全行业心理参考价往上垫高（→B63 价格锚定）"
+      ],
+      "text": "自发秩序/价格出清：无需中央全知指令，分散供需与价格负反馈自发协调资源并刺破虚高泡沫（反讽时指甩锅市场免责）。",
+      "facets": {
+        "act_family": "信息/信号",
+        "act": "分布式反馈出清",
+        "object": "价格/供需秩序",
+        "time": "跨期",
+        "direction": "分散信号→全局均衡",
+        "agent": "分布式市场主体",
+        "polarity": "*",
+        "code": "INF-HAYEK-SPAN-MKT"
+      }
+    },
+    "B42": {
+      "name": "教条越界/纸上谈兵",
+      "domain": "信息/认知边界",
+      "one_line": "迷信静态书本公式、尺码图纸或顶层极简指标，强行套用于高摩擦动态现场而惨败。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "决策者手握脱离一线情境的书本理论、静态图纸或死板SOP",
+        "无视现场动态博弈与摩擦反例，宁信图纸不信现实导致翻车"
+      ],
+      "exclusions": [
+        "明知故犯做假台账糊弄上级检查（→B31b 刷漆迎检）",
+        "口头许诺本来就没打算兑现（→B9 空头许诺）"
+      ],
+      "text": "教条越界/纸上谈兵：迷信静态书本公式、尺码图纸或顶层极简指标，强行套用于高摩擦动态现场而惨败。",
+      "facets": {
+        "act_family": "信息/信号",
+        "act": "教条套用",
+        "object": "复杂博弈现场",
+        "time": "当下",
+        "direction": "静态图纸→动态现实",
+        "agent": "教条决策者",
+        "polarity": "负向",
+        "code": "INF-DOGMA-CUR-SELF"
+      }
+    },
+    "B43": {
+      "name": "昂贵信号/徙木立信",
+      "domain": "信息/可信度博弈",
+      "one_line": "主动先行承担骗子伪造不起的真金白银成本或自断退路，击穿信息不对称建立绝对可信度。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "处于低信任或真假混同环境，口头表态零可信度",
+        "主体主动投入高昂不可逆成本或自毁退路，释放不可伪造的诚意/实力信号"
+      ],
+      "exclusions": [
+        "零成本开空头支票画大饼（→B9 空头许诺，正反对偶）",
+        "先给小甜头只为后续关门宰客收回（→B2b 朝三暮四 / B2a 刺客宰客）"
+      ],
+      "text": "昂贵信号/徙木立信：主动先行承担骗子伪造不起的真金白银成本或自断退路，击穿信息不对称建立绝对可信度。",
+      "facets": {
+        "act_family": "信息/信号",
+        "act": "高成本自证",
+        "object": "承诺可信度",
+        "time": "当下",
+        "direction": "烧成本→立信任",
+        "agent": "信号发送方",
+        "polarity": "正向",
+        "code": "INF-SIGNAL-CUR-SEND"
+      }
+    },
+    "B44": {
+      "name": "机制甄别/试金石分流",
+      "domain": "信息/机制设计",
+      "one_line": "无信息优势方主动设计差异化成本或痛感菜单，迫使隐藏真实类型的对象自选分流自曝底牌。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "庄家或裁判起初分不清对方的真实底牌、需求刚性或忠奸真伪",
+        "通过设置不同类型承受代价截然不同的规则门槛，让对方在自利选择中自动显形"
+      ],
+      "exclusions": [
+        "信号发送方自己烧钱证明自己（→B43 昂贵信号，主客方向相反）",
+        "故意泼脏水逼无辜者剖腹自残（→B66 举证倒置陷阱）"
+      ],
+      "text": "机制甄别/试金石分流：无信息优势方主动设计差异化成本或痛感菜单，迫使隐藏真实类型的对象自选分流自曝底牌。",
+      "facets": {
+        "act_family": "信息/信号",
+        "act": "设槛甄别",
+        "object": "隐藏真实类型",
+        "time": "当下",
+        "direction": "规则菜单→自选显形",
+        "agent": "机制设计方",
+        "polarity": "*",
+        "code": "INF-SCREEN-CUR-DSGN"
+      }
+    },
+    "B45": {
+      "name": "信息洪流藏针/噪音淹没",
+      "domain": "信息/注意力博弈",
+      "one_line": "不隐瞒封禁核心信息，反而100%形式公开并倾倒海量冗余废纸或八卦噪音，耗尽对手检索与注意力带宽。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "关键真凭实据或敏感事项在形式上并未被隐藏删除",
+        "人为制造巨量无序案卷、冗长公文或刷屏噪音将其深埋淹没"
+      ],
+      "exclusions": [
+        "完全黑箱隐藏规则与概率拒绝公开（→B28 规则黑箱，正反对偶）",
+        "水军重复刷同一假结论制造伪共识（→B5 伪共识）"
+      ],
+      "text": "信息洪流藏针/噪音淹没：不隐瞒封禁核心信息，反而100%形式公开并倾倒海量冗余废纸或八卦噪音，耗尽对手检索与注意力带宽。",
+      "facets": {
+        "act_family": "信息/信号",
+        "act": "冗余淹没",
+        "object": "检索算力/注意力",
+        "time": "当下",
+        "direction": "海量噪音→淹没真凭",
+        "agent": "控场方",
+        "polarity": "负向",
+        "code": "INF-FLOOD-CUR-CTRL"
+      }
+    },
+    "B46": {
+      "name": "道德风险/刚兑飙车",
+      "domain": "制度/风险激励",
+      "one_line": "外部救市兜底或安全防护消除了下行惩罚，诱发当事人在事前加倍鲁莽冒险与软预算扩张。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "主体确信出事后有央行、上级财政、保险或安全装备替其兜底止损",
+        "因下行风险被屏蔽而主动放大杠杆、降低审慎度激进飙车"
+      ],
+      "exclusions": [
+        "出事后把既有债务损失甩给无辜外部弱者（→B37a/b 成本外化，事前事后对偶）",
+        "纯因盲目乐观而非兜底承诺导致挤兑（→B56 自我实现挤兑）"
+      ],
+      "text": "道德风险/刚兑飙车：外部救市兜底或安全防护消除了下行惩罚，诱发当事人在事前加倍鲁莽冒险与软预算扩张。",
+      "facets": {
+        "act_family": "契约/激励",
+        "act": "恃兜底冒进",
+        "object": "下行风险纪律",
+        "time": "跨期",
+        "direction": "兜底承诺→激进冒险",
+        "agent": "被兜底方",
+        "polarity": "负向",
+        "code": "INC-MORAL-SPAN-AGNT"
+      }
+    },
+    "B47": {
+      "name": "眼镜蛇效应/养寇自重",
+      "domain": "制度/逆向激励",
+      "one_line": "按治乱除害数量发赏或拨款，反诱发执行方人工繁育祸患、与灰产乱源共生以保预算与抽成。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "制度将赏金、编制预算或罚款收费直接挂钩于问题/寇患的存在与查处量",
+        "治理者或套利者故意养寇留患、形成治乱灰色利益闭环"
+      ],
+      "exclusions": [
+        "只刷表面假台账而不制造真祸患（→B31b 刷漆迎检）",
+        "引入外部工具失控把宿主拆毁（→B7a 养虎失控）"
+      ],
+      "text": "眼镜蛇效应/养寇自重：按治乱除害数量发赏或拨款，反诱发执行方人工繁育祸患、与灰产乱源共生以保预算与抽成。",
+      "facets": {
+        "act_family": "契约/激励",
+        "act": "逆向养患",
+        "object": "问题源/编制预算",
+        "time": "跨期",
+        "direction": "除害激励→人为造害",
+        "agent": "寻赏者/治乱机构",
+        "polarity": "负向",
+        "code": "INC-COBRA-SPAN-AGNT"
+      }
+    },
+    "B48": {
+      "name": "华盛顿纪念碑/设卡寻租",
+      "domain": "制度/官僚博弈",
+      "one_line": "遇精简改革故意保冗员而专砍最痛民生刚需逼停裁撤，或在必经通道人为设卡收买路钱。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "垄断节点掌握公共服务开关或必经审批接口",
+        "面对削减整顿时优先切断最显眼刚需挟持民意抗改，或凭空设障抽取过路租金"
+      ],
+      "exclusions": [
+        "打通壁垒降低交易摩擦实现共赢（→B68 破壁合流，正反对偶）",
+        "弱者借自身软肋求保命（→B12b 投鼠忌器）"
+      ],
+      "text": "华盛顿纪念碑/设卡寻租：遇精简改革故意保冗员而专砍最痛民生刚需逼停裁撤，或在必经通道人为设卡收买路钱。",
+      "facets": {
+        "act_family": "契约/激励",
+        "act": "砍痛点/设卡寻租",
+        "object": "刚需通道/过路租金",
+        "time": "当下",
+        "direction": "制造痛感→逼退改革",
+        "agent": "垄断官僚/平台节点",
+        "polarity": "负向",
+        "code": "INC-MONUM-CUR-BURE"
+      }
+    },
+    "B49": {
+      "name": "赢家诅咒/白象包袱",
+      "domain": "契约/资产估值",
+      "one_line": "费尽心机竞拍或获赐的名义战利品与排面资产，因养护与退出成本远超收益，反把赢家拖入泥潭。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 4,
+      "conditions": [
+        "主体在竞夺、邀功或扩张中成功拿到某项高排面标的或力量",
+        "事后发现其日常供养损耗惊人且碍于规则/面子无法甩脱（请神容易送神难）"
+      ],
+      "exclusions": [
+        "因舍不得过去已亏掉的钱而主动继续加注（→B62 沉没成本死扛）",
+        "被引入力量产生自主意识叛变攻击宿主（→B7a 养虎失控）"
+      ],
+      "text": "赢家诅咒/白象包袱：费尽心机竞拍或获赐的名义战利品与排面资产，因养护与退出成本远超收益，反把赢家拖入泥潭。",
+      "facets": {
+        "act_family": "资源/利益",
+        "act": "获赐负资产",
+        "object": "高维护包袱标的",
+        "time": "跨期",
+        "direction": "名义得胜→实质拖垮",
+        "agent": "中标者/受赐方",
+        "polarity": "负向",
+        "code": "RES-WHITE-SPAN-WINR"
+      }
+    },
+    "B50": {
+      "name": "高压淬火/鲶鱼反脆弱",
+      "domain": "系统/生态演化",
+      "one_line": "适度外部天敌、竞争冲击与生存危机打破内部惰性，激活系统负反馈调节与超量进化。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "系统面临持续但未致命的外部竞争者、封锁压力或环境波动",
+        "外部选择压倒逼内部淘汰冗余、凝聚协同并实现能力跃升"
+      ],
+      "exclusions": [
+        "外部天敌清零在绝对安逸中退化灭绝（→B51 温室退化/死于安乐，正反对偶）",
+        "同质个体恶性内卷耗尽公共池（→B20 公地悲剧）"
+      ],
+      "text": "高压淬火/鲶鱼反脆弱：适度外部天敌、竞争冲击与生存危机打破内部惰性，激活系统负反馈调节与超量进化。",
+      "facets": {
+        "act_family": "系统/演化",
+        "act": "高压激活进化",
+        "object": "系统韧性/竞争力",
+        "time": "跨期",
+        "direction": "外部压力→内部进化",
+        "agent": "演化系统/共同体",
+        "polarity": "正向",
+        "code": "SYS-ANTIF-SPAN-ECO"
+      }
+    },
+    "B51": {
+      "name": "温室退化/死于安乐",
+      "domain": "系统/生态演化",
+      "one_line": "外部天敌与负反馈彻底消失或危险以慢变量腐蚀，使共同体在绝对安逸中警觉丧失、内耗沉沦而自亡。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 4,
+      "conditions": [
+        "处于无外患竞争的丰裕温室，或环境恶化极其缓慢低于痛感阈值",
+        "无需反派阴谋破坏，系统因内部松弛、行为沉沦或麻痹自发走向衰亡"
+      ],
+      "exclusions": [
+        "高压竞争激活系统升级（→B50 高压淬火/生于忧患，正反对偶）",
+        "旧业务太赚钱导致利益集团主动扼杀新业务（→B52 成功陷阱/路径自锁）"
+      ],
+      "text": "温室退化/死于安乐：外部天敌与负反馈彻底消失或危险以慢变量腐蚀，使共同体在绝对安逸中警觉丧失、内耗沉沦而自亡。",
+      "facets": {
+        "act_family": "系统/演化",
+        "act": "无压退化",
+        "object": "组织活力/生存本能",
+        "time": "跨期",
+        "direction": "安逸无压→内耗衰亡",
+        "agent": "温室群体/系统",
+        "polarity": "负向",
+        "code": "SYS-DECAY-SPAN-ECO"
+      }
+    },
+    "B52": {
+      "name": "成功陷阱/路径自锁",
+      "domain": "系统/技术锁定",
+      "one_line": "旧范式主业越成功、存量利益链越庞大，转换成本与内部既得利益越自动绞杀自我革新的新芽。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "组织或技术体系在上一代范式中拥有高利润护城河、庞大就业盘或配套生态",
+        "面对颠覆性新范式时，因怕冲击存量奶酪或历史接口锁定而拒绝转向直至被淘汰"
+      ],
+      "exclusions": [
+        "纯无所事事享乐退化（→B51 温室退化）",
+        "外部制度用资格合同卡死弱势个人不准走（→B25 制度性依附）"
+      ],
+      "text": "成功陷阱/路径自锁：旧范式主业越成功、存量利益链越庞大，转换成本与内部既得利益越自动绞杀自我革新的新芽。",
+      "facets": {
+        "act_family": "系统/演化",
+        "act": "存量自锁",
+        "object": "范式转型/技术升级",
+        "time": "跨期",
+        "direction": "旧成功→扼杀新变",
+        "agent": "行业霸主/存量生态",
+        "polarity": "负向",
+        "code": "SYS-LOCK-SPAN-INCUM"
+      }
+    },
+    "B53": {
+      "name": "马太效应/头部虹吸",
+      "domain": "系统/正反馈极化",
+      "one_line": "初始微弱排名或规模优势持续撬动新增资源倾斜，形成富者愈富、长尾枯竭的正反馈极化。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "资源分配、算法推荐或人才流动按既有存量声望/规模加权倾斜",
+        "头部节点持续抽干周边与长尾存量，两极分化自我强化"
+      ],
+      "exclusions": [
+        "对称个体争抢无主公地致全体归零（→B20 公地悲剧）",
+        "打通标准让所有接入节点共同受益（→B68 破壁合流）"
+      ],
+      "text": "马太效应/头部虹吸：初始微弱排名或规模优势持续撬动新增资源倾斜，形成富者愈富、长尾枯竭的正反馈极化。",
+      "facets": {
+        "act_family": "系统/演化",
+        "act": "正反馈虹吸",
+        "object": "资源/注意力分布",
+        "time": "跨期",
+        "direction": "初始优势→两极分化",
+        "agent": "系统分配机制",
+        "polarity": "负向",
+        "code": "SYS-MATTH-SPAN-SYS"
+      }
+    },
+    "B54": {
+      "name": "饮鸩止渴/短视补丁",
+      "domain": "系统/延迟反噬",
+      "one_line": "依赖外部输血或止痛猛药短期压住表面危机，却废掉自身造血机能并在延迟后引爆更大崩盘。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "为缓解眼前匮乏或冲短期规模，采取透支根基或纯靠外部输血的捷径补丁",
+        "补丁本身破坏底层造血生态，待输血中断或毒性发作时后路尽断"
+      ],
+      "exclusions": [
+        "纯无业务底座借新债还旧债的金融空转（→B38 庞氏空转）",
+        "事前明知有央行兜底而故意赌博（→B46 道德风险）"
+      ],
+      "text": "饮鸩止渴/短视补丁：依赖外部输血或止痛猛药短期压住表面危机，却废掉自身造血机能并在延迟后引爆更大崩盘。",
+      "facets": {
+        "act_family": "系统/演化",
+        "act": "短视透支",
+        "object": "底层造血能力",
+        "time": "跨期",
+        "direction": "短期止痛→长期断路",
+        "agent": "短视决策方",
+        "polarity": "负向",
+        "code": "SYS-FIXFAIL-SPAN-SELF"
+      }
+    },
+    "B55": {
+      "name": "不可能三角/守恒硬约束",
+      "domain": "系统/结构权衡",
+      "one_line": "受物理守恒与逻辑结构硬约束限制，多项极值目标无法同时拉满，强求既要又要必然崩盘或逼出造假。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "存在相互排斥或受总量守恒约束的多维指标（如好、快、省或投入与产出）",
+        "指出不可能全占的客观边界，或讽刺无视守恒硬要“马儿跑又不吃草”的妄念"
+      ],
+      "exclusions": [
+        "通过重排配对顺序在局部三局两胜巧赢对手（→B69 错位竞争）",
+        "改变分配说法欺骗受众总量感知（→B2b 朝三暮四）"
+      ],
+      "text": "不可能三角/守恒硬约束：受物理守恒与逻辑结构硬约束限制，多项极值目标无法同时拉满，强求既要又要必然崩盘或逼出造假。",
+      "facets": {
+        "act_family": "系统/演化",
+        "act": "硬约束权衡",
+        "object": "多维互斥目标",
+        "time": "*",
+        "direction": "*",
+        "agent": "*",
+        "polarity": "*",
+        "code": "SYS-TRILEM-WILD-SYS"
+      }
+    },
+    "B56": {
+      "name": "自我实现预言/恐慌挤兑",
+      "domain": "群体/信念反馈",
+      "one_line": "原本不成立的崩盘或缺货传言驱动群体预防性抢跑自保，集体行动本身亲手把假恐慌变成真现实。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "初始时刻系统的客观基本面并未断裂",
+        "个体因预期他人会抢兑/囤货而争先行动，合力抽干流动性坐实原预言"
+      ],
+      "exclusions": [
+        "事前预警促使有效防范从而让预言落空（→B57 自我挫败预言，正反对偶）",
+        "胜负已见分晓后的顺风站队（→B13 结果显形跟风）"
+      ],
+      "text": "自我实现预言/恐慌挤兑：原本不成立的崩盘或缺货传言驱动群体预防性抢跑自保，集体行动本身亲手把假恐慌变成真现实。",
+      "facets": {
+        "act_family": "共识/认知",
+        "act": "预期自证",
+        "object": "流动性/供需现实",
+        "time": "跨期",
+        "direction": "主观预期→制造现实",
+        "agent": "恐慌群体",
+        "polarity": "负向",
+        "code": "COG-SELFFUL-SPAN-GRP"
+      }
+    },
+    "B57": {
+      "name": "自我挫败预言/曲突徙薪",
+      "domain": "群体/归因错位",
+      "one_line": "事前预警与根源防御太成功使灾祸根本未发生，防御者反因“没惊险场面”被质疑无功甚至遭裁撤。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "治未病者提前铲除隐患使系统平稳无事",
+        "旁观者或考核方将“平安无事”误判为“本来就没风险”，冷落防火者而重赏事后救火者"
+      ],
+      "exclusions": [
+        "假警报乱喊一通穿帮致信用破产（→B58 预警疲劳/狼来了）",
+        "恐慌预期亲手制造灾难（→B56 自我实现预言，正反对偶）"
+      ],
+      "text": "自我挫败预言/曲突徙薪：事前预警与根源防御太成功使灾祸根本未发生，防御者反因“没惊险场面”被质疑无功甚至遭裁撤。",
+      "facets": {
+        "act_family": "共识/认知",
+        "act": "防患反隐功",
+        "object": "预防功劳评价",
+        "time": "跨期",
+        "direction": "防患成功→被判无功",
+        "agent": "预防者/考核方",
+        "polarity": "负向",
+        "code": "COG-SELFDEF-SPAN-GRP"
+      }
+    },
+    "B58": {
+      "name": "预警疲劳/狼来了脱敏",
+      "domain": "群体/信号信用",
+      "one_line": "虚假、戏谑或过度敏感的高危警报反复触发耗尽信道信任，导致真灰犀牛降临时遭全员麻木漏判。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 4,
+      "conditions": [
+        "前期多次发出无实质危险的狼来了警报或高频无效弹窗",
+        "受众建立习惯性忽略机制，真危机到来时同信道真信号完全失效"
+      ],
+      "exclusions": [
+        "重复刷假好评让人信以为真（→B5 伪共识，结果相反）",
+        "防患太成功没出事被嫌多余（→B57 曲突徙薪）"
+      ],
+      "text": "预警疲劳/狼来了脱敏：虚假、戏谑或过度敏感的高危警报反复触发耗尽信道信任，导致真灰犀牛降临时遭全员麻木漏判。",
+      "facets": {
+        "act_family": "信息/信号",
+        "act": "警报透支脱敏",
+        "object": "预警信道信用",
+        "time": "跨期",
+        "direction": "高频假警→真危漏判",
+        "agent": "发警者/接收群体",
+        "polarity": "负向",
+        "code": "INF-CRYWOLF-SPAN-GRP"
+      }
+    },
+    "B59": {
+      "name": "多数无知/皇帝的新衣",
+      "domain": "群体/伪装共识",
+      "one_line": "并无单源水军刷量，但每个真人因怕显得愚蠢或异类而隐藏怀疑、互相配合表忠，维持一戳即破的伪共识。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "群体内大多数人私下都察觉荒谬或不认同",
+        "因畏惧社交孤立或政治风险而公开附和，彼此把别人的违心附和当成真民意"
+      ],
+      "exclusions": [
+        "单一源头批量注册机器水军刷屏造势（→B5 伪共识，成因不同）",
+        "局外人听不懂圈内黑话（→B4a5 狗哨隐语）"
+      ],
+      "text": "多数无知/皇帝的新衣：并无单源水军刷量，但每个真人因怕显得愚蠢或异类而隐藏怀疑、互相配合表忠，维持一戳即破的伪共识。",
+      "facets": {
+        "act_family": "共识/认知",
+        "act": "偏好伪装",
+        "object": "公共表态共识",
+        "time": "当下",
+        "direction": "私疑→公赞",
+        "agent": "群体成员",
+        "polarity": "负向",
+        "code": "COG-EMPEROR-CUR-GRP"
+      }
+    },
+    "B60": {
+      "name": "责任分散/三个和尚",
+      "domain": "群体/集体行动",
+      "one_line": "人人在场却缺乏排他单点主责，每个人都指望别人出手或混在编制里搭便车，终致集体停摆。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "存在多人共担的公共事务、危机救援或大锅饭合奏编制",
+        "在场人数越多个体责任感越薄，全员旁观推诿导致断水停摆"
+      ],
+      "exclusions": [
+        "系统出事后把集体黑锅强扣给一个临时工（→B8c 归因转移，正反对偶）",
+        "人人争抢超额抽取公共资源（→B20 公地悲剧，过度作为vs全员不作为）"
+      ],
+      "text": "责任分散/三个和尚：人人在场却缺乏排他单点主责，每个人都指望别人出手或混在编制里搭便车，终致集体停摆。",
+      "facets": {
+        "act_family": "责任/归因",
+        "act": "责任稀释搭便车",
+        "object": "公共协作义务",
+        "time": "当下",
+        "direction": "人多→无人担责",
+        "agent": "在场群体",
+        "polarity": "负向",
+        "code": "RSP-BYSTAND-CUR-GRP"
+      }
+    },
+    "B61": {
+      "name": "酸葡萄/阿Q精神胜利",
+      "domain": "心理/认知失调",
+      "one_line": "客观求而不得或受挫受辱却无力改变现实时，自动篡改主观评价标准宣称“本来就不稀罕/精神上我赢了”。",
+      "level": "个体行动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "主体在现实博弈中求取失败、受损或处于无力反抗的弱势",
+        "向内扭曲偏好贬低目标物（葡萄是酸的）或在幻想中重新定义胜利以消除认知失调"
+      ],
+      "exclusions": [
+        "掌握权力的机构对外重新命名掩盖裁员压榨（→B4a3 委婉包装）",
+        "拥有优渥条件却故意假装抱怨炫耀（→B3a4 凡尔赛表演）"
+      ],
+      "text": "酸葡萄/阿Q精神胜利：客观求而不得或受挫受辱却无力改变现实时，自动篡改主观评价标准宣称“本来就不稀罕/精神上我赢了”。",
+      "facets": {
+        "act_family": "共识/认知",
+        "act": "适应性自欺",
+        "object": "受挫现实/主观偏好",
+        "time": "事后",
+        "direction": "实败→心赢",
+        "agent": "受挫个体",
+        "polarity": "负向",
+        "code": "COG-SOUR-POST-SELF"
+      }
+    },
+    "B62": {
+      "name": "沉没成本死扛/来都来了",
+      "domain": "心理/跨期决策",
+      "one_line": "并非外部规则禁止退出，纯因舍不得过去已付出的不可收回时间、金钱或面子，继续往败局里追加投入。",
+      "level": "个体行动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "前期已发生不可回收的时间、金钱或声誉沉没投入，且当前项目明显踩雷亏损",
+        "在完全拥有退出自由时，以“来都来了/不能白亏”为由硬着头皮继续追加成本"
+      ],
+      "exclusions": [
+        "外部制度资格或高额违约金强行锁死不准退出（→B25 制度性依附）",
+        "商家隐藏标价在退场时突袭敲诈（→B2a 刺客宰客）"
+      ],
+      "text": "沉没成本死扛/来都来了：并非外部规则禁止退出，纯因舍不得过去已付出的不可收回时间、金钱或面子，继续往败局里追加投入。",
+      "facets": {
+        "act_family": "资源/利益",
+        "act": "沉没追加",
+        "object": "止损决策",
+        "time": "跨期",
+        "direction": "旧亏→绑架新投",
+        "agent": "决策个体/组织",
+        "polarity": "负向",
+        "code": "RES-SUNK-SPAN-SELF"
+      }
+    },
+    "B63": {
+      "name": "价格锚定/参考系漂移",
+      "domain": "心理/市场定价",
+      "one_line": "极端高价标杆或先发漫天开价重塑受众与行业的心理参考坐标，把原本嫌贵的次高价衬托得合理并挤出平价带。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "先抛出极端高价单品、网红刺客高标或掀屋顶式极端提议作为初始锚点",
+        "全品类跟随提价或受众心理水位上移，使次高价显得划算、原平价区间消失"
+      ],
+      "exclusions": [
+        "结账时隐藏标价突袭单次顾客（→B2a 刺客宰客）",
+        "高价泡沫因无人买单滞销破产回归价值（→B41 自发秩序出清）"
+      ],
+      "text": "价格锚定/参考系漂移：极端高价标杆或先发漫天开价重塑受众与行业的心理参考坐标，把原本嫌贵的次高价衬托得合理并挤出平价带。",
+      "facets": {
+        "act_family": "共识/认知",
+        "act": "锚点抬升",
+        "object": "行业参考价/心理坐标",
+        "time": "跨期",
+        "direction": "高标锚点→基准上移",
+        "agent": "头部定价方/开价者",
+        "polarity": "负向",
+        "code": "COG-ANCHOR-SPAN-MKT"
+      }
+    },
+    "B64": {
+      "name": "鹬蚌相争/渔翁得利",
+      "domain": "博弈/三方均衡",
+      "one_line": "对立双强或同赛道玩家恶性死磕打烂主战场与信任，未卷入消耗的第三方或跨界平替零成本坐收全局。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "存在至少三方结构：主战场两方（或同业群雄）陷入高烈度对耗或共同搞砸品类口碑",
+        "场外第三方或跨界替代品不费吹灰之力接盘流失地盘与收益"
+      ],
+      "exclusions": [
+        "只有双方内卷同归于尽、无第三方获利赢家（→B20 公地悲剧）",
+        "主动把强权换进靶位替自己挨打（→B17c 诱敌盲打挡刀）"
+      ],
+      "text": "鹬蚌相争/渔翁得利：对立双强或同赛道玩家恶性死磕打烂主战场与信任，未卷入消耗的第三方或跨界平替零成本坐收全局。",
+      "facets": {
+        "act_family": "博弈/多方",
+        "act": "双耗肥三",
+        "object": "全局份额/渔翁红利",
+        "time": "跨期",
+        "direction": "双强互耗→三方坐收",
+        "agent": "第三方渔翁/平替",
+        "polarity": "*",
+        "code": "GAM-THIRDP-SPAN-TRD"
+      }
+    },
+    "B65": {
+      "name": "切香肠渐进越界",
+      "domain": "博弈/威慑边界",
+      "one_line": "不一次性触碰全面反击红线，而是把越界拆成单次不值得翻脸的极薄切片，渐进吞噬整条防线。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "防卫方设有高烈度终极反击红线，但对微小摩擦存在容忍阈值",
+        "进攻方故意小步慢切制造局部既成事实，令防卫方每一步都弃权退让直至底线归零"
+      ],
+      "exclusions": [
+        "无外部进攻者、系统自己在安逸中自然退化（→B51 温室退化）",
+        "事态未明朗前旁观拖延不表态（→B15 观望定性）"
+      ],
+      "text": "切香肠渐进越界：不一次性触碰全面反击红线，而是把越界拆成单次不值得翻脸的极薄切片，渐进吞噬整条防线。",
+      "facets": {
+        "act_family": "博弈/多方",
+        "act": "微幅切边越界",
+        "object": "红线威慑阈值",
+        "time": "跨期",
+        "direction": "薄切累积→吞没底线",
+        "agent": "渐进越界方",
+        "polarity": "负向",
+        "code": "GAM-SALAMI-SPAN-AGGR"
+      }
+    },
+    "B66": {
+      "name": "举证倒置/自证清白陷阱",
+      "domain": "话语/论证攻防",
+      "one_line": "指控方零成本抛出不可证伪污蔑（且将辩解定性为心虚），诱逼重名节者付出自毁代价自证清白。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "指控方不提供实锤证据，却把“证明自己没干过”的举证责任强压给被告",
+        "被告越是较真自证（剖腹验粉、公开全部隐私），承受的实质伤害越惨重"
+      ],
+      "exclusions": [
+        "伪造物理赃物塞进对方口袋借执法机关抓人（→B17a 伪证栽赃）",
+        "事实败露后喊抛开事实不谈退回常识（→B67 莫特与贝利）"
+      ],
+      "text": "举证倒置/自证清白陷阱：指控方零成本抛出不可证伪污蔑（且将辩解定性为心虚），诱逼重名节者付出自毁代价自证清白。",
+      "facets": {
+        "act_family": "定义/命名",
+        "act": "举证倒置逼证",
+        "object": "清白举证责任",
+        "time": "当下",
+        "direction": "零本指控→高损自证",
+        "agent": "构陷指控方",
+        "polarity": "负向",
+        "code": "DEF-KAFKA-CUR-ACCU"
+      }
+    },
+    "B67": {
+      "name": "莫特与贝利/进退双层话术",
+      "domain": "话语/诡辩防御",
+      "one_line": "顺风抛极端暴论吸睛，一旦核心事实被锤穿立刻喊“抛开事实不谈”退守无害常识高地或拉人比烂转移。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "初始抛出离谱暴论或虚假事实指控抢占道德/流量攻势",
+        "遭遇硬核事实反驳时不认错，瞬间切换回没人反对的正确废话或指认别人也烂"
+      ],
+      "exclusions": [
+        "同一句话同时对圈内外传不同意思（→B4a5 狗哨隐语）",
+        "公关部从一开始就发无信息量标准模板（→B23 模板话术）"
+      ],
+      "text": "莫特与贝利/进退双层话术：顺风抛极端暴论吸睛，一旦核心事实被锤穿立刻喊“抛开事实不谈”退守无害常识高地或拉人比烂转移。",
+      "facets": {
+        "act_family": "定义/命名",
+        "act": "暴论退守/比烂转移",
+        "object": "论辩命题边界",
+        "time": "当下",
+        "direction": "失守事实→退守姿态",
+        "agent": "诡辩方",
+        "polarity": "负向",
+        "code": "DEF-MOTTE-CUR-SOPH"
+      }
+    },
+    "B68": {
+      "name": "破壁合流/网络正外部性",
+      "domain": "协同/制度正和",
+      "one_line": "拆除割裂壁垒、统一接口标准或互补结盟，大幅削减交易摩擦并激发全网指数级正和增益。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "原本各自封闭割裂的主体或标准打通兼容接口、消除互信与度量壁垒",
+        "连接本身创造出远大于个体之和的正外部性与共同市场增量"
+      ],
+      "exclusions": [
+        "人为设卡制造摩擦收过路费（→B48 设卡寻租，正反对偶）",
+        "头部单向抽干周边资源导致长尾枯竭（→B53 马太虹吸）"
+      ],
+      "text": "破壁合流/网络正外部性：拆除割裂壁垒、统一接口标准或互补结盟，大幅削减交易摩擦并激发全网指数级正和增益。",
+      "facets": {
+        "act_family": "协同/巧解",
+        "act": "破壁互通",
+        "object": "标准接口/交易摩擦",
+        "time": "跨期",
+        "direction": "拆壁互通→正和涌现",
+        "agent": "协同网络/改革者",
+        "polarity": "正向",
+        "code": "SYN-NETWK-SPAN-POS"
+      }
+    },
+    "B69": {
+      "name": "错位竞争/换维破局",
+      "domain": "协同/非对称策略",
+      "one_line": "不在强敌优势主维度硬拼消耗，通过重排资源配对次序、攻其必救或深耕比较优势生态位实现破局。",
+      "level": "关系互动",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "在单一正面维度上存量实力不占优或面临红海死磕",
+        "主动重组出牌次序、切换竞争维度或发挥比较优势赢得全局最优解"
+      ],
+      "exclusions": [
+        "同维度对称加码内卷致两败俱伤（→B20 公地悲剧，正反对偶）",
+        "无视客观守恒妄想所有维度全占（→B55 不可能三角）"
+      ],
+      "text": "错位竞争/换维破局：不在强敌优势主维度硬拼消耗，通过重排资源配对次序、攻其必救或深耕比较优势生态位实现破局。",
+      "facets": {
+        "act_family": "协同/巧解",
+        "act": "换维错位",
+        "object": "竞争维度/配对结构",
+        "time": "当下",
+        "direction": "避强换维→全局胜出",
+        "agent": "策略破局方",
+        "polarity": "正向",
+        "code": "SYN-ASYMM-CUR-POS"
+      }
+    },
+    "B70": {
+      "name": "激励相容/分粥巧制",
+      "domain": "协同/机制设计",
+      "one_line": "不靠道德说教或高压盯防，通过重设分配次序与权责利绑定，让自利者唯有公平行事才最符合私利。",
+      "level": "系统聚合",
+      "active": true,
+      "card_count": 3,
+      "conditions": [
+        "承认参与者皆具自利动机，且传统监督严防成本极高",
+        "精巧设计规则（如掌勺者最后拿、按活人结运费），使个体逐利行为自然收敛于公共最优"
+      ],
+      "exclusions": [
+        "错设指标诱发人工养害套赏金（→B47 眼镜蛇效应，正反对偶）",
+        "设门槛只为把不同类型顾客筛开收费（→B44 机制甄别）"
+      ],
+      "text": "激励相容/分粥巧制：不靠道德说教或高压盯防，通过重设分配次序与权责利绑定，让自利者唯有公平行事才最符合私利。",
+      "facets": {
+        "act_family": "协同/巧解",
+        "act": "激励相容设计",
+        "object": "分配与计酬规则",
+        "time": "跨期",
+        "direction": "自利驱动→公利达成",
+        "agent": "制度设计者",
+        "polarity": "正向",
+        "code": "SYN-INCCMP-SPAN-POS"
+      }
+    }
+  },
+  "candidates": {
+    "反向同构/殊途同归": {
+      "name": "反向同构/殊途同归",
+      "domain": "价值论",
+      "one_line": "动机/路径相反，指向同一目的/结果",
+      "level": "关系互动",
+      "active": false,
+      "facets": {
+        "act_family": "资源/利益"
+      }
+    },
+    "非价格配给/情感竞价": {
+      "name": "非价格配给/情感竞价",
+      "domain": "价值论",
+      "one_line": "有价值物无法定价，分配靠非价格信号竞争",
+      "level": "系统聚合",
+      "active": false,
+      "facets": {
+        "act_family": "资源/利益"
+      }
+    },
+    "位置继承": {
+      "name": "位置继承",
+      "domain": "存在论",
+      "one_line": "个体被替换，位置/结构延续",
+      "level": "关系互动",
+      "active": false,
+      "facets": {
+        "act_family": "责任/归因"
+      }
+    },
+    "叙事分叉": {
+      "name": "叙事分叉",
+      "domain": "时间/行动",
+      "one_line": "同一事件两个互斥版本，必须二选一",
+      "level": "个体行动",
+      "active": false,
+      "facets": {
+        "act_family": "反噬/反转"
+      }
+    },
+    "存在性冲突": {
+      "name": "存在性冲突",
+      "domain": "政治/伦理",
+      "one_line": "一方要求另一方不存在，冲突不可交易",
+      "level": "关系互动",
+      "active": false,
+      "facets": {
+        "act_family": "责任/归因"
+      }
+    },
+    "盲人摸象/局部真相": {
+      "name": "盲人摸象/局部真相",
+      "domain": "认识论",
+      "level": "关系互动",
+      "one_line": "各自只接触到局部，把局部当成整体，得出彼此不同却各有依据的结论。",
+      "facets": {
+        "act_family": "共识/认知",
+        "act": "局部推断",
+        "object": "整体/真相",
+        "time": "无涉",
+        "direction": "无",
+        "agent": "群体",
+        "polarity": "双向",
+        "code": "COG-WHT-NONE-GRP-NONE"
+      },
+      "conditions": [
+        "存在多个观察者或视角",
+        "每个观察者只接触到局部的信息/片段",
+        "把局部结论当作整体结论（或各方争论谁对）"
+      ],
+      "exclusions": [
+        "只看到被筛选后的幸存样本（→B21 幸存者偏差）",
+        "只是数量重复把说法变成共识（→B5 伪共识）",
+        "同一符号脱离原语境产生新义（→B10 语境漂移）",
+        "事后重新定性（→B18 事后定义）"
+      ],
+      "active": false
+    },
+    "价格锚定/溢价扩散": {
+      "name": "价格锚定/溢价扩散",
+      "domain": "价值/符号",
+      "one_line": "单一高价品牌抬高行业参考价，消费者用新锚判断贵贱，低价带被挤出；溢价主要靠品牌/稀缺叙事，而非成本或性能差异。",
+      "level": "系统聚合",
+      "active": false,
+      "facets": {
+        "act_family": "资源/定价",
+        "act": "价格锚定",
+        "object": "价格/价值",
+        "time": "当前",
+        "direction": "上",
+        "agent": "平台/品牌",
+        "polarity": "双方"
+      },
+      "conditions": [
+        "出现显著高于原价格带的高价产品/品牌",
+        "高价被当作高端/稀缺/身份信号传播，竞品或消费者以其为参考价",
+        "行业价格带整体上移或低价供给减少",
+        "溢价不能主要由成本/性能差异解释"
+      ],
+      "exclusions": [
+        "单纯成本上涨/通胀，不是桥",
+        "单一产品高价但没有参考价扩散",
+        "人为限量/稀缺直接卖高价（B27 稀缺定义价值）",
+        "批量换皮复制挤占（B22 工业化量产）",
+        "标价欺诈/名实误导（B4a/B24）"
+      ]
+    }
+  },
+  "pseudo_bridges": {
+    "BOUND": {
+      "name": "边界物（字段哨兵）",
+      "one_line": "BOUND 是字段哨兵不是桥：表示该卡暂未归入任何正式桥（见 bridge_domains.json:4）。检索/接口层过滤，不进入 bridges 列表。",
+      "reason": "bridges.json 中 BOUND 只有 text/members/level/active，无 name/one_line；原 bridge_names.bridges（45 条正式桥）不含 BOUND。integration_service.py 按本节点过滤伪桥。",
+      "active": false
+    }
+  }
+}

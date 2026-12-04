@@ -1,0 +1,4 @@
+{
+ "note": "链已迁移到 bridge_chains.json；derives 仅保留历史，不再参与检索链扩展。",
+ "edges": []
+}

@@ -1,0 +1,5 @@
+numpy>=1.26
+jieba>=0.42
+# 可选：重排/向量模型与 LLM judge
+sentence-transformers>=2.2
+openai>=1.0

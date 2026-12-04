@@ -1,0 +1,2074 @@
+{
+  "note": "别名/同义扩展唯一来源：label_alias_map.csv + library_v2.aliases + manual_supplement（needs_review）",
+  "date": "2026-11-29",
+  "entries": [
+    {
+      "raw_label": "双标",
+      "labels": [
+        "双标"
+      ],
+      "bridge_v3": "B3",
+      "maps_to": "只许州官放火，不许百姓点灯",
+      "map_type": "classic_allusion",
+      "scene_hint": "州官放火是常态、百姓点灯就犯法",
+      "note": "标签→典：同一行为双重标准",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "打脸",
+      "labels": [
+        "打脸"
+      ],
+      "bridge_v3": "B3",
+      "maps_to": "真香",
+      "map_type": "existing_card",
+      "scene_hint": "放狠话说不吃、转头端碗说真香",
+      "note": "已有 K01",
+      "resolved_card": "K01",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "圣母",
+      "labels": [
+        "圣母"
+      ],
+      "bridge_v3": "B3",
+      "maps_to": "农夫与蛇",
+      "map_type": "classic_allusion",
+      "scene_hint": "好心救蛇反被咬",
+      "note": "标签→典：无原则善意",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "圣母",
+      "labels": [
+        "圣母"
+      ],
+      "bridge_v3": "B3",
+      "maps_to": "东郭先生与狼",
+      "map_type": "classic_allusion",
+      "scene_hint": "护狼反被狼吃",
+      "note": "同上，别名",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "绿茶",
+      "labels": [
+        "绿茶"
+      ],
+      "bridge_v3": "B3",
+      "maps_to": "口蜜腹剑",
+      "map_type": "existing_card",
+      "scene_hint": "嘴上甜、背后捅刀",
+      "note": "已有 N17",
+      "resolved_card": "N17",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "舔狗",
+      "labels": [
+        "舔狗"
+      ],
+      "bridge_v3": "B3",
+      "maps_to": "尾生抱柱",
+      "map_type": "classic_allusion",
+      "scene_hint": "约在桥下等、水涨不走抱柱而死",
+      "note": "标签→典：单向到死的付出（可反讽）",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "键盘侠",
+      "labels": [
+        "键盘侠"
+      ],
+      "bridge_v3": "B3",
+      "maps_to": "纸上谈兵",
+      "map_type": "classic_allusion",
+      "scene_hint": "赵括谈兵头头是道、一战全崩",
+      "note": "标签→典：只说不练",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "杠精",
+      "labels": [
+        "杠精"
+      ],
+      "bridge_v3": "B3",
+      "maps_to": "白马非马",
+      "map_type": "existing_card",
+      "scene_hint": "公孙龙诡辩名实",
+      "note": "已有 N19",
+      "resolved_card": "N19",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "理中客",
+      "labels": [
+        "理中客"
+      ],
+      "bridge_v3": "B3",
+      "maps_to": "各打五十大板",
+      "map_type": "new_keyword",
+      "scene_hint": "不分是非两边各罚",
+      "note": "无现成典，需要新卡（需场景）",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "内卷",
+      "labels": [
+        "内卷"
+      ],
+      "bridge_v3": "B11",
+      "maps_to": "剧场效应",
+      "map_type": "new_keyword",
+      "scene_hint": "前排站起来看戏、后排被迫都站",
+      "note": "时代关键词：无古典对应，需新卡",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "躺平",
+      "labels": [
+        "躺平"
+      ],
+      "bridge_v3": "B11",
+      "maps_to": "陶渊明不为五斗米折腰",
+      "map_type": "classic_allusion",
+      "scene_hint": "不愿折腰、归隐田园",
+      "note": "标签→典（注意与\"消极退出\"的边界）",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "摆烂",
+      "labels": [
+        "摆烂"
+      ],
+      "bridge_v3": "B11",
+      "maps_to": "破罐子破摔",
+      "map_type": "classic_allusion",
+      "scene_hint": "罐子已破索性砸到底",
+      "note": "俗语类",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "摸鱼",
+      "labels": [
+        "摸鱼"
+      ],
+      "bridge_v3": "B11",
+      "maps_to": "滥竽充数",
+      "map_type": "classic_allusion",
+      "scene_hint": "南郭先生混在乐队里不出声",
+      "note": "标签→典：混在集体里不出力",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "社畜",
+      "labels": [
+        "社畜"
+      ],
+      "bridge_v3": "B11",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "被工作消耗到只剩畜力",
+      "note": "无古典对应，需新卡（场景）",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "牛马",
+      "labels": [
+        "牛马"
+      ],
+      "bridge_v3": "B11",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "自嘲为牲口",
+      "note": "同社畜，可合并为新卡",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "吗喽",
+      "labels": [
+        "吗喽"
+      ],
+      "bridge_v3": "B11",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "猴子自嘲",
+      "note": "圈层/短效，优先低",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "996",
+      "labels": [
+        "996"
+      ],
+      "bridge_v3": "B14",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "早9晚9一周6天",
+      "note": "时代关键词，需新卡",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "35岁危机",
+      "labels": [
+        "35岁危机"
+      ],
+      "bridge_v3": "B14",
+      "maps_to": "廉颇老矣",
+      "map_type": "classic_allusion",
+      "scene_hint": "廉颇老矣尚能饭否",
+      "note": "标签→典：能力在、年龄被弃",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "调休",
+      "labels": [
+        "调休"
+      ],
+      "bridge_v3": "B14",
+      "maps_to": "朝三暮四",
+      "map_type": "existing_card",
+      "scene_hint": "总量不变只改分配形式",
+      "note": "已有 D08",
+      "resolved_card": "D08",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "带节奏",
+      "labels": [
+        "带节奏"
+      ],
+      "bridge_v3": "B5",
+      "maps_to": "三人成虎",
+      "map_type": "existing_card",
+      "scene_hint": "三人说市有虎、听者信",
+      "note": "已有 D19",
+      "resolved_card": "D19",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "跟风",
+      "labels": [
+        "跟风"
+      ],
+      "bridge_v3": "B5",
+      "maps_to": "一犬吠形，百犬吠声",
+      "map_type": "existing_card",
+      "scene_hint": "一犬见影而吠、百犬闻声而吠",
+      "note": "已有 D18",
+      "resolved_card": "D18",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "热搜审判",
+      "labels": [
+        "热搜审判"
+      ],
+      "bridge_v3": "B8",
+      "maps_to": "莫须有",
+      "map_type": "existing_card",
+      "scene_hint": "秦桧以\"莫须有\"定罪",
+      "note": "已有 N01",
+      "resolved_card": "N01",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "舆论反转",
+      "labels": [
+        "舆论反转"
+      ],
+      "bridge_v3": "B5",
+      "maps_to": "回旋镖",
+      "map_type": "existing_card",
+      "scene_hint": "说过的话飞回来打到自己",
+      "note": "已有 K03",
+      "resolved_card": "K03",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "甩锅",
+      "labels": [
+        "甩锅"
+      ],
+      "bridge_v3": "B8",
+      "maps_to": "嫁祸于人",
+      "map_type": "existing_card",
+      "scene_hint": "把自己的祸事转嫁给别人",
+      "note": "已有 N56",
+      "resolved_card": "N56",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "接盘",
+      "labels": [
+        "接盘"
+      ],
+      "bridge_v3": "B8",
+      "maps_to": "替罪羊",
+      "map_type": "existing_card",
+      "scene_hint": "罪归公羊、放逐旷野",
+      "note": "已有 B8-05",
+      "resolved_card": "B8-05",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "躺枪",
+      "labels": [
+        "躺枪"
+      ],
+      "bridge_v3": "B8",
+      "maps_to": "无妄之灾",
+      "map_type": "existing_card",
+      "scene_hint": "路人牵牛、村人遭灾",
+      "note": "已有 B8-02",
+      "resolved_card": "B8-02",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "下次一定",
+      "labels": [
+        "下次一定"
+      ],
+      "bridge_v3": "B9",
+      "maps_to": "口惠而实不至",
+      "map_type": "existing_card",
+      "scene_hint": "口头给好处、实际一点不给",
+      "note": "已有 B9-03",
+      "resolved_card": "B9-03",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "下周回国",
+      "labels": [
+        "下周回国"
+      ],
+      "bridge_v3": "B9",
+      "maps_to": "画饼充饥",
+      "map_type": "existing_card",
+      "scene_hint": "画地作饼不可食",
+      "note": "已有 B9-01",
+      "resolved_card": "B9-01",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "PPT造车",
+      "labels": [
+        "PPT造车"
+      ],
+      "bridge_v3": "B9",
+      "maps_to": "空头支票",
+      "map_type": "existing_card",
+      "scene_hint": "开出无法兑付的支票",
+      "note": "已有 B9-04",
+      "resolved_card": "B9-04",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "砍一刀",
+      "labels": [
+        "砍一刀"
+      ],
+      "bridge_v3": "B2",
+      "maps_to": "将欲取之，必固与之",
+      "map_type": "existing_card",
+      "scene_hint": "先给予再回收",
+      "note": "已有 D07",
+      "resolved_card": "D07",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "会员自动续费",
+      "labels": [
+        "会员自动续费"
+      ],
+      "bridge_v3": "B2",
+      "maps_to": "请神容易送神难",
+      "map_type": "existing_card",
+      "scene_hint": "引入容易清除难",
+      "note": "已有 D13",
+      "resolved_card": "D13",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "先涨后折",
+      "labels": [
+        "先涨后折"
+      ],
+      "bridge_v3": "B2",
+      "maps_to": "朝三暮四",
+      "map_type": "existing_card",
+      "scene_hint": "只改形式总量不变",
+      "note": "已有 D08",
+      "resolved_card": "D08",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "免费的最贵",
+      "labels": [
+        "免费的最贵"
+      ],
+      "bridge_v3": "B2",
+      "maps_to": "羊毛出在羊身上",
+      "map_type": "existing_card",
+      "scene_hint": "成本最终由羊承担",
+      "note": "已有 D09",
+      "resolved_card": "D09",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "换皮",
+      "labels": [
+        "换皮"
+      ],
+      "bridge_v3": "B1",
+      "maps_to": "挂羊头卖狗肉",
+      "map_type": "existing_card",
+      "scene_hint": "招牌与内容不符",
+      "note": "已有 N53",
+      "resolved_card": "N53",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "小号",
+      "labels": [
+        "小号"
+      ],
+      "bridge_v3": "B1",
+      "maps_to": "毫毛分身",
+      "map_type": "existing_card",
+      "scene_hint": "一源多身、不可区分",
+      "note": "已有 D02",
+      "resolved_card": "D02",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "流量反噬",
+      "labels": [
+        "流量反噬"
+      ],
+      "bridge_v3": "B7",
+      "maps_to": "养虎为患",
+      "map_type": "existing_card",
+      "scene_hint": "养大老虎反被咬",
+      "note": "已有 D23",
+      "resolved_card": "D23",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "过气/翻红",
+      "labels": [
+        "过气",
+        "翻红"
+      ],
+      "bridge_v3": "B6",
+      "maps_to": "水能载舟，亦能覆舟",
+      "map_type": "existing_card",
+      "scene_hint": "同一力量托举也倾覆",
+      "note": "已有 D20",
+      "resolved_card": "D20",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "凉凉",
+      "labels": [
+        "凉凉"
+      ],
+      "bridge_v3": "B6",
+      "maps_to": "其兴也勃焉，其亡也忽焉",
+      "map_type": "existing_card",
+      "scene_hint": "起得快亡得快",
+      "note": "已有 D21",
+      "resolved_card": "D21",
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "显眼包",
+      "labels": [
+        "显眼包"
+      ],
+      "bridge_v3": "B13",
+      "maps_to": "出头椽子先烂",
+      "map_type": "classic_allusion",
+      "scene_hint": "高出头的先被雨打",
+      "note": "俗语类",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "精神离职",
+      "labels": [
+        "精神离职"
+      ],
+      "bridge_v3": "B11",
+      "maps_to": "滥竽充数",
+      "map_type": "classic_allusion",
+      "scene_hint": "在编不出力",
+      "note": "与摸鱼同簇",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "情绪价值",
+      "labels": [
+        "情绪价值"
+      ],
+      "bridge_v3": "B12",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "提供被理解被安慰的感受",
+      "note": "时代关键词，需新卡",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "活人感",
+      "labels": [
+        "活人感"
+      ],
+      "bridge_v3": "B10",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "内容有瑕疵有人的气息",
+      "note": "2026 新词，长尾待验证",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "搭子",
+      "labels": [
+        "搭子"
+      ],
+      "bridge_v3": "B10",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "只做一件事的临时同伴",
+      "note": "时代关键词",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "i人e人",
+      "labels": [
+        "i人e人"
+      ],
+      "bridge_v3": "B13",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "内向/外向人格标签",
+      "note": "MBTI 衍生",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "抽象/乐子人",
+      "labels": [
+        "抽象",
+        "乐子人"
+      ],
+      "bridge_v3": "B10",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "以荒诞消解意义、以看乐子为立场",
+      "note": "需新卡",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "电子榨菜",
+      "labels": [
+        "电子榨菜"
+      ],
+      "bridge_v3": "B10",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "吃饭时配着看的视频",
+      "note": "时代关键词",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "发疯文学/B10",
+      "labels": [
+        "发疯文学",
+        "B10"
+      ],
+      "bridge_v3": "无",
+      "maps_to": "new_keyword",
+      "map_type": "用夸张失控的语气表达诉求",
+      "scene_hint": "需新卡",
+      "note": "",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "已读不回",
+      "labels": [
+        "已读不回"
+      ],
+      "bridge_v3": "B9",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "看了消息不回",
+      "note": "无古典对应",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "搬运/洗稿",
+      "labels": [
+        "搬运",
+        "洗稿"
+      ],
+      "bridge_v3": "B1",
+      "maps_to": "天下文章一大抄",
+      "map_type": "classic_allusion",
+      "scene_hint": "照搬他人内容",
+      "note": "俗语类，需场景",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "二创",
+      "labels": [
+        "二创"
+      ],
+      "bridge_v3": "B1",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "二次创作/剪辑/同人",
+      "note": "行为词，非典",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "道德高地",
+      "labels": [
+        "道德高地"
+      ],
+      "bridge_v3": "B12",
+      "maps_to": "无",
+      "map_type": "new_keyword",
+      "scene_hint": "站在道德制高点指责他人",
+      "note": "需新卡或并入道德绑架",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "PUA/情绪勒索",
+      "labels": [
+        "PUA",
+        "情绪勒索"
+      ],
+      "bridge_v3": "B12",
+      "maps_to": "道德绑架",
+      "map_type": "new_keyword",
+      "scene_hint": "以道德/情感施压",
+      "note": "道德绑架为标签，需场景化",
+      "resolved_card": null,
+      "needs_review": false,
+      "provenance": "label_alias_map.csv"
+    },
+    {
+      "raw_label": "打脸",
+      "labels": [
+        "打脸"
+      ],
+      "bridge_v3": "B3a",
+      "maps_to": "回旋镖",
+      "map_type": "manual_synonym",
+      "scene_hint": "先前放话/立规矩，随后自己违反，被当场对照",
+      "note": "用户反馈「经典会漏」：打脸≈回旋镖",
+      "resolved_card": "K03",
+      "needs_review": true,
+      "provenance": "manual_supplement"
+    },
+    {
+      "raw_label": "贼喊捉贼",
+      "labels": [
+        "贼喊捉贼"
+      ],
+      "bridge_v3": "B8c",
+      "maps_to": "倒打一耙",
+      "map_type": "manual_synonym",
+      "scene_hint": "自己先造谣/先做坏事，反过来指责别人做同样的事",
+      "note": "issue #6 明确点名需要同义扩展",
+      "resolved_card": "N57",
+      "needs_review": true,
+      "provenance": "manual_supplement"
+    },
+    {
+      "raw_label": "双标现场",
+      "labels": [
+        "双标现场"
+      ],
+      "bridge_v3": "B3a",
+      "maps_to": "回旋镖",
+      "map_type": "manual_synonym",
+      "scene_hint": "同一套标准对不同对象/不同时点适用两套解释，先前主张打回自己",
+      "note": "issue #6「双标」同义扩展",
+      "resolved_card": "K03",
+      "needs_review": true,
+      "provenance": "manual_supplement"
+    },
+    {
+      "raw_label": "哈耶克的大手",
+      "labels": [
+        "哈耶克的大手",
+        "哈耶克",
+        "看不见的手",
+        "市场无形大手"
+      ],
+      "bridge_v3": "B41",
+      "maps_to": "哈耶克的大手；看不见的手；价格偏离价值滞销出清",
+      "map_type": "existing_card",
+      "scene_hint": "分散供需与价格负反馈自动刺破泡沫出清，或反讽把市场失灵甩锅给自然规律",
+      "note": "B41 自发秩序与多读法",
+      "resolved_card": "GD1-04",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "尾大不掉",
+      "labels": [
+        "尾大不掉",
+        "信息传递有损",
+        "传话筒",
+        "念歪了",
+        "层层加码",
+        "政令不出"
+      ],
+      "bridge_v3": "B40",
+      "maps_to": "尾大不掉；传话筒游戏；上面的经念歪了；穿井得一人",
+      "map_type": "existing_card",
+      "scene_hint": "科层多级传递按指数衰减失真，纵使上下一心也指挥调度不动末端",
+      "note": "B40 多级传递有损",
+      "resolved_card": "D24",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "生于忧患",
+      "labels": [
+        "生于忧患",
+        "鲶鱼效应",
+        "反脆弱",
+        "红皇后"
+      ],
+      "bridge_v3": "B50",
+      "maps_to": "生于忧患；鲶鱼效应；红皇后假说；死于安乐；25号宇宙",
+      "map_type": "existing_card",
+      "scene_hint": "外部天敌与生存危机激活系统进化，缺乏外患则在温室安逸中行为沉沦自亡",
+      "note": "B50/B51 选择压对偶",
+      "resolved_card": "GD2-13",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "死于安乐",
+      "labels": [
+        "死于安乐",
+        "25号宇宙",
+        "老鼠乌托邦",
+        "温水煮青蛙",
+        "无敌国外患"
+      ],
+      "bridge_v3": "B51",
+      "maps_to": "死于安乐；25号宇宙；温水煮青蛙；生于忧患",
+      "map_type": "existing_card",
+      "scene_hint": "无天敌丰裕温室导致内部松弛、阶层固化与行为沉沦而灭亡",
+      "note": "B51 温室退化",
+      "resolved_card": "GD2-16",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "大而不能倒",
+      "labels": [
+        "大而不能倒",
+        "道德风险",
+        "刚性兑付",
+        "软预算约束",
+        "安全带效应"
+      ],
+      "bridge_v3": "B46",
+      "maps_to": "大而不能倒；佩尔兹曼安全带效应；刚性兑付信仰",
+      "map_type": "existing_card",
+      "scene_hint": "笃定出事有上级或央行救市兜底，事前肆无忌惮加杠杆冒险",
+      "note": "B46 道德风险",
+      "resolved_card": "GD2-01",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "养寇自重",
+      "labels": [
+        "养寇自重",
+        "眼镜蛇效应",
+        "灰色产业",
+        "留患保编制"
+      ],
+      "bridge_v3": "B47",
+      "maps_to": "眼镜蛇效应；大明王朝·养寇自重；治乱灰产共生",
+      "map_type": "existing_card",
+      "scene_hint": "按治乱除害发赏拨款，反诱发执行方人工养害或与灰产共生赚取持续收费",
+      "note": "B47 眼镜蛇效应",
+      "resolved_card": "GD2-05",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "白象包袱",
+      "labels": [
+        "白象",
+        "赢家的诅咒",
+        "皮洛士",
+        "惨胜",
+        "烫手山芋"
+      ],
+      "bridge_v3": "B49",
+      "maps_to": "暹罗国王赐白象；请神容易送神难；赢家的诅咒；皮洛士式胜利",
+      "map_type": "existing_card",
+      "scene_hint": "高调赢下或受赐的排面资产养护损耗极高且无法甩脱，把赢家拖垮",
+      "note": "B49 白象包袱",
+      "resolved_card": "GD2-10",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "不可能三角",
+      "labels": [
+        "不可能三角",
+        "既要又要",
+        "马儿跑",
+        "鱼与熊掌",
+        "甘蔗没有两头甜"
+      ],
+      "bridge_v3": "B55",
+      "maps_to": "不可能三角；既要马儿跑又要马儿不吃草；鱼与熊掌不可兼得",
+      "map_type": "existing_card",
+      "scene_hint": "受客观守恒硬约束限制最多三选二，无视投入产出硬要全占必崩盘造假",
+      "note": "B55 守恒硬约束",
+      "resolved_card": "GD2-28",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "来都来了",
+      "labels": [
+        "来都来了",
+        "买都买了",
+        "沉没成本",
+        "协和谬误",
+        "不割肉"
+      ],
+      "bridge_v3": "B62",
+      "maps_to": "来都来了；协和客机谬误；套牢死扛补仓",
+      "map_type": "existing_card",
+      "scene_hint": "舍不得过去不可收回的时间金钱投入，在无外部禁令下继续往错误坑里填成本",
+      "note": "B62 沉没成本",
+      "resolved_card": "GD4-19",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "价格锚定",
+      "labels": [
+        "价格锚定",
+        "锚定效应",
+        "起步价",
+        "把价格搞上去"
+      ],
+      "bridge_v3": "B63",
+      "maps_to": "天价标杆拉高行业价格带；鲁迅拆屋顶与开天窗；镇店天价款诱饵",
+      "map_type": "existing_card",
+      "scene_hint": "极端高价品牌抬升全行业定价与消费者心理参考锚点，挤出平价区间",
+      "note": "B63 价格锚定（救回 NAT-026）",
+      "resolved_card": "GD4-22",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "鹬蚌相争",
+      "labels": [
+        "鹬蚌相争",
+        "渔翁得利",
+        "卞庄刺虎",
+        "坐山观虎斗"
+      ],
+      "bridge_v3": "B64",
+      "maps_to": "鹬蚌相争，渔翁得利；卞庄子刺虎；主赛道混战打烂信任，跨界平替坐收渔利",
+      "map_type": "existing_card",
+      "scene_hint": "同业双强死磕或把主赛道搞废，场外第三方或跨界平替坐收流失客群",
+      "note": "B64 第三方渔翁（救回 NAT-027）",
+      "resolved_card": "GD4-25",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "抛开事实不谈",
+      "labels": [
+        "抛开事实不谈",
+        "莫特与贝利",
+        "移动球门",
+        "臭虫论",
+        "你怎么不说他"
+      ],
+      "bridge_v3": "B67",
+      "maps_to": "抛开事实不谈；莫特与贝利；比烂逻辑",
+      "map_type": "existing_card",
+      "scene_hint": "暴论或造假事实被锤穿后不认错，退回正确废话高地或拉别人比烂转移焦点",
+      "note": "B67 莫特与贝利",
+      "resolved_card": "GD5-07",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "破壁合流",
+      "labels": [
+        "书同文",
+        "车同轨",
+        "统一度量衡",
+        "互联互通",
+        "网络效应",
+        "合则两利"
+      ],
+      "bridge_v3": "B68",
+      "maps_to": "书同文，车同轨；梅特卡夫定律；合则两利，斗则俱伤",
+      "map_type": "existing_card",
+      "scene_hint": "打破标准割裂壁垒降低交易摩擦，激发跨网络指数级正和增益",
+      "note": "B68 正向协同",
+      "resolved_card": "GD5-10",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "田忌赛马",
+      "labels": [
+        "田忌赛马",
+        "围魏救赵",
+        "错位竞争",
+        "比较优势"
+      ],
+      "bridge_v3": "B69",
+      "maps_to": "田忌赛马；围魏救赵；比较优势错位突围",
+      "map_type": "existing_card",
+      "scene_hint": "避开强敌主维度硬拼，靠重排配对顺序或切换竞争维度以弱胜强",
+      "note": "B69 正向巧解",
+      "resolved_card": "GD5-13",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "饮鸩止渴",
+      "labels": [
+        "饮鸩止渴",
+        "抱薪救火",
+        "扬汤止沸",
+        "杀鸡取卵",
+        "竭泽而渔"
+      ],
+      "bridge_v3": "B54",
+      "maps_to": "饮鸩止渴；抱薪救火/扬汤止沸；杀鸡取卵/烧钱断造血后路",
+      "map_type": "existing_card",
+      "scene_hint": "靠外部输血或止痛猛药缓解短期危机，却破坏底层造血能力导致断后路",
+      "note": "B54 短视补丁（救回 NAT-021）",
+      "resolved_card": "GD2-25",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "皇帝的新衣",
+      "labels": [
+        "皇帝的新衣",
+        "皇帝的新装",
+        "房间里的大象",
+        "多数无知",
+        "偏好伪装"
+      ],
+      "bridge_v3": "B59",
+      "maps_to": "皇帝的新衣；房间里的大象；偏好伪装/没人敢第一个停下鼓掌",
+      "map_type": "existing_card",
+      "scene_hint": "无水军造假，但全员真人因怕露怯互相装懂附和维持脆弱伪共识",
+      "note": "B59 多数无知",
+      "resolved_card": "GD4-10",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "自证清白",
+      "labels": [
+        "自证清白",
+        "两碗粉",
+        "卡夫卡式陷阱",
+        "造谣一张嘴",
+        "辟谣跑断腿"
+      ],
+      "bridge_v3": "B66",
+      "maps_to": "让子弹飞·两碗粉逼六子剖腹；卡夫卡式陷阱；造谣一张嘴，辟谣跑断腿",
+      "map_type": "existing_card",
+      "scene_hint": "零成本泼脏水倒置举证责任，诱逼受害者付出毁灭性代价自证清白",
+      "note": "B66 举证倒置",
+      "resolved_card": "GD5-04",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    },
+    {
+      "raw_label": "分粥制度",
+      "labels": [
+        "分粥",
+        "激励相容",
+        "有恒产者有恒心",
+        "权责利合一"
+      ],
+      "bridge_v3": "B70",
+      "maps_to": "分粥制度（掌勺分粥者最后拿）；英国运囚船改按到港活人付费；有恒产者有恒心",
+      "map_type": "existing_card",
+      "scene_hint": "通过精巧规则设计使自利者唯有公平行事才最利己",
+      "note": "B70 激励相容",
+      "resolved_card": "GD5-16",
+      "needs_review": false,
+      "provenance": "theoretical_matrix_v2"
+    }
+  ],
+  "label_index": {
+    "双标": [
+      0
+    ],
+    "打脸": [
+      1,
+      52
+    ],
+    "圣母": [
+      2,
+      3
+    ],
+    "绿茶": [
+      4
+    ],
+    "舔狗": [
+      5
+    ],
+    "键盘侠": [
+      6
+    ],
+    "杠精": [
+      7
+    ],
+    "理中客": [
+      8
+    ],
+    "内卷": [
+      9
+    ],
+    "躺平": [
+      10
+    ],
+    "摆烂": [
+      11
+    ],
+    "摸鱼": [
+      12
+    ],
+    "社畜": [
+      13
+    ],
+    "牛马": [
+      14
+    ],
+    "吗喽": [
+      15
+    ],
+    "996": [
+      16
+    ],
+    "35岁危机": [
+      17
+    ],
+    "调休": [
+      18
+    ],
+    "带节奏": [
+      19
+    ],
+    "跟风": [
+      20
+    ],
+    "热搜审判": [
+      21
+    ],
+    "舆论反转": [
+      22
+    ],
+    "甩锅": [
+      23
+    ],
+    "接盘": [
+      24
+    ],
+    "躺枪": [
+      25
+    ],
+    "下次一定": [
+      26
+    ],
+    "下周回国": [
+      27
+    ],
+    "PPT造车": [
+      28
+    ],
+    "砍一刀": [
+      29
+    ],
+    "会员自动续费": [
+      30
+    ],
+    "先涨后折": [
+      31
+    ],
+    "免费的最贵": [
+      32
+    ],
+    "换皮": [
+      33
+    ],
+    "小号": [
+      34
+    ],
+    "流量反噬": [
+      35
+    ],
+    "过气": [
+      36
+    ],
+    "翻红": [
+      36
+    ],
+    "凉凉": [
+      37
+    ],
+    "显眼包": [
+      38
+    ],
+    "精神离职": [
+      39
+    ],
+    "情绪价值": [
+      40
+    ],
+    "活人感": [
+      41
+    ],
+    "搭子": [
+      42
+    ],
+    "i人e人": [
+      43
+    ],
+    "抽象": [
+      44
+    ],
+    "乐子人": [
+      44
+    ],
+    "电子榨菜": [
+      45
+    ],
+    "发疯文学": [
+      46
+    ],
+    "B10": [
+      46
+    ],
+    "已读不回": [
+      47
+    ],
+    "搬运": [
+      48
+    ],
+    "洗稿": [
+      48
+    ],
+    "二创": [
+      49
+    ],
+    "道德高地": [
+      50
+    ],
+    "PUA": [
+      51
+    ],
+    "情绪勒索": [
+      51
+    ],
+    "贼喊捉贼": [
+      53
+    ],
+    "双标现场": [
+      54
+    ],
+    "哈耶克的大手": [
+      55
+    ],
+    "哈耶克": [
+      55
+    ],
+    "看不见的手": [
+      55
+    ],
+    "市场无形大手": [
+      55
+    ],
+    "尾大不掉": [
+      56
+    ],
+    "信息传递有损": [
+      56
+    ],
+    "传话筒": [
+      56
+    ],
+    "念歪了": [
+      56
+    ],
+    "层层加码": [
+      56
+    ],
+    "政令不出": [
+      56
+    ],
+    "生于忧患": [
+      57
+    ],
+    "鲶鱼效应": [
+      57
+    ],
+    "反脆弱": [
+      57
+    ],
+    "红皇后": [
+      57
+    ],
+    "死于安乐": [
+      58
+    ],
+    "25号宇宙": [
+      58
+    ],
+    "老鼠乌托邦": [
+      58
+    ],
+    "温水煮青蛙": [
+      58
+    ],
+    "无敌国外患": [
+      58
+    ],
+    "大而不能倒": [
+      59
+    ],
+    "道德风险": [
+      59
+    ],
+    "刚性兑付": [
+      59
+    ],
+    "软预算约束": [
+      59
+    ],
+    "安全带效应": [
+      59
+    ],
+    "养寇自重": [
+      60
+    ],
+    "眼镜蛇效应": [
+      60
+    ],
+    "灰色产业": [
+      60
+    ],
+    "留患保编制": [
+      60
+    ],
+    "白象": [
+      61
+    ],
+    "赢家的诅咒": [
+      61
+    ],
+    "皮洛士": [
+      61
+    ],
+    "惨胜": [
+      61
+    ],
+    "烫手山芋": [
+      61
+    ],
+    "不可能三角": [
+      62
+    ],
+    "既要又要": [
+      62
+    ],
+    "马儿跑": [
+      62
+    ],
+    "鱼与熊掌": [
+      62
+    ],
+    "甘蔗没有两头甜": [
+      62
+    ],
+    "来都来了": [
+      63
+    ],
+    "买都买了": [
+      63
+    ],
+    "沉没成本": [
+      63
+    ],
+    "协和谬误": [
+      63
+    ],
+    "不割肉": [
+      63
+    ],
+    "价格锚定": [
+      64
+    ],
+    "锚定效应": [
+      64
+    ],
+    "起步价": [
+      64
+    ],
+    "把价格搞上去": [
+      64
+    ],
+    "鹬蚌相争": [
+      65
+    ],
+    "渔翁得利": [
+      65
+    ],
+    "卞庄刺虎": [
+      65
+    ],
+    "坐山观虎斗": [
+      65
+    ],
+    "抛开事实不谈": [
+      66
+    ],
+    "莫特与贝利": [
+      66
+    ],
+    "移动球门": [
+      66
+    ],
+    "臭虫论": [
+      66
+    ],
+    "你怎么不说他": [
+      66
+    ],
+    "书同文": [
+      67
+    ],
+    "车同轨": [
+      67
+    ],
+    "统一度量衡": [
+      67
+    ],
+    "互联互通": [
+      67
+    ],
+    "网络效应": [
+      67
+    ],
+    "合则两利": [
+      67
+    ],
+    "田忌赛马": [
+      68
+    ],
+    "围魏救赵": [
+      68
+    ],
+    "错位竞争": [
+      68
+    ],
+    "比较优势": [
+      68
+    ],
+    "饮鸩止渴": [
+      69
+    ],
+    "抱薪救火": [
+      69
+    ],
+    "扬汤止沸": [
+      69
+    ],
+    "杀鸡取卵": [
+      69
+    ],
+    "竭泽而渔": [
+      69
+    ],
+    "皇帝的新衣": [
+      70
+    ],
+    "皇帝的新装": [
+      70
+    ],
+    "房间里的大象": [
+      70
+    ],
+    "多数无知": [
+      70
+    ],
+    "偏好伪装": [
+      70
+    ],
+    "自证清白": [
+      71
+    ],
+    "两碗粉": [
+      71
+    ],
+    "卡夫卡式陷阱": [
+      71
+    ],
+    "造谣一张嘴": [
+      71
+    ],
+    "辟谣跑断腿": [
+      71
+    ],
+    "分粥": [
+      72
+    ],
+    "激励相容": [
+      72
+    ],
+    "有恒产者有恒心": [
+      72
+    ],
+    "权责利合一": [
+      72
+    ]
+  },
+  "bridge_expansion": {
+    "B3": {
+      "labels": [
+        "双标",
+        "打脸",
+        "圣母",
+        "绿茶",
+        "舔狗",
+        "键盘侠",
+        "杠精",
+        "理中客"
+      ],
+      "maps_to": [
+        "只许州官放火，不许百姓点灯",
+        "真香",
+        "农夫与蛇",
+        "东郭先生与狼",
+        "口蜜腹剑",
+        "尾生抱柱",
+        "纸上谈兵",
+        "白马非马",
+        "各打五十大板"
+      ],
+      "scene_hints": [
+        "州官放火是常态、百姓点灯就犯法",
+        "放狠话说不吃、转头端碗说真香",
+        "好心救蛇反被咬",
+        "护狼反被狼吃",
+        "嘴上甜、背后捅刀",
+        "约在桥下等、水涨不走抱柱而死",
+        "赵括谈兵头头是道、一战全崩",
+        "公孙龙诡辩名实",
+        "不分是非两边各罚"
+      ]
+    },
+    "B11": {
+      "labels": [
+        "内卷",
+        "躺平",
+        "摆烂",
+        "摸鱼",
+        "社畜",
+        "牛马",
+        "吗喽",
+        "精神离职"
+      ],
+      "maps_to": [
+        "剧场效应",
+        "陶渊明不为五斗米折腰",
+        "破罐子破摔",
+        "滥竽充数"
+      ],
+      "scene_hints": [
+        "前排站起来看戏、后排被迫都站",
+        "不愿折腰、归隐田园",
+        "罐子已破索性砸到底",
+        "南郭先生混在乐队里不出声",
+        "被工作消耗到只剩畜力",
+        "自嘲为牲口",
+        "猴子自嘲",
+        "在编不出力"
+      ]
+    },
+    "B14": {
+      "labels": [
+        "996",
+        "35岁危机",
+        "调休"
+      ],
+      "maps_to": [
+        "廉颇老矣",
+        "朝三暮四"
+      ],
+      "scene_hints": [
+        "早9晚9一周6天",
+        "廉颇老矣尚能饭否",
+        "总量不变只改分配形式"
+      ]
+    },
+    "B5": {
+      "labels": [
+        "带节奏",
+        "跟风",
+        "舆论反转"
+      ],
+      "maps_to": [
+        "三人成虎",
+        "一犬吠形，百犬吠声",
+        "回旋镖"
+      ],
+      "scene_hints": [
+        "三人说市有虎、听者信",
+        "一犬见影而吠、百犬闻声而吠",
+        "说过的话飞回来打到自己"
+      ]
+    },
+    "B8": {
+      "labels": [
+        "热搜审判",
+        "甩锅",
+        "接盘",
+        "躺枪"
+      ],
+      "maps_to": [
+        "莫须有",
+        "嫁祸于人",
+        "替罪羊",
+        "无妄之灾"
+      ],
+      "scene_hints": [
+        "秦桧以\"莫须有\"定罪",
+        "把自己的祸事转嫁给别人",
+        "罪归公羊、放逐旷野",
+        "路人牵牛、村人遭灾"
+      ]
+    },
+    "B9": {
+      "labels": [
+        "下次一定",
+        "下周回国",
+        "PPT造车",
+        "已读不回"
+      ],
+      "maps_to": [
+        "口惠而实不至",
+        "画饼充饥",
+        "空头支票"
+      ],
+      "scene_hints": [
+        "口头给好处、实际一点不给",
+        "画地作饼不可食",
+        "开出无法兑付的支票",
+        "看了消息不回"
+      ]
+    },
+    "B2": {
+      "labels": [
+        "砍一刀",
+        "会员自动续费",
+        "先涨后折",
+        "免费的最贵"
+      ],
+      "maps_to": [
+        "将欲取之，必固与之",
+        "请神容易送神难",
+        "朝三暮四",
+        "羊毛出在羊身上"
+      ],
+      "scene_hints": [
+        "先给予再回收",
+        "引入容易清除难",
+        "只改形式总量不变",
+        "成本最终由羊承担"
+      ]
+    },
+    "B1": {
+      "labels": [
+        "换皮",
+        "小号",
+        "搬运",
+        "洗稿",
+        "二创"
+      ],
+      "maps_to": [
+        "挂羊头卖狗肉",
+        "毫毛分身",
+        "天下文章一大抄"
+      ],
+      "scene_hints": [
+        "招牌与内容不符",
+        "一源多身、不可区分",
+        "照搬他人内容",
+        "二次创作/剪辑/同人"
+      ]
+    },
+    "B7": {
+      "labels": [
+        "流量反噬"
+      ],
+      "maps_to": [
+        "养虎为患"
+      ],
+      "scene_hints": [
+        "养大老虎反被咬"
+      ]
+    },
+    "B6": {
+      "labels": [
+        "过气",
+        "翻红",
+        "凉凉"
+      ],
+      "maps_to": [
+        "水能载舟，亦能覆舟",
+        "其兴也勃焉，其亡也忽焉"
+      ],
+      "scene_hints": [
+        "同一力量托举也倾覆",
+        "起得快亡得快"
+      ]
+    },
+    "B13": {
+      "labels": [
+        "显眼包",
+        "i人e人"
+      ],
+      "maps_to": [
+        "出头椽子先烂"
+      ],
+      "scene_hints": [
+        "高出头的先被雨打",
+        "内向/外向人格标签"
+      ]
+    },
+    "B12": {
+      "labels": [
+        "情绪价值",
+        "道德高地",
+        "PUA",
+        "情绪勒索"
+      ],
+      "maps_to": [
+        "道德绑架"
+      ],
+      "scene_hints": [
+        "提供被理解被安慰的感受",
+        "站在道德制高点指责他人",
+        "以道德/情感施压"
+      ]
+    },
+    "B10": {
+      "labels": [
+        "活人感",
+        "搭子",
+        "抽象",
+        "乐子人",
+        "电子榨菜"
+      ],
+      "maps_to": [],
+      "scene_hints": [
+        "内容有瑕疵有人的气息",
+        "只做一件事的临时同伴",
+        "以荒诞消解意义、以看乐子为立场",
+        "吃饭时配着看的视频"
+      ]
+    },
+    "无": {
+      "labels": [
+        "发疯文学",
+        "B10"
+      ],
+      "maps_to": [
+        "new_keyword"
+      ],
+      "scene_hints": [
+        "需新卡"
+      ]
+    },
+    "B3a": {
+      "labels": [
+        "打脸",
+        "双标现场"
+      ],
+      "maps_to": [
+        "回旋镖"
+      ],
+      "scene_hints": [
+        "先前放话/立规矩，随后自己违反，被当场对照",
+        "同一套标准对不同对象/不同时点适用两套解释，先前主张打回自己"
+      ]
+    },
+    "B8c": {
+      "labels": [
+        "贼喊捉贼"
+      ],
+      "maps_to": [
+        "倒打一耙"
+      ],
+      "scene_hints": [
+        "自己先造谣/先做坏事，反过来指责别人做同样的事"
+      ]
+    }
+  },
+  "card_aliases": {
+    "D02": [
+      "小号"
+    ],
+    "D07": [
+      "砍一刀"
+    ],
+    "D08": [
+      "先涨后折|调休"
+    ],
+    "D09": [
+      "免费的最贵"
+    ],
+    "D13": [
+      "会员自动续费"
+    ],
+    "D18": [
+      "一传十十传百|跟风"
+    ],
+    "D19": [
+      "带节奏|热搜审判"
+    ],
+    "D20": [
+      "翻红|过气|过气/翻红"
+    ],
+    "D21": [
+      "凉凉"
+    ],
+    "D23": [
+      "流量反噬|算法反噬"
+    ],
+    "B8-02": [
+      "误伤|躺枪"
+    ],
+    "B8-05": [
+      "接盘"
+    ],
+    "N01": [
+      "热搜审判"
+    ],
+    "N17": [
+      "绿茶"
+    ],
+    "N19": [
+      "杠精"
+    ],
+    "N53": [
+      "换皮"
+    ],
+    "N56": [
+      "甩锅"
+    ],
+    "B9-01": [
+      "下周回国|老板画饼"
+    ],
+    "B9-03": [
+      "下次一定"
+    ],
+    "B9-04": [
+      "PPT造车"
+    ],
+    "K01": [
+      "打脸|王境泽|自打脸"
+    ],
+    "K03": [
+      "舆论反转"
+    ],
+    "CJ-01": [
+      "微言大义|一字褒贬|曲笔|为尊者讳"
+    ]
+  },
+  "pattern_hints": [
+    {
+      "pattern": "一边.{0,30}(骂|说|指责|批评).{0,30}一边.{0,20}(自己|也)",
+      "labels": [
+        "双标",
+        "打脸"
+      ],
+      "note": "一边骂/说别人，一边自己… = 双标/打脸"
+    },
+    {
+      "pattern": "一边.{0,40}(骂|说|指责|批评)",
+      "labels": [
+        "双标",
+        "打脸"
+      ],
+      "note": "一边X… = 双标/自相矛盾"
+    },
+    {
+      "pattern": "一边.{0,40}(自己|本人)",
+      "labels": [
+        "打脸"
+      ],
+      "note": "…一边自己… = 打脸/回旋镖"
+    },
+    {
+      "pattern": "只许.{0,24}不许",
+      "labels": [
+        "双标"
+      ],
+      "note": "只许州官放火，不许百姓点灯"
+    },
+    {
+      "pattern": "(骂|说|指责|批评).{0,30}(自己|本人).{0,20}(也|却|反|然后|结果)",
+      "labels": [
+        "双标",
+        "打脸"
+      ],
+      "note": "指责别人的行为随后自己做 = 双标/打脸"
+    },
+    {
+      "pattern": "(说过|承诺|立规|教育|宣传).{0,30}(反|却|结果|如今).{0,30}(自己|打脸|翻车)",
+      "labels": [
+        "打脸"
+      ],
+      "note": "先前言论反噬自身"
+    },
+    {
+      "pattern": "价格.{0,12}(搞上去|抬高|拉高)|随便一个.{0,8}都.{0,6}块",
+      "labels": [
+        "价格锚定"
+      ],
+      "note": "高价品牌抬高品类心理参考价 = 价格锚定(B63)"
+    },
+    {
+      "pattern": "(搞废|两败俱伤|蚌鹤|鹬蚌).{0,25}(利好|替代|便宜了|坐收)",
+      "labels": [
+        "鹬蚌相争"
+      ],
+      "note": "主赛道搞废反利好第三方平替 = 鹬蚌相争(B64)"
+    },
+    {
+      "pattern": "价格.{0,10}高于价值.{0,20}(滞销|破产|价值线)",
+      "labels": [
+        "哈耶克的大手"
+      ],
+      "note": "价格偏离价值终被滞销破产拉回 = 自发秩序/价格出清(B41)"
+    },
+    {
+      "pattern": "(没法造血|无法造血).{0,35}(输血|投资人).{0,35}断了.{0,6}后路",
+      "labels": [
+        "饮鸩止渴"
+      ],
+      "note": "依赖外部输血冲击造血实业反断后路 = 饮鸩止渴(B54)"
+    },
+    {
+      "pattern": "(扣车|罚款|乱象).{0,30}(灰色产业|合作|共生)",
+      "labels": [
+        "养寇自重"
+      ],
+      "note": "治乱收费与乱象形成灰色利益共生 = 眼镜蛇效应/养寇自重(B47)"
+    },
+    {
+      "pattern": "既要.{0,15}又要.{0,15}",
+      "labels": [
+        "不可能三角"
+      ],
+      "note": "既要…又要…违反守恒硬约束 = 不可能三角(B55)"
+    }
+  ],
+  "unresolved": [
+    {
+      "label": "双标",
+      "maps_to": "只许州官放火，不许百姓点灯",
+      "bridge_v3": "B3",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "圣母",
+      "maps_to": "农夫与蛇",
+      "bridge_v3": "B3",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "圣母",
+      "maps_to": "东郭先生与狼",
+      "bridge_v3": "B3",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "舔狗",
+      "maps_to": "尾生抱柱",
+      "bridge_v3": "B3",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "键盘侠",
+      "maps_to": "纸上谈兵",
+      "bridge_v3": "B3",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "理中客",
+      "maps_to": "各打五十大板",
+      "bridge_v3": "B3",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "内卷",
+      "maps_to": "剧场效应",
+      "bridge_v3": "B11",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "躺平",
+      "maps_to": "陶渊明不为五斗米折腰",
+      "bridge_v3": "B11",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "摆烂",
+      "maps_to": "破罐子破摔",
+      "bridge_v3": "B11",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "摸鱼",
+      "maps_to": "滥竽充数",
+      "bridge_v3": "B11",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "35岁危机",
+      "maps_to": "廉颇老矣",
+      "bridge_v3": "B14",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "显眼包",
+      "maps_to": "出头椽子先烂",
+      "bridge_v3": "B13",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "精神离职",
+      "maps_to": "滥竽充数",
+      "bridge_v3": "B11",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "发疯文学/B10",
+      "maps_to": "new_keyword",
+      "bridge_v3": "无",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "搬运/洗稿",
+      "maps_to": "天下文章一大抄",
+      "bridge_v3": "B1",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    },
+    {
+      "label": "PUA/情绪勒索",
+      "maps_to": "道德绑架",
+      "bridge_v3": "B12",
+      "reason": "目标典卡不存在（classic_allusion 待建卡）"
+    }
+  ]
+}

@@ -1,0 +1,2339 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F7F5F0">
+<title>不明觉厉废话生成器</title>
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #F7F5F0;
+    --white: #FFFFFF;
+    --ink: #18181B;
+    --muted: #6B7280;
+    --line: #E6E1D6;
+    --wash: #F0EDE5;
+    --repair: #15803D;
+    --worsen: #B91C1C;
+    --story: #6D28D9;
+    --struct: #0F766E;
+    --serif: Georgia, "Songti SC", "Noto Serif SC", serif;
+    --sans: system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+    --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.65 var(--sans); }
+  h1, h2, h3, h4, p { margin: 0; }
+  h1, h2, h3, h4 { font-family: var(--serif); line-height: 1.3; }
+  button, input, textarea, select { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  button:disabled { opacity: .54; cursor: default; }
+  :focus-visible { outline: 2px solid var(--struct); outline-offset: 3px; }
+  svg.icon { width: 15px; height: 15px; flex: 0 0 15px; stroke: currentColor; fill: none; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .shell { width: min(860px, calc(100% - 48px)); margin-inline: auto; }
+  .masthead { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 42px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+  .masthead h1 { font-size: clamp(25px, 4.1vw, 38px); letter-spacing: -.035em; }
+  .masthead p { margin-top: 6px; color: var(--muted); font-size: 14px; }
+  .tools, .row, .chips { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
+  .pill, .button, .chip, .icon-button {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    border: 1px solid var(--line); background: var(--white); border-radius: 8px;
+    padding: 6px 10px; min-height: 34px; font-size: 13px; line-height: 1.4;
+  }
+  .pill, .chip { border-radius: 999px; }
+  .pill { white-space: nowrap; }
+  .pill[aria-pressed="true"], .chip[aria-pressed="true"] { background: var(--wash); border-color: #CFC7B8; }
+  .button.primary { background: var(--ink); border-color: var(--ink); color: var(--white); }
+  .button.primary:hover:not(:disabled) { background: #383836; }
+  :is(.pill, .button, .chip, .icon-button):hover:not(:disabled):not(.primary) { background: var(--wash); border-color: #CFC7B8; }
+  .text-button { background: transparent; border: 0; padding: 4px 0; color: var(--muted); font-size: 13px; text-align: left; }
+  .text-button:hover:not(:disabled) { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+  .card { border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
+  .main { padding-block: 22px 72px; }
+  .input-card { padding: 14px 21px 12px; }
+  .input-label { display: flex; align-items: center; gap: 9px; font-weight: 650; }
+  .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  .index { color: var(--muted); font: 13px var(--mono); }
+  input:not([type]), input[type="search"], textarea, select {
+    width: 100%; border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; background: var(--white);
+  }
+  textarea { display: block; resize: vertical; }
+  #event { margin: 6px 0 8px; min-height: 56px; padding: 6px 10px; line-height: 1.5; background: #FBFAF7; }
+  ::placeholder { color: var(--muted); opacity: 1; }
+  .input-actions { justify-content: space-between; }
+  .status, .quiet, .empty { color: var(--muted); font-size: 13px; }
+  .input-actions .row { margin-inline-start: auto; }
+  .presets { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 8px; }
+  details > summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+  details > summary:hover { color: var(--ink); }
+  .presets[open] { display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px 12px; }
+  .presets .chip { min-height: 27px; font-size: 12px; padding: 3px 9px; }
+  .angles-panel { margin-top: 16px; padding: 16px 20px; }
+  .angles-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .angles-head h2 { font-size: 16px; font-family: var(--sans); font-weight: 650; }
+  .angles-list, .related-list { display: grid; gap: 8px; }
+  .angle-item, .related-item {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%;
+    padding: 11px 14px; border: 1px solid var(--line); border-radius: 9px; background: #FBFAF7;
+    text-align: left; font-size: 15px; line-height: 1.45; transition: background .15s, border-color .15s;
+  }
+  .angle-item:hover:not(:disabled), .related-item:hover:not(:disabled) { background: var(--wash); border-color: #CFC7B8; }
+  .angle-item[data-busy="true"], .related-item[data-busy="true"] { border-color: var(--struct); background: #F5F9F8; }
+  .item-arrow { flex-shrink: 0; font-size: 12px; color: var(--muted); white-space: nowrap; }
+  .item-retry { color: var(--worsen); }
+  .mode-switch { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; background: var(--wash); padding: 2px; gap: 2px; }
+  .mode-switch button {
+    border: 0; background: transparent; border-radius: 999px; padding: 2px 9px; min-height: 24px;
+    font-size: 12px; color: var(--muted); line-height: 1.2;
+  }
+  .mode-switch button[aria-pressed="true"] { background: var(--white); color: var(--ink); font-weight: 600; box-shadow: 0 1px 2px rgb(24 24 27 / .06); }
+  .gen-stage { margin-top: 18px; }
+  .gen-nav { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 13px; color: var(--muted); }
+  .gen-card { padding: 20px 24px 16px; position: relative; }
+  .gen-eyebrow { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; font-size: 12px; color: var(--muted); }
+  .gen-tag { display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px; border-radius: 999px; background: var(--wash); border: 1px solid var(--line); color: var(--ink); font-size: 12px; }
+  .gen-headline { font-size: clamp(20px, 3vw, 26px); line-height: 1.35; letter-spacing: -.015em; margin-bottom: 10px; }
+  .gen-body { font-size: 15px; line-height: 1.75; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere; }
+  .gen-reversal { margin-top: 13px; padding: 10px 13px; border-left: 3px solid var(--struct); background: #F5F9F8; border-radius: 0 8px 8px 0; font-size: 14px; line-height: 1.6; }
+  .gen-reversal strong { color: var(--struct); font-weight: 650; }
+  .related-box { margin-top: 16px; padding-top: 13px; border-top: 1px solid var(--line); }
+  .related-label { font-size: 13px; font-weight: 650; color: var(--muted); margin-bottom: 8px; }
+  .related-item { padding: 9px 12px; font-size: 14px; background: var(--paper); }
+  .gen-foot { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  .hood-toggle { font-weight: 600; }
+  .hood-toggle[aria-expanded="true"] { background: var(--wash); border-color: #CFC7B8; }
+  .under-hood { margin-top: 20px; padding-top: 18px; border-top: 1px dashed #CFC7B8; }
+  .branch-wrap { display: grid; gap: 4px; }
+  .branch-adopt { justify-self: start; font-size: 12px; min-height: 26px; padding: 2px 9px; border-style: dashed; }
+  .stage { margin-top: 22px; }
+  .stage-header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 5px 15px; margin-bottom: 10px; }
+  .stage-header h2 { font-size: 24px; }
+  .stage-meta { display: flex; align-items: center; gap: 9px; font-size: 12px; color: var(--muted); }
+  .stage-meta > :last-child { border-inline-start: 1px solid var(--line); padding-inline-start: 9px; }
+  .steps { list-style: none; padding: 0; margin: 0; }
+  .step { position: relative; padding: 14px 19px 12px; }
+  .step + .step { margin-top: 13px; }
+  .step + .step::before { content: ""; position: absolute; width: 1px; height: 13px; top: -14px; left: 34px; background: #CFC7B8; }
+  .step-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+  .step h3 { display: flex; align-items: baseline; gap: 12px; font-size: 22px; }
+  .step p { margin-top: 4px; overflow-wrap: anywhere; }
+  .step .chips { margin-top: 8px; }
+  .example { justify-content: flex-start; text-align: left; overflow-wrap: anywhere; }
+  .step-foldouts { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; }
+  .step-foldouts:empty { display: none; }
+  .step-foldouts > details[open] { flex-basis: 100%; }
+  .step details[open] > .quiet { margin-top: 6px; white-space: pre-wrap; }
+  .delta { margin: 14px 0 11px; padding: 9px 0 0; border-top: 1px solid var(--line); }
+  .delta label { display: inline-block; margin-bottom: 5px; font-size: 14px; font-weight: 650; }
+  .delta .chips { margin-top: 7px; }
+  .delta .chips:empty { margin: 0; }
+  .delta input { background: #FBFAF7; }
+  .delta .chip { min-height: 27px; font-size: 12px; padding: 3px 9px; }
+  @media (min-width: 601px) {
+    .delta { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: center; column-gap: 13px; }
+    .delta label { margin-bottom: 0; }
+    .delta .chips { grid-column: 2; }
+  }
+  .branches { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .branch-heading { display: flex; align-items: baseline; gap: 8px; padding-bottom: 6px; font-weight: 650; font-size: 13px; }
+  .branch-heading .mono { font-size: 15px; }
+  .branch-list { display: grid; gap: 7px; }
+  .branch {
+    --edge: #81786A; display: block; width: 100%; min-width: 0; min-height: 81px;
+    padding: 10px 12px 10px 14px; border-left: 3px solid var(--edge); text-align: left;
+    overflow-wrap: anywhere;
+  }
+  .branch:hover { background: #FBFAF7; }
+  .branch.repair, .tone-repair { --edge: var(--repair); }
+  .branch.worsen, .tone-worsen { --edge: var(--worsen); }
+  .branch.story { --edge: var(--story); }
+  .branch.struct { --edge: var(--struct); }
+  .branch-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .branch strong { font: 700 17px/1.35 var(--serif); }
+  .branch .mono { color: var(--edge); font-size: 15px; }
+  .branch-trigger { display: block; margin-top: 3px; font-size: 13px; color: var(--muted); }
+  .empty { padding: 12px; border: 1px dashed var(--line); border-radius: 8px; }
+  dialog {
+    position: fixed; inset: 0 0 0 auto; width: min(100%, 440px); max-width: 100%;
+    height: 100%; height: 100dvh; max-height: none; margin: 0; padding: 0;
+    border: 0; border-inline-start: 1px solid var(--line); background: var(--paper); color: var(--ink);
+    box-shadow: -12px 0 40px rgb(24 24 27 / .08); overflow: hidden;
+  }
+  dialog.left { inset: 0 auto 0 0; border-inline: 0; border-inline-end: 1px solid var(--line); box-shadow: 12px 0 40px rgb(24 24 27 / .08); }
+  dialog::backdrop { background: rgb(24 24 27 / .24); }
+  dialog[open] { animation: slide-in .19s ease-out; }
+  dialog.left[open] { --slide: -32px; }
+  @keyframes slide-in { from { transform: translateX(var(--slide, 32px)); opacity: .6; } }
+  @media (prefers-reduced-motion: reduce) { dialog[open] { animation: none; } }
+  .drawer { display: flex; flex-direction: column; height: 100%; }
+  .drawer-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 19px 20px 14px; border-bottom: 1px solid var(--line); }
+  .drawer-head h2 { font-size: 25px; }
+  .icon-button { padding: 8px; }
+  .drawer-body { min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 16px 20px 24px; }
+  .drawer-section + .drawer-section { margin-top: 24px; }
+  .drawer-section h3 { font-size: 19px; margin-bottom: 8px; }
+  .drawer-section .row { margin-block: 8px; }
+  .filters { margin: 9px 0 12px; }
+  .filters .chip { min-height: 28px; padding-block: 4px; }
+  .list { padding: 0; margin: 0; list-style: none; display: grid; gap: 8px; }
+  .list > li { padding: 9px 11px; overflow-wrap: anywhere; }
+  .list-line { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+  .list-line > :last-child { flex-shrink: 0; }
+  .list details { margin-top: 4px; }
+  .target { padding: 11px 13px; margin-bottom: 13px; }
+  .target p + p { margin-top: 4px; }
+  .drawer-field { display: grid; gap: 4px; font-size: 13px; }
+  .drawer-field + .drawer-field { margin-top: 8px; }
+  #prompt { min-height: 218px; font-size: 13px; }
+  .output { display: block; white-space: pre-wrap; overflow-wrap: anywhere; padding: 11px; margin-top: 9px; font: inherit; }
+  .tone-repair, .tone-worsen { color: var(--edge); }
+  .note-form { margin: 8px 0 12px; padding: 11px; }
+  .note-form[open] summary { margin-bottom: 8px; }
+  .import-form { margin: 0 0 13px; padding: 11px; }
+  .import-form[open] summary { margin-bottom: 8px; }
+  .import-form input[type="file"] { max-width: 100%; }
+  .import-form form, .import-form .row { margin-top: 8px; }
+  .preserve { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .toast {
+    position: fixed; z-index: 2; bottom: 14px; left: 50%; transform: translateX(-50%);
+    width: max-content; max-width: calc(100vw - 28px); padding: 6px 12px;
+    border-radius: 8px; background: var(--ink); color: var(--white); font-size: 13px;
+  }
+  dialog .toast { position: absolute; }
+  @media (max-width: 810px) {
+    .masthead { align-items: flex-start; flex-direction: column; gap: 13px; margin-top: 33px; padding-bottom: 17px; }
+  }
+  @media (min-width: 811px) and (max-height: 840px) {
+    .masthead { margin-top: 25px; padding-bottom: 13px; }
+    .main { padding-top: 16px; }
+    .stage { margin-top: 17px; }
+  }
+  @media (max-width: 520px) {
+    .shell { width: calc(100% - 28px); }
+    .masthead { margin-top: 23px; gap: 10px; padding-bottom: 12px; }
+    .main { padding-top: 16px; }
+    .input-card, .step { padding-inline: 12px; }
+    .branches { grid-template-columns: 1fr; gap: 12px; }
+    .step h3 { font-size: 20px; }
+    .step-head { flex-wrap: wrap; gap: 0 10px; }
+    .stage-header h2 { font-size: 22px; }
+  }
+  @media (max-width: 420px) {
+    .tools { display: grid; grid-template-columns: repeat(2, max-content); gap: 5px 7px; }
+    .tools .pill { justify-content: flex-start; min-height: 30px; }
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-catalog" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M9 5v14m4-9h4m-4 4h4"/></symbol>
+  <symbol id="i-collide" viewBox="0 0 24 24"><path d="M3 12h7m-3-3 3 3-3 3m14-3h-7m3-3-3 3 3 3m-5-10v3m0 8v3"/></symbol>
+  <symbol id="i-ledger" viewBox="0 0 24 24"><rect x="5" y="4" width="15" height="16" rx="2"/><path d="M3 8h4m-4 4h4m-4 4h4m4-7h5m-5 4h5"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 7v5l-4 2v-7z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
+
+<header class="shell masthead">
+  <div>
+    <h1>不明觉厉废话生成器</h1>
+    <p>丢进一件事，先挑一句话切口，点哪条再展开哪条；想调前提或改骨架，再掀开里子</p>
+  </div>
+  <nav class="tools" aria-label="沙盘工具">
+    <button class="pill" type="button" data-action="open" data-id="catalog" aria-haspopup="dialog" aria-controls="catalog" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-catalog"/></svg><span id="catalog-label">机制目录</span></button>
+    <button class="pill" type="button" data-action="open" data-id="workshop" aria-haspopup="dialog" aria-controls="workshop" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-collide"/></svg>撞梗工坊</button>
+    <button class="pill" type="button" data-action="open" data-id="ledger" aria-haspopup="dialog" aria-controls="ledger" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-ledger"/></svg>私货与账本</button>
+    <button id="idiom-toggle" class="pill" type="button" data-action="toggle-idioms" aria-pressed="true" aria-describedby="idiom-status"><svg class="icon" aria-hidden="true"><use href="#i-filter"/></svg>禁成语</button>
+  </nav>
+</header>
+
+<main class="shell main">
+  <section class="card input-card" aria-label="事件起点">
+    <form id="event-form">
+      <label class="input-label" for="event"><span class="index">S0</span> 丢进一件现实事件或一句原话</label>
+      <textarea id="event" rows="2" required placeholder="写一件事或一句流行原话，先出 3–4 条说法切口，点哪条才生成哪条论述。"></textarea>
+      <div class="row input-actions">
+        <p class="status" id="route-status" role="status"></p>
+        <div class="row">
+          <button class="button" type="button" data-action="cold-gen">硬抓冷门梗</button>
+          <button class="button primary" id="match" type="submit">出说法</button>
+        </div>
+      </div>
+    </form>
+    <details class="presets" open><summary>试试例子（点一下才会填入）</summary><div class="chips" id="presets"></div></details>
+  </section>
+
+  <section class="card angles-panel" id="angles-panel" hidden aria-label="可选说法切口">
+    <div class="angles-head">
+      <h2 id="angles-title">挑一个说法展开（不点不生成正文）</h2>
+      <div class="mode-switch" role="group" aria-label="成稿形态">
+        <button type="button" data-action="set-format" data-id="card" aria-pressed="true">短卡</button>
+        <button type="button" data-action="set-format" data-id="script" aria-pressed="false">口播脚本</button>
+      </div>
+    </div>
+    <div class="angles-list" id="angles-list"></div>
+    <div class="gen-foot" style="margin-top:12px;padding-top:10px;">
+      <span class="quiet" id="angles-hint">点任意一句即可按需展开（支持随时切换短锐评卡 / 60s 视频号口播脚本）。</span>
+      <button class="button hood-toggle" type="button" data-action="toggle-hood" aria-expanded="false" aria-controls="under-hood">⚙ 展开里子（改前提 Δ / 机制目录 / 补边）</button>
+    </div>
+  </section>
+
+  <section class="gen-stage" id="gen-stage" aria-labelledby="gen-headline" aria-live="polite" hidden>
+    <nav class="gen-nav" id="gen-nav" hidden aria-label="观点浏览路径"></nav>
+    <article class="card gen-card">
+      <div class="gen-eyebrow">
+        <div class="row">
+          <span class="gen-tag" id="gen-source">短卡</span>
+          <span class="quiet" id="gen-stream-state"></span>
+        </div>
+        <div class="mode-switch" role="group" aria-label="成稿形态">
+          <button type="button" data-action="set-format" data-id="card" aria-pressed="true">短卡</button>
+          <button type="button" data-action="set-format" data-id="script" aria-pressed="false">口播脚本</button>
+        </div>
+      </div>
+      <h2 class="gen-headline" id="gen-headline"></h2>
+      <p class="gen-body" id="gen-body"></p>
+      <div class="gen-reversal" id="gen-reversal" hidden><strong>反事实一刀：</strong><span id="gen-reversal-text"></span></div>
+      <div class="related-box" id="related-box" hidden>
+        <p class="related-label">你可能还想看：</p>
+        <div class="related-list" id="related-list"></div>
+      </div>
+      <div class="gen-foot">
+        <div class="row">
+          <button class="button tone-repair" id="gen-keep" type="button" data-action="gen-verdict" data-id="keep">✓ 居然有点东西</button>
+          <button class="button tone-worsen" id="gen-reject" type="button" data-action="gen-verdict" data-id="reject">✕ 纯属硬凑，毙掉</button>
+          <button class="button" id="gen-copy" type="button" data-action="copy-gen">复制成品</button>
+        </div>
+        <button class="button hood-toggle" id="hood-toggle" type="button" data-action="toggle-hood" aria-expanded="false" aria-controls="under-hood">⚙ 展开里子（改前提 Δ / 机制目录 / 补边）</button>
+      </div>
+    </article>
+  </section>
+
+  <section class="stage under-hood" id="under-hood" aria-labelledby="stage-title" hidden>
+    <div class="stage-header">
+      <h2 id="stage-title">里子：反事实演化画布</h2>
+      <div class="stage-meta">
+        <button class="button primary" id="regen-hood" type="button" data-action="regen-from-hood" style="min-height:28px;padding:3px 10px;font-size:12px;">按当前路径重新出说法</button>
+        <button class="chip" id="save-chain" type="button" data-action="save-chain" hidden style="min-height:26px;padding:2px 9px;font-size:12px;">收藏这条链</button>
+        <span id="idiom-status">防老干部成语：已开</span>
+        <span id="mode" role="status">离线推演</span>
+      </div>
+    </div>
+    <div id="data-status" class="empty">
+      <p>导入机制数据后，就可以开始推演。</p>
+      <button class="text-button" type="button" data-action="open-import">导入机制数据</button>
+    </div>
+    <ol class="steps" id="steps"></ol>
+    <div id="branch-panel" hidden>
+      <div class="delta">
+        <label for="delta">换个前提抬个杠（Δ）</label>
+        <input id="delta" autocomplete="off" placeholder="例如：引入第三方复核">
+        <div class="chips" id="delta-presets"></div>
+      </div>
+      <div class="row" style="justify-content:space-between;margin-bottom:8px;">
+        <p id="llm-hop-status" class="quiet" role="status"></p>
+        <button class="chip" id="llm-hop-btn" type="button" data-action="llm-hop" style="min-height:28px;font-size:12px;">LLM 实时补分支</button>
+      </div>
+      <p id="hop-status" class="sr-only" role="status"></p>
+      <div class="branches" id="branches"></div>
+    </div>
+  </section>
+</main>
+
+<dialog class="left" id="catalog" aria-labelledby="catalog-title">
+  <div class="drawer">
+    <header class="drawer-head"><h2 id="catalog-title">机制目录</h2><button class="icon-button" type="button" data-action="close" aria-label="关闭机制目录"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></header>
+    <div class="drawer-body">
+      <details class="card import-form" id="data-editor">
+        <summary>导入机制数据</summary>
+        <label class="drawer-field">本地 JSON 文件<input id="data-file" type="file" accept=".json,application/json"></label>
+        <form id="data-url-form">
+          <label class="drawer-field">外部数据网址<input id="data-url" inputmode="url" autocomplete="off" placeholder="例如 /api/data 或完整网址"></label>
+          <div class="row">
+            <button class="button primary" type="submit">读取 JSON</button>
+            <button class="button" type="button" data-action="start-stream">实时订阅</button>
+            <button class="button" type="button" data-action="stop-stream" id="stop-stream" hidden>停止订阅</button>
+          </div>
+          <p class="quiet">实时订阅需要 SSE 网址。</p>
+        </form>
+        <p class="status" id="import-status" role="status"></p>
+      </details>
+      <label class="sr-only" for="search">搜索机制、理论或实例</label>
+      <input id="search" type="search" placeholder="搜机制、理论或实例" autofocus>
+      <div class="chips filters" id="domains" aria-label="按领域筛选"></div>
+      <p class="quiet" id="catalog-count" role="status"></p>
+      <ul class="list" id="catalog-list"></ul>
+    </div>
+  </div>
+  <p class="toast" role="status" hidden></p>
+</dialog>
+
+<dialog id="workshop" aria-labelledby="workshop-title">
+  <div class="drawer">
+    <header class="drawer-head"><h2 id="workshop-title">撞梗工坊</h2><button class="icon-button" type="button" data-action="close" aria-label="关闭撞梗工坊"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></header>
+    <div class="drawer-body">
+      <p id="target-empty" class="empty">点一枚实例，或硬抓一个冷门梗，给事件 A 找个对手。</p>
+      <div class="card target" id="target" hidden></div>
+      <div class="row"><button class="button" type="button" data-action="cold">硬抓一个冷门梗</button></div>
+      <div class="drawer-section">
+        <label class="drawer-field" for="prompt"><strong>对撞提问</strong><textarea id="prompt" readonly placeholder="写好事件 A 并选中一个实例，就能生成提问。"></textarea></label>
+        <p class="quiet" id="matched-notes" hidden></p>
+        <div class="row">
+          <button class="button" id="copy" type="button" data-action="copy" disabled>一键复制</button>
+          <button class="button primary" id="collide" type="button" data-action="collide" disabled>把这俩硬撞一下</button>
+        </div>
+        <p class="quiet" id="collide-status" role="status"></p>
+        <output class="card output" id="collide-result" hidden></output>
+      </div>
+      <section class="drawer-section" aria-labelledby="judge-title">
+        <h3 id="judge-title">给这次对撞一个裁决</h3>
+        <div class="row">
+          <button class="button tone-repair" id="keep" type="button" data-action="verdict" data-id="keep" disabled>✓ 居然有点东西</button>
+          <button class="button tone-worsen" id="reject" type="button" data-action="verdict" data-id="reject" disabled>✕ 纯属硬凑，毙掉</button>
+        </div>
+      </section>
+    </div>
+  </div>
+  <p class="toast" role="status" hidden></p>
+</dialog>
+
+<dialog id="ledger" aria-labelledby="ledger-title">
+  <div class="drawer">
+    <header class="drawer-head"><h2 id="ledger-title">私货与账本</h2><button class="icon-button" type="button" data-action="close" aria-label="关闭私货与账本"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></header>
+    <div class="drawer-body">
+      <section class="drawer-section" aria-labelledby="notes-title">
+        <h3 id="notes-title">我的私货词典</h3>
+        <details class="card note-form" id="note-editor">
+          <summary id="note-summary">加一条私货</summary>
+          <form id="note-form">
+            <label class="drawer-field">命中词<input id="note-keywords" required placeholder="多个词用逗号分开"></label>
+            <label class="drawer-field">纠偏注脚<textarea id="note-text" rows="3" required placeholder="这些词出现时，有哪一点不能被带过去？"></textarea></label>
+            <div class="row"><button class="button primary" type="submit">保存这条</button><button class="button" type="button" data-action="cancel-note">收起</button></div>
+          </form>
+        </details>
+        <ul class="list" id="notes-list"></ul>
+      </section>
+      <section class="drawer-section" aria-labelledby="chains-title">
+        <h3 id="chains-title">已标注多跳链</h3>
+        <div class="row"><button class="button" id="export-chains" type="button" data-action="export-chains" disabled>导出多跳链 JSONL</button></div>
+        <ul class="list" id="chains-list"></ul>
+      </section>
+      <section class="drawer-section" aria-labelledby="history-title">
+        <h3 id="history-title">历史裁决</h3>
+        <div class="row"><button class="button" id="export" type="button" data-action="export" disabled>导出 JSONL</button></div>
+        <ul class="list" id="history"></ul>
+      </section>
+    </div>
+  </div>
+  <p class="toast" role="status" hidden></p>
+</dialog>
+<p class="toast" id="toast" role="status" hidden></p>
+<noscript><p class="shell empty">打开 JavaScript 后即可使用思想沙盘。</p></noscript>
+
+<script>
+const DATA = __SANDBOX_DATA_JSON__;
+// 提升空绑定供未注入的模板启动。转义首字符让注入目标在源码中只出现一次。
+var \u005f_SANDBOX_DATA_JSON__;
+
+const byId = id => document.getElementById(id);
+let bridges = {};
+let cards = {};
+let transitions = {};
+let domains = [];
+let presets = [];
+let bridgeIds = [];
+let bridgeGrams = new Map();
+let cardGrams = new Map();
+let forbiddenTerms = null;
+let dataSignature = "";
+let importVersion = 0;
+let importRequest = null;
+let stream = null;
+const eventInput = byId("event");
+const deltaInput = byId("delta");
+const verdictLabels = { keep: "✓ 居然有点东西", reject: "✕ 纯属硬凑，毙掉" };
+const storageKey = "sandbox.editorial.state.v1";
+const percent = new Intl.NumberFormat("zh-CN", { style: "percent", maximumFractionDigits: 1 });
+const edgeTypes = [
+  { style: "repair", label: "修复", match: /修复|恢复|缓和|repair|recover|mitigat|remediat|restor/i, words: "修复 恢复 缓和 纠偏 复核 兜底 反馈 披露 问责 repair recover mitigate" },
+  { style: "worsen", label: "恶化 / 反制", match: /恶化|反制|升级|worsen|escalat|backfire|counter|adverse|degrad|amplif/i, words: "恶化 反制 升级 对抗 反弹 收紧 规避 挤出 封锁 放大 worsen escalate counter" },
+  { style: "story", label: "叙事", match: /叙事|框架|narrat|framing|discourse/i, words: "叙事 话语 框架 标签 舆论 归因 正当性 narrative framing discourse" },
+  { style: "struct", label: "同构", match: /同构|类比|isomorph|analog|structural/i, words: "同构 类比 映射 迁移 相似 结构 对应 isomorphic analogy structural" }
+];
+const PRESET_OFFLINE = {
+  P1: {
+    bridge: "B60",
+    angles: [
+      { id: "p1-1", title: "合租垃圾桶里装的不是垃圾，是谁先破防的胆小鬼博弈" },
+      { id: "p1-2", title: "不雇监工，怎么改一个顺序让自利逼出勤快人？" },
+      { id: "p1-3", title: "贴标语和口头罚款为什么总会奖励脸皮最厚的人？" }
+    ],
+    cards: {
+      "p1-1": {
+        headline: "合租垃圾桶里装的不是垃圾，是谁先破防的胆小鬼博弈",
+        body: "贴标语和口头罚款全失灵，是因为这五个室友压根没打算靠觉悟协作：谁的忍耐阈值最低，谁就自动给其余四人提供免费保洁。只要“倒垃圾的人”和“享受干净的人”没有绑定在同一笔私利上，道德呼吁只会奖励脸皮最厚的那个人。",
+        reversal: "把规则改成“轮值者最后分公共资源/最后挑菜”，不用雇监工，自利就会逼出最勤快的清洁工。"
+      },
+      "p1-2": {
+        headline: "不雇监工，把顺序倒过来就能让私利替公共干活",
+        body: "七人分粥最妙的地方是不靠道德也不雇裁判，只改了一条顺序：分粥的人最后一个拿。合租厨房同理，只要把轮值打扫与某项稀缺使用权（比如周末厨房黄金时段或公共损耗分摊）反向挂钩，每个人都得为了自己不吃亏而先把活干利索。",
+        reversal: "如果规则改了却允许口头请假免罚，豁免口子一开，整套顺序约束立刻退回原来的互相观望。"
+      },
+      "p1-3": {
+        headline: "没有执行人的罚款，本质上是在公开广播“违规零成本”",
+        body: "室友之间谁也不愿为了倒一次垃圾翻脸当恶人，口头罚款就成了空头支票。第一次没人罚、第二次还是没人罚，所有人都读懂了真实规则：标语是写给老实人看的，脸皮厚的人反而省下了体力与时间。",
+        reversal: "一旦引入押金预扣与客观拍照自动扣款，不再靠室友肉身催缴，违规成本瞬间从零变成真金白银。"
+      }
+    }
+  },
+  P2: {
+    bridge: "B47",
+    angles: [
+      { id: "p2-1", title: "扣车场越治越乱，因为乱停本身就是他们的原材料" },
+      { id: "p2-2", title: "上级一砍预算，为什么最先瘫痪的永远是地铁口？" },
+      { id: "p2-3", title: "把治理外包按件计费，甲方买的KPI和乙方账本正好相反" }
+    ],
+    cards: {
+      "p2-1": {
+        headline: "扣车场越治越乱，因为乱停本身就是他们的原材料",
+        body: "外包扣车场的收入按“扣车赎金”结算，这决定了他们最怕的不是单车乱停，而是街道真的变整洁。一旦合规率上去，三百个场地立刻断粮。所谓治理失灵，其实是甲方买的KPI和乙方的盈利公式方向完全相反。",
+        reversal: "把结算方式改成“片区整洁度固定包干+乱停倒扣”，扣车场第二天就会主动去修停车引导线。"
+      },
+      "p2-2": {
+        headline: "砍预算时故意撒手地铁口，是用市民投诉给上级上眼药",
+        body: "真要降本，先裁的该是后台冗员与偏僻点位；但外包方偏偏先撤掉人流最大的地铁口清运。原因很简单：后台缩水市民看不见，地铁口堵死一天就能炸出上千条投诉，逼着怕出舆情的上级自己把预算吐回来。",
+        reversal: "只要上级顶住前两周投诉并公开点名换掉承接方，拿门面瘫痪逼宫的筹码立刻作废。"
+      },
+      "p2-3": {
+        headline: "按结果付钱还是按故障付钱，决定了乙方帮你灭害还是养害",
+        body: "把乱停变成按辆收赎金的生意后，每一次治理行动都在给“维持乱象”续费。执行者不是能力差，而是理性地保护了长期现金流：把问题控制在“刚好引发关注、又绝不会彻底消失”的区间里利润最高。",
+        reversal: "把单车停放秩序考核直接并入平台准入配额，绕开中间扣车环节，养害的盈利链条当场断掉。"
+      }
+    }
+  },
+  P3: {
+    bridge: "B32",
+    angles: [
+      { id: "p3-1", title: "全额退一周 token 不是发善心，是精准定损的廉价买单" },
+      { id: "p3-2", title: "把商业赔付吹成品牌恩情，下次宕机反而会被神坛反噬" },
+      { id: "p3-3", title: "为什么这笔退款和胖东来高薪换责算的是同一本账？" }
+    ],
+    cards: {
+      "p3-1": {
+        headline: "全额退一周 token 不是发善心，是精准定损的廉价买单",
+        body: "故障发生后若按商业 SLA 扯皮定损，客服工单和开发者流失的账单远比一周算力成本贵。直接原样退赠金，本质是用边际成本最低的算力额度，一次性买断负面舆情并预付下次调用的留存契约。",
+        reversal: "如果只给大客户私下赔付而忽略中小开发者，省下几万块算力却会换来社区口碑长期失血。"
+      },
+      "p3-2": {
+        headline: "一旦把商业契约包装成恩情，粉丝护主很快就会变成反向清算",
+        body: "按规矩退钱，开发者记的是“这家平台讲信用、敢兜底”；可一旦舆论把这事推上道德神坛，平台就被迫背上了“永远不能出岔子”的圣人包袱。下次正常涨价或再宕机，曾经吹捧格局的人会反过来拿背叛感审判你。",
+        reversal: "公关口径死守“故障赔付标准动作”而绝不煽情，用户预期就能稳稳留在商业契约区。"
+      },
+      "p3-3": {
+        headline: "先让渡确定利益换取明确责任，比事后画大饼省钱得多",
+        body: "胖东来用高薪换一线零敷衍，平台用爽快退赠金换开发者继续留存，本质都是把原本耗在扯皮、维权和流失里的隐性摩擦成本，折现成一笔看得见的反向让渡，一次性锁定长期合作。",
+        reversal: "若退款流程设满截图举证与人工审批门槛，同样的钱花出去，换回来的不是信任而是积怨。"
+      }
+    }
+  },
+  P4: {
+    bridge: "B46",
+    angles: [
+      { id: "p4-1", title: "刚兑信仰最致命的地方，是让骗子和赌徒达成了临时同盟" },
+      { id: "p4-2", title: "每一次展期推后清算，都是在给未来的总爆雷加杠杆" }
+    ],
+    cards: {
+      "p4-1": {
+        headline: "刚兑信仰最致命的地方，是让骗子和赌徒达成了临时同盟",
+        body: "底层造血早就归零，平台却还能持续募新还旧，靠的不是投资者看不懂账本，而是每个人都押注“出事一定有人兜底，自己不是最后一棒”。刚兑预期把原本该在第一轮就出清的小窟窿，养成了谁都不敢先捅破的系统性雪球。",
+        reversal: "只要公开允许第一家违约并拒绝行政展期，募新通道一周内就会冻结，坏账立刻见底而不会滚大十倍。"
+      },
+      "p4-2": {
+        headline: "展期不是化解风险，只是把今天的小亏换成明年更贵的大窟窿",
+        body: "在底层资产没有现金流的情况下，靠延长兑付换取账面平静，利息照滚、管理费照收，新债只能去填旧息。拖得越久，牵涉面越广，到最后任何局部处置都显得代价太大，只能等流动性彻底枯竭一次性总清算。",
+        reversal: "如果在首笔逾期时立刻冻结募新并按净值折价清盘，损失只停在首轮，不会滚成全行业传染。"
+      }
+    }
+  },
+  P5: {
+    bridge: "B41",
+    angles: [
+      { id: "p5-1", title: "网红泡沫破了，真正笑到最后的是被顺手抬高的行业锚点" },
+      { id: "p5-2", title: "头部砍掉平价款留出的真空，正是平替和开源破壁的入口" }
+    ],
+    cards: {
+      "p5-1": {
+        headline: "网红泡沫破了，真正笑到最后的是被顺手抬高的行业锚点",
+        body: "天价网红单品死在第一线，却帮传统大牌完成了最难的消费者价格教育：三十块的东西卖过六十，传统品牌顺势砍掉十块平价款，把三十块重新包装成“良心价”。出清的只是出头鸟，留下的却是全行业一起涨价的新台阶。",
+        reversal: "一旦外部跑出零溢价的白牌或开源平替直接把成本摊在桌面上，被抬高的价格锚点会瞬间坍塌。"
+      },
+      "p5-2": {
+        headline: "旧巨头为了保毛利自锁高位，等于亲手把入门用户推给破壁者",
+        body: "传统品牌沉迷高毛利区间、主动砍掉平价线后，市场上立刻出现一大片没人服务的价格真空。新玩家不需要在高端和巨头硬拼品牌，只要靠供应链平权或开源低成本方案吃下这片真空，就能从下往上反推整个格局。",
+        reversal: "若传统头部在泡沫破裂期同步保留副牌守住十块价位带，外部平替就很难低成本拿到第一批规模用户。"
+      }
+    }
+  }
+};
+const state = {
+  chain: [], preset: null, exclude: true, domain: "", target: "", origin: "",
+  service: false, notes: [], ledger: [], chains: [], customEdges: [], options: { plus: [], minus: [] },
+  run: null, editing: "", shown: null, opener: null, routeVersion: 0, hopVersion: 0,
+  hoodOpen: false, outputFormat: "card",
+  rootViewId: "", angles: [], anglesPending: false, anglesVersion: 0, rejectNote: "",
+  currentView: null, viewStack: [], viewCache: new Map(),
+  expandSeq: 0, expandController: null, busyHookId: "", failedHookId: "",
+  streamNotice: "", missingPrimitive: "", routeCandidates: []
+};
+let hopTimer;
+let toastTimer;
+
+function plain(value) {
+  if (Array.isArray(value)) return value.map(plain).filter(Boolean).join("、");
+  if (value && typeof value === "object") return Object.values(value).map(plain).filter(Boolean).join("、");
+  return value == null ? "" : String(value);
+}
+
+function escapeHtml(value) {
+  return plain(value).replace(/[&<>"']/g, char => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[char]);
+}
+
+const e = escapeHtml;
+const normalize = value => plain(value).normalize("NFKC").toLowerCase().trim();
+const hasBridge = id => typeof id === "string" && Object.hasOwn(bridges, id);
+const active = () => state.chain.at(-1);
+const selectedCard = () => Object.hasOwn(cards, state.target) ? cards[state.target] : null;
+
+function cardIds(bridge) {
+  return (Array.isArray(bridge.cards) ? bridge.cards : []).filter(id =>
+    Object.hasOwn(cards, id) && (!state.exclude || !cards[id].is_idiom)
+  );
+}
+
+function grams(value) {
+  const results = new Set();
+  for (const word of normalize(value).match(/[\p{L}\p{N}]+/gu) || []) {
+    const chars = Array.from(word);
+    for (let i = 0; i < chars.length - 1; i += 1) results.add(chars[i] + chars[i + 1]);
+  }
+  return results;
+}
+
+function overlap(query, text) {
+  if (!query.size || !text.size) return 0;
+  let common = 0;
+  for (const gram of query) if (text.has(gram)) common += 1;
+  return common / Math.sqrt(query.size * text.size);
+}
+
+function offlineRoute(event) {
+  const query = grams(event);
+  const ranked = bridgeIds.map(id => {
+    const visible = cardIds(bridges[id]);
+    const example = Math.max(0, ...visible.map(cid => overlap(query, cardGrams.get(cid))));
+    return { id, score: 0.55 * overlap(query, bridgeGrams.get(id)) + 0.45 * example, visible: visible.length };
+  }).sort((a, b) => b.score - a.score || Number(b.visible > 0) - Number(a.visible > 0));
+  return ranked[0] || null;
+}
+
+function edgeInfo(type) {
+  return edgeTypes.find(item => item.match.test(plain(type))) || { style: "", label: plain(type) || "转向", words: "" };
+}
+
+function normalizeWeights(options) {
+  const total = options.reduce((sum, option) => sum + option.weight, 0);
+  return options.map(({ weight, ...option }) => ({
+    ...option, chance: total > 0 ? weight / total : 1 / options.length
+  })).sort((a, b) => b.chance - a.chance);
+}
+
+function offlineHop(delta, direction) {
+  const visited = new Set(state.chain.map(step => step.id));
+  const query = grams(delta);
+  const options = (transitions[active().id] || []).filter(edge =>
+    hasBridge(edge.to) && !visited.has(edge.to)
+  ).map(edge => {
+    const category = edgeInfo(edge.edge_type);
+    const affinity = (
+      0.46 * overlap(query, grams(edge.trigger)) +
+      0.25 * overlap(query, grams(edge.operators)) +
+      0.14 * overlap(query, grams([edge.edge_type, category.words])) +
+      0.15 * overlap(query, bridgeGrams.get(edge.to))
+    );
+    const base = weightOf(edge.prob);
+    return { edge, weight: base * Math.exp(direction * 5 * affinity) };
+  });
+  return normalizeWeights(options);
+}
+
+function weightOf(value) {
+  const text = plain(value).trim();
+  const number = text.endsWith("%") ? Number(text.slice(0, -1)) / 100 : Number(text);
+  return Number.isFinite(number) && number > 0 ? number : 0;
+}
+
+function storageRead() {
+  try { return JSON.parse(localStorage.getItem(storageKey) || "{}") || {}; }
+  catch { return {}; }
+}
+
+function persist() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify({
+      notes: state.notes,
+      ledger: state.ledger,
+      chains: state.chains,
+      customEdges: state.customEdges
+    }));
+    return true;
+  } catch { return false; }
+}
+
+function applyCustomEdges() {
+  for (const ce of state.customEdges) {
+    if (!ce || !ce.from || !ce.to) continue;
+    if (!hasBridge(ce.to)) {
+      bridges[ce.to] = {
+        id: ce.to,
+        name: plain(ce.to_name || ce.to),
+        one_line: plain(ce.one_line || ce.trigger),
+        domain_id: "CUSTOM",
+        domain_name: "自收录扩展",
+        theory: "人工收录分支",
+        direction_pole: "",
+        cards: [],
+        modern_count: 0
+      };
+    }
+    if (!transitions[ce.from]) transitions[ce.from] = [];
+    const exists = transitions[ce.from].some(ed => ed.to === ce.to && ed.trigger === ce.trigger);
+    if (!exists) {
+      transitions[ce.from].unshift({
+        to: ce.to,
+        to_name: plain(ce.to_name || bridges[ce.to]?.name || ce.to),
+        prob: 0.35,
+        edge_type: plain(ce.edge_type || "remediation"),
+        trigger: plain(ce.trigger),
+        operators: [plain(ce.trigger)],
+        custom: true
+      });
+    }
+  }
+}
+
+function toast(message) {
+  clearTimeout(toastTimer);
+  document.querySelectorAll(".toast").forEach(node => { node.hidden = true; });
+  const node = state.shown?.querySelector(".toast") || byId("toast");
+  node.textContent = message;
+  node.hidden = false;
+  toastTimer = setTimeout(() => { node.hidden = true; }, 3000);
+}
+
+function uid() {
+  return globalThis.crypto?.randomUUID?.() || Date.now().toString(36) + "-" + Math.random().toString(36).slice(2);
+}
+
+function mergeRecords(remote, local) {
+  const records = new Map();
+  for (const entry of [...remote, ...local]) {
+    if (!entry || typeof entry !== "object") continue;
+    const key = entry.id || JSON.stringify(entry);
+    const old = records.get(key);
+    if (!old || recordTime(entry) >= recordTime(old)) records.set(key, entry);
+  }
+  return [...records.values()].sort((a, b) => recordTime(b).localeCompare(recordTime(a)));
+}
+
+function recordTime(record) {
+  return plain(record.updated_at || record.created_at || record.timestamp);
+}
+
+async function request(path, body, timeout = 6000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeout);
+  try {
+    const options = { signal: controller.signal, cache: "no-store" };
+    if (body !== undefined) {
+      options.method = "POST";
+      options.headers = { "Content-Type": "application/json" };
+      options.body = JSON.stringify(body);
+    }
+    const response = await fetch(path, options);
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    if (path === "/api/health") return response.status;
+    const text = await response.text();
+    if (!text) return null;
+    try { return JSON.parse(text); }
+    catch { return text; }
+  } finally { clearTimeout(timer); }
+}
+
+async function probeService() {
+  if (!["http:", "https:"].includes(location.protocol)) return;
+  try {
+    if (await request("/api/health", undefined, 2500) !== 200) return;
+  } catch { return; }
+  state.service = true;
+  byId("mode").textContent = "本地服务";
+  renderWorkshop();
+  renderGenCard();
+  refreshHops();
+  try {
+    const result = await request("/api/state");
+    const saved = result?.state || result?.data || result;
+    state.notes = mergeRecords(Array.isArray(saved?.notes) ? saved.notes : [], state.notes);
+    state.ledger = mergeRecords(Array.isArray(saved?.ledger) ? saved.ledger : [], state.ledger);
+    state.chains = mergeRecords(Array.isArray(saved?.chains) ? saved.chains : [], state.chains);
+    state.customEdges = mergeRecords(Array.isArray(saved?.custom_edges) ? saved.custom_edges : [], state.customEdges);
+    applyCustomEdges();
+    persist();
+    refreshHops();
+    renderLedger();
+    renderWorkshop();
+    renderGenCard();
+  } catch { toast("暂时读不到本地服务的账本。"); }
+}
+
+function serverRouteId(result) {
+  const value = result?.data ?? result;
+  if (hasBridge(value)) return value;
+  const picks = Array.isArray(value) ? value : [
+    value, value?.best, value?.seed, value?.bridge, value?.result, value?.route,
+    ...(Array.isArray(value?.seeds) ? value.seeds : []),
+    ...(Array.isArray(value?.matches) ? value.matches : []),
+    ...(Array.isArray(value?.candidates) ? value.candidates : [])
+  ];
+  for (const pick of picks) {
+    const id = typeof pick === "string" ? pick : pick?.id ?? pick?.bid ?? pick?.bridge_id ?? pick?.bridge;
+    if (hasBridge(id)) return id;
+  }
+  return null;
+}
+
+function serverOptions(result, seed) {
+  const body = result?.data ?? result;
+  const list = Array.isArray(body) ? body : body?.edges ?? body?.hops ?? body?.candidates ?? body?.branches ?? body?.transitions ?? body?.results ?? body?.[seed];
+  const rows = Array.isArray(list) ? list : list?.[seed];
+  if (!Array.isArray(rows)) throw new Error("分叉格式无法读取");
+  const visited = new Set(state.chain.map(step => step.id));
+  const base = transitions[seed] || [];
+  const options = [];
+  for (const row of rows) {
+    if (!row || !hasBridge(row.to) || visited.has(row.to)) continue;
+    const original = base.find(edge => edge.to === row.to && edge.edge_type === row.edge_type)
+      || base.find(edge => edge.to === row.to);
+    const prob = row.prob ?? row.probability ?? row.score ?? original?.prob;
+    const weight = weightOf(prob);
+    options.push({ edge: { ...original, ...row, prob }, chance: Math.min(1, weight > 1 ? weight / 100 : weight) });
+  }
+  return options.sort((a, b) => b.chance - a.chance);
+}
+
+function exampleChip(cid) {
+  return `<button class="chip example" type="button" data-action="target" data-id="${e(cid)}">${e(cards[cid].name || cid)}</button>`;
+}
+
+function renderPresets() {
+  byId("presets").innerHTML = presets.map((preset, index) =>
+    `<button class="chip" type="button" data-action="preset" data-id="${index}" aria-pressed="${preset === state.preset}">${e(preset.title)}</button>`
+  ).join("");
+  const deltas = Array.isArray(state.preset?.deltas) ? state.preset.deltas : [];
+  byId("delta-presets").innerHTML = deltas.map((delta, index) =>
+    `<button class="chip" type="button" data-action="delta" data-id="${index}" aria-pressed="${plain(delta.text) === deltaInput.value}">${e(delta.label || delta.text)}</button>`
+  ).join("");
+}
+
+function paintSteps() {
+  byId("branch-panel").hidden = !active();
+  if (byId("save-chain")) byId("save-chain").hidden = state.chain.length < 2;
+  byId("steps").innerHTML = state.chain.map((step, index) => {
+    const b = bridges[step.id];
+    const visible = cardIds(b);
+    const via = step.via;
+    const details = [b.domain_name, b.theory, b.direction_pole, via?.edge.trigger,
+      via?.edge.operators, (via?.edge.evidence || []).map(item => [item.name, item.work].filter(Boolean).join(" · "))
+    ].map(plain).filter(Boolean).join("\n");
+    return `<li class="card step">
+      <div class="step-head">
+        <h3 tabindex="-1"><span class="index">S${String(index).padStart(2, "0")}</span><span>${e(b.name || b.id)}</span></h3>
+        ${index < state.chain.length - 1 ? `<button class="text-button" type="button" data-action="back" data-id="${index}">回到这一步</button>` : ""}
+      </div>
+      <p>${e(b.one_line)}</p>
+      ${visible.length ? `<div class="chips">${visible.slice(0, 3).map(exampleChip).join("")}</div>` : `<p class="quiet">这一步暂无可见实例。</p>`}
+      <div class="step-foldouts">${visible.length > 3 ? `<details><summary>+更多（${visible.length - 3}）</summary><div class="chips">${visible.slice(3).map(exampleChip).join("")}</div></details>` : ""}${details || via?.delta ? `<details><summary>展开说明</summary>
+        ${via?.delta ? `<p class="quiet"><span class="mono">${via.side === "plus" ? "+Δ" : "−Δ"} · ${percent.format(via.chance)}</span> · ${e(via.delta)}</p>` : ""}
+        ${details ? `<div class="quiet">${e(details)}</div>` : ""}
+      </details>` : ""}</div>
+    </li>`;
+  }).join("");
+}
+
+function branchMarkup(options, side) {
+  if (!options.length) return '<p class="empty">这一侧没有未走过的分支。</p>';
+  const result = options.map(({ edge, chance }, index) => {
+    const category = edgeInfo(edge.edge_type);
+    const label = bridges[edge.to]?.name || edge.to_name || edge.to;
+    const badge = edge.llm ? "LLM · " : edge.custom ? "自收录 · " : "";
+    const btn = `<button class="card branch ${category.style}" type="button" data-action="hop" data-side="${side}" data-id="${index}" data-to="${e(edge.to)}">
+      <span class="branch-top"><strong>${e(badge + label)}</strong><span class="mono">${edge.llm ? "实时" : percent.format(chance)}</span></span>
+      <span class="branch-trigger"><span class="sr-only">${e(category.label)}边。</span>${e(edge.trigger || "尚未写明触发条件。")}</span>
+    </button>`;
+    if (!edge.llm) return btn;
+    return `<div class="branch-wrap">${btn}<button class="chip branch-adopt" type="button" data-action="adopt-edge" data-side="${side}" data-id="${index}"${edge.adopted ? " disabled" : ""}>${edge.adopted ? "✓ 已收录到图谱" : "+ 收录此边到图谱"}</button></div>`;
+  });
+  return result.slice(0, 3).join("") + (result.length > 3
+    ? `<details><summary>+更多分支（${result.length - 3}）</summary><div class="branch-list">${result.slice(3).join("")}</div></details>` : "");
+}
+
+function paintBranches() {
+  const focus = document.activeElement?.dataset;
+  const plusOpen = byId("plus-list")?.querySelector("details")?.open;
+  const minusOpen = byId("minus-list")?.querySelector("details")?.open;
+  byId("branches").innerHTML = ["plus", "minus"].map(side => {
+    const plus = side === "plus";
+    return `<section aria-labelledby="${side}-title"><h3 class="branch-heading" id="${side}-title"><span class="mono">${plus ? "+Δ" : "−Δ"}</span>${plus ? "加入前提" : "撤去前提"}</h3>
+      <div class="branch-list" id="${side}-list">${branchMarkup(state.options[side], side)}</div></section>`;
+  }).join("");
+  for (const [side, wasOpen] of [["plus", plusOpen], ["minus", minusOpen]]) {
+    const more = byId(side + "-list")?.querySelector("details");
+    if (more && wasOpen) more.open = true;
+  }
+  if (focus?.action === "hop") {
+    const next = [...byId("branches").querySelectorAll(".branch")].find(button =>
+      button.dataset.side === focus.side && button.dataset.to === focus.to && !button.closest("details:not([open])")
+    );
+    (next || byId("delta")).focus({ preventScroll: true });
+  }
+}
+
+function refreshHops(useService = state.service) {
+  clearTimeout(hopTimer);
+  const version = ++state.hopVersion;
+  if (!active()) return;
+  const delta = deltaInput.value.trim();
+  state.options = { plus: offlineHop(delta, 1), minus: offlineHop(delta, -1) };
+  byId("hop-status").textContent = "离线分叉已更新。";
+  paintBranches();
+  if (!useService) return;
+  const seed = active().id;
+  const payload = { seeds: [seed], trigger: delta, exclude_idioms: state.exclude };
+  hopTimer = setTimeout(async () => {
+    try {
+      const plusRequest = request("/api/hop", payload);
+      const minusRequest = delta
+        ? request("/api/hop", { ...payload, trigger: "撤去这一前提：" + delta }) : plusRequest;
+      const [plus, minus] = await Promise.allSettled([plusRequest, minusRequest]);
+      if (version !== state.hopVersion) return;
+      let updated = 0;
+      for (const [side, result] of [["plus", plus], ["minus", minus]]) {
+        if (result.status !== "fulfilled") continue;
+        try { state.options[side] = serverOptions(result.value, seed); updated += 1; }
+        catch { /* 这一侧保留已算出的离线分叉。 */ }
+      }
+      if (updated) paintBranches();
+      byId("hop-status").textContent = updated === 2 ? "本地服务分叉已更新。"
+        : updated === 1 ? "一侧已由本地服务更新，另一侧沿用离线推演。" : "暂时连不上分叉服务，沿用离线推演。";
+    } catch {
+      if (version === state.hopVersion) byId("hop-status").textContent = "暂时连不上分叉服务，沿用离线推演。";
+    }
+  }, 220);
+}
+
+function setDelta(value) {
+  deltaInput.value = value;
+  if (active()) active().draft = value;
+  renderPresets();
+  refreshHops();
+  renderGenCard();
+}
+
+function startChain(id, event, delta = "", useService = state.service) {
+  state.origin = event;
+  state.chain = hasBridge(id) ? [{ id, draft: delta }] : [];
+  deltaInput.value = delta;
+  renderPresets();
+  paintSteps();
+  refreshHops(useService);
+  renderGenCard();
+}
+
+function invalidateRoute() {
+  state.routeVersion += 1;
+  if (!state.anglesPending) byId("match").disabled = false;
+}
+
+function cancelExpand() {
+  state.expandSeq += 1;
+  if (state.expandController) {
+    try { state.expandController.abort(); } catch { /* ignore */ }
+    state.expandController = null;
+  }
+  state.busyHookId = "";
+  state.failedHookId = "";
+}
+
+async function setOutputFormat(fmt) {
+  const next = fmt === "script" ? "script" : "card";
+  if (state.outputFormat === next && (!state.currentView || state.currentView.format === next)) return;
+  state.outputFormat = next;
+  document.querySelectorAll(".mode-switch button[data-action='set-format']").forEach(btn => {
+    btn.setAttribute("aria-pressed", String(btn.dataset.id === state.outputFormat));
+  });
+  const cur = state.currentView;
+  if (cur && cur.source_view_id && cur.source_hook_id && !String(cur.source_view_id).startsWith("offline_")) {
+    await openHook(cur.source_view_id, cur.source_hook_id, cur.card?.headline || "", { replaceInPlace: true, fmt: next });
+  } else {
+    renderGenCard();
+    toast(next === "script" ? "已切为 60s 视频号口播脚本模式" : "已切为 120 字短锐评卡模式");
+  }
+}
+
+function syncHoodFromView(hood) {
+  if (!hood || typeof hood !== "object") return;
+  const bid = hood.bridge_id || (Array.isArray(hood.seeds) ? hood.seeds[0] : "");
+  const delta = plain(hood.delta);
+  if (Array.isArray(hood.route_candidates) && hood.route_candidates.length) {
+    state.routeCandidates = hood.route_candidates;
+  }
+  state.missingPrimitive = plain(hood.missing_primitive);
+  if (bid && hasBridge(bid)) {
+    const curId = active()?.id;
+    if (curId !== bid || delta !== deltaInput.value) {
+      state.origin = eventInput.value.trim();
+      state.chain = [{ id: bid, draft: delta }];
+      deltaInput.value = delta;
+      renderPresets();
+      paintSteps();
+      refreshHops(state.service);
+    }
+  }
+}
+
+function toggleHood(force) {
+  const next = typeof force === "boolean" ? force : !state.hoodOpen;
+  state.hoodOpen = next;
+  const panel = byId("under-hood");
+  if (panel) panel.hidden = !next;
+  document.querySelectorAll(".hood-toggle").forEach(btn => {
+    btn.setAttribute("aria-expanded", String(next));
+    btn.textContent = next ? "⚙ 收起里子（回到纯粹观点）" : "⚙ 展开里子（改前提 Δ / 机制目录 / 补边）";
+  });
+  if (next) {
+    if (state.currentView?.hood) syncHoodFromView(state.currentView.hood);
+    if (panel) panel.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+}
+
+function hookStatusLabel(viewId, hookId) {
+  if (state.busyHookId === hookId) return "正在生成…";
+  if (state.failedHookId === hookId) return '<span class="item-retry">点击重试</span>';
+  if (state.viewCache.has(`${viewId}::${hookId}::${state.outputFormat}`)) return "已读 →";
+  return state.outputFormat === "script" ? "出脚本 →" : "展开 →";
+}
+
+function renderGenCard() {
+  const anglesPanel = byId("angles-panel");
+  const anglesList = byId("angles-list");
+  const stage = byId("gen-stage");
+  const nav = byId("gen-nav");
+  const srcEl = byId("gen-source");
+  const streamStateEl = byId("gen-stream-state");
+  const hlEl = byId("gen-headline");
+  const bodyEl = byId("gen-body");
+  const revWrap = byId("gen-reversal");
+  const revText = byId("gen-reversal-text");
+  const relBox = byId("related-box");
+  const relList = byId("related-list");
+  if (!hlEl || !anglesPanel || !stage) return;
+
+  document.querySelectorAll(".mode-switch button[data-action='set-format']").forEach(btn => {
+    btn.setAttribute("aria-pressed", String(btn.dataset.id === state.outputFormat));
+  });
+
+  const view = state.currentView;
+  const showAnglesOnly = !view;
+  anglesPanel.hidden = !showAnglesOnly || (!state.angles.length && !state.anglesPending && !state.rejectNote);
+  stage.hidden = showAnglesOnly;
+
+  if (showAnglesOnly) {
+    if (state.anglesPending) {
+      byId("angles-title").textContent = "正在提炼切口说法…";
+      anglesList.innerHTML = '<p class="empty">正在辨别语境并提炼切口（暂不烧正文 token）…</p>';
+    } else if (state.rejectNote) {
+      byId("angles-title").textContent = "这条没法硬拆";
+      anglesList.innerHTML = `<p class="empty">${e(state.rejectNote)}</p>`;
+    } else {
+      byId("angles-title").textContent = "挑一个说法展开（不点不生成正文）";
+      anglesList.innerHTML = state.angles.map(item => `
+        <button class="angle-item" type="button" data-action="open-hook" data-view="${e(state.rootViewId)}" data-id="${e(item.id)}" data-title="${e(item.title)}" data-busy="${state.busyHookId === item.id}">
+          <span>${e(item.title)}</span>
+          <span class="item-arrow">${hookStatusLabel(state.rootViewId, item.id)}</span>
+        </button>`).join("");
+    }
+    return;
+  }
+
+  // Stage 2: Main Viewpoint Card
+  if (nav) {
+    const parts = [];
+    if (state.viewStack.length > 0) parts.push('<button class="text-button" type="button" data-action="view-back">← 上一篇</button>');
+    if (state.viewStack.length >= 2) parts.push('<button class="text-button" type="button" data-action="view-root">回到首篇</button>');
+    if (state.angles.length > 0) parts.push('<button class="text-button" type="button" data-action="view-angles">回说法列表</button>');
+    nav.hidden = !parts.length;
+    nav.innerHTML = parts.join('<span aria-hidden="true">·</span>');
+  }
+
+  srcEl.textContent = view.source || "观点卡片";
+  streamStateEl.textContent = state.streamNotice || "";
+  hlEl.textContent = view.card?.headline || "";
+  bodyEl.textContent = view.card?.body || "";
+  const rev = plain(view.card?.reversal).trim();
+  revWrap.hidden = !rev;
+  revText.textContent = rev;
+
+  const related = Array.isArray(view.related) ? view.related : [];
+  relBox.hidden = !related.length;
+  if (related.length) {
+    relList.innerHTML = related.map(item => `
+      <button class="related-item" type="button" data-action="open-hook" data-view="${e(view.view_id)}" data-id="${e(item.id)}" data-title="${e(item.title)}" data-busy="${state.busyHookId === item.id}">
+        <span>${e(item.title)}</span>
+        <span class="item-arrow">${hookStatusLabel(view.view_id, item.id)}</span>
+      </button>`).join("");
+  }
+
+  const hasOut = Boolean(view.card && !view.streaming && (view.card.headline || view.card.body));
+  byId("gen-keep").disabled = byId("gen-reject").disabled = byId("gen-copy").disabled = !hasOut;
+}
+
+function buildOfflinePresetView(presetId, hookId) {
+  const pack = PRESET_OFFLINE[presetId];
+  if (!pack) return null;
+  const card = pack.cards[hookId];
+  if (!card) return null;
+  const related = pack.angles.filter(a => a.id !== hookId).map(a => ({ id: a.id, title: a.title }));
+  return {
+    view_id: `offline_${presetId}_${hookId}`,
+    root_preset: presetId,
+    depth: 1,
+    source: "示例成品",
+    card: { ...card },
+    related,
+    hood: { bridge_id: pack.bridge, seeds: [pack.bridge], delta: deltaInput.value }
+  };
+}
+
+async function fetchAngles(opts = {}) {
+  const event = eventInput.value.trim();
+  if (!event) {
+    byId("route-status").textContent = "先写一件事或一句原话。";
+    eventInput.focus();
+    return;
+  }
+  cancelExpand();
+  const version = ++state.anglesVersion;
+  state.origin = event;
+  if (event !== plain(state.preset?.event).trim()) state.preset = null;
+
+  if (!state.service) {
+    const pid = state.preset?.id;
+    const pack = pid ? PRESET_OFFLINE[pid] : null;
+    if (pack) {
+      state.rootViewId = `offline_root_${pid}`;
+      state.angles = pack.angles.map(a => ({ ...a }));
+      state.currentView = null;
+      state.viewStack = [];
+      state.streamNotice = "";
+      byId("route-status").textContent = "离线示例已列出说法，点任意一条展开。";
+      renderGenCard();
+      return;
+    }
+    const offline = offlineRoute(event);
+    if (offline?.id) startChain(offline.id, event, deltaInput.value, false);
+    state.rootViewId = "offline_custom";
+    state.angles = [];
+    state.currentView = {
+      view_id: "offline_custom",
+      depth: 0,
+      source: "离线提示",
+      card: {
+        headline: "当前为离线模式，无法实时提炼新事件说法",
+        body: "启动本地 web_sandbox/server.py 后，这里会按事件自动召回 3–4 条一句话切口（不点不烧正文 token）；离线状态下可切换上方 5 个预设剧本，或点右下角「展开里子」离线推演。",
+        reversal: ""
+      },
+      related: [],
+      hood: { bridge_id: offline?.id || "" }
+    };
+    renderGenCard();
+    return;
+  }
+
+  state.anglesPending = true;
+  state.rejectNote = "";
+  state.currentView = null;
+  state.viewStack = [];
+  state.viewCache.clear();
+  state.streamNotice = "";
+  byId("match").disabled = true;
+  if (byId("regen-hood")) byId("regen-hood").disabled = true;
+  byId("route-status").textContent = "正在出说法（仅 1 次轻量请求，暂不生成正文）…";
+  renderGenCard();
+  if (opts.scrollToAngles) byId("angles-panel")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+  const isPresetEvent = Boolean(state.preset && event === plain(state.preset.event).trim());
+  const useDelta = Boolean(opts.fromHood || state.hoodOpen || isPresetEvent);
+  if (!useDelta) deltaInput.value = "";
+  const delta = useDelta ? deltaInput.value.trim() : "";
+  const notes = matchingNotes(event, delta, selectedCard()).map(n => plain(n.note));
+  try {
+    const res = await request("/api/angles", {
+      event,
+      delta,
+      exclude_idioms: state.exclude,
+      notes,
+      force_bridge: opts.forceBridge || "",
+      force_card_id: opts.forceCardId || ""
+    }, 60000);
+    if (version !== state.anglesVersion) return;
+    if (res && res.ok && res.input_mode === "gibberish") {
+      state.rootViewId = "";
+      state.angles = [];
+      state.rejectNote = plain(res.reject_note) || "这串输入里没有具体事件或梗，丢句人话进来再拆。";
+      byId("route-status").textContent = "已拦下无效噪声输入，不硬凑。";
+      return;
+    }
+    if (!res || !res.ok || !Array.isArray(res.angles) || !res.angles.length) {
+      byId("route-status").textContent = res?.error || "出说法失败，请稍后重试。";
+      state.angles = [];
+      return;
+    }
+    state.rootViewId = res.view_id;
+    state.angles = res.angles;
+    if (res.hood) syncHoodFromView(res.hood);
+    byId("route-status").textContent = `已出 ${res.angles.length} 条说法，点哪条再展开哪条。`;
+  } catch {
+    if (version !== state.anglesVersion) return;
+    byId("route-status").textContent = "出说法超时或连接失败，请重试。";
+    state.angles = [];
+  } finally {
+    if (version === state.anglesVersion) {
+      state.anglesPending = false;
+      byId("match").disabled = false;
+      if (byId("regen-hood")) byId("regen-hood").disabled = false;
+      renderGenCard();
+    }
+  }
+}
+
+function fireClickLog(viewId, hookId, cached) {
+  if (!state.service || !viewId || !hookId || viewId.startsWith("offline_")) return;
+  void fetch("/api/click", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ interaction_id: uid(), view_id: viewId, hook_id: hookId, cached: Boolean(cached) })
+  }).catch(() => {});
+}
+
+async function expandViaJson(viewId, hookId, fmt, signal) {
+  const resp = await fetch("/api/expand", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ view_id: viewId, hook_id: hookId, format: fmt }),
+    signal,
+    cache: "no-store"
+  });
+  if (!resp.ok) throw new Error("HTTP " + resp.status);
+  const data = await resp.json();
+  if (!data || !data.ok || !data.card) throw new Error(data?.error || "展开返回无效");
+  return data;
+}
+
+function commitViewTransition(prevView, nextView, scrollY, replaceInPlace = false) {
+  if (prevView && !replaceInPlace) {
+    state.viewStack.push({ view: prevView, scrollY });
+  }
+  state.currentView = nextView;
+  state.busyHookId = "";
+  state.failedHookId = "";
+  if (nextView.hood) syncHoodFromView(nextView.hood);
+  renderGenCard();
+  if (!replaceInPlace) byId("gen-stage")?.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+async function openHook(viewId, hookId, hookTitle, opts = {}) {
+  if (!viewId || !hookId) return;
+  const fmt = opts.fmt || state.outputFormat || "card";
+  const replaceInPlace = Boolean(opts.replaceInPlace);
+  const cacheKey = `${viewId}::${hookId}::${fmt}`;
+  const prevView = state.currentView ? { ...state.currentView } : null;
+  const savedScroll = window.scrollY;
+
+  // Offline preset click path
+  if (viewId.startsWith("offline_")) {
+    const pid = state.preset?.id || viewId.split("_")[1] || "";
+    const offlineView = buildOfflinePresetView(pid, hookId);
+    if (offlineView) {
+      state.streamNotice = "";
+      commitViewTransition(prevView, offlineView, savedScroll, replaceInPlace);
+    }
+    return;
+  }
+
+  // Frontend cache hit (0 latency, still logs real user click)
+  if (state.viewCache.has(cacheKey)) {
+    cancelExpand();
+    if (!replaceInPlace) fireClickLog(viewId, hookId, true);
+    state.streamNotice = "";
+    commitViewTransition(prevView, state.viewCache.get(cacheKey), savedScroll, replaceInPlace);
+    return;
+  }
+
+  cancelExpand();
+  const seq = state.expandSeq;
+  const controller = new AbortController();
+  state.expandController = controller;
+  state.busyHookId = hookId;
+  state.failedHookId = "";
+  state.streamNotice = fmt === "script" ? "正在生成 60s 口播脚本…" : "正在生成短卡…";
+  if (!replaceInPlace) fireClickLog(viewId, hookId, false);
+  renderGenCard();
+
+  try {
+    const result = await expandViaJson(viewId, hookId, fmt, controller.signal);
+    if (controller.signal.aborted || seq !== state.expandSeq) return;
+    const committed = {
+      ...result,
+      source: fmt === "script" ? "60s 口播脚本" : "短卡",
+      streaming: false
+    };
+    state.viewCache.set(cacheKey, committed);
+    state.streamNotice = "";
+    commitViewTransition(prevView, committed, savedScroll, replaceInPlace);
+  } catch {
+    if (controller.signal.aborted || seq !== state.expandSeq) return;
+    state.busyHookId = "";
+    state.failedHookId = hookId;
+    state.streamNotice = "";
+    toast("生成失败或超时，请点击重试。");
+    renderGenCard();
+  } finally {
+    if (state.expandController === controller) state.expandController = null;
+  }
+}
+
+function viewBack() {
+  if (!state.viewStack.length) return;
+  cancelExpand();
+  const prev = state.viewStack.pop();
+  state.currentView = prev.view;
+  state.streamNotice = "";
+  if (prev.view?.hood) syncHoodFromView(prev.view.hood);
+  renderGenCard();
+  window.scrollTo({ top: prev.scrollY || 0, behavior: "smooth" });
+}
+
+function viewRoot() {
+  if (!state.viewStack.length) return;
+  cancelExpand();
+  const first = state.viewStack[0];
+  state.viewStack = [];
+  state.currentView = first.view;
+  state.streamNotice = "";
+  if (first.view?.hood) syncHoodFromView(first.view.hood);
+  renderGenCard();
+  window.scrollTo({ top: first.scrollY || 0, behavior: "smooth" });
+}
+
+function viewAngles() {
+  cancelExpand();
+  state.currentView = null;
+  state.viewStack = [];
+  state.streamNotice = "";
+  renderGenCard();
+  byId("angles-panel")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+async function submitGenerate() {
+  await fetchAngles({ scrollToAngles: true });
+}
+
+function pickColdCardId() {
+  const query = grams(eventInput.value);
+  const visited = new Set(state.chain.map(step => step.id));
+  const eligible = bridgeIds.map(id => {
+    const modern = cardIds(bridges[id]).filter(cid => !cards[cid].is_idiom && cid !== state.target);
+    return { id, modern, score: overlap(query, bridgeGrams.get(id)) };
+  }).filter(item => item.modern.length);
+  const outside = eligible.filter(item => !visited.has(item.id));
+  const ranked = (outside.length ? outside : eligible).sort((a, b) => a.score - b.score || a.modern.length - b.modern.length);
+  if (!ranked.length) return "";
+  const pool = ranked.slice(0, Math.max(1, Math.ceil(ranked.length / 3)));
+  const pick = pool[Math.floor(Math.random() * pool.length)];
+  return pick.modern[Math.floor(Math.random() * pick.modern.length)];
+}
+
+async function pickColdAndGenerate(opener) {
+  const cid = pickColdCardId();
+  if (!cid) {
+    toast("目录里还没有可抽的现代实例。");
+    return;
+  }
+  state.target = cid;
+  renderWorkshop();
+  if (state.service) {
+    toast(`已抓冷门梗：${cards[cid].name}，正在出说法…`);
+    await fetchAngles({ forceCardId: cid, scrollToAngles: true });
+  } else {
+    openDrawer("workshop", opener);
+  }
+}
+
+function recordGenVerdict(verdict) {
+  const view = state.currentView;
+  if (!view || !view.card || !Object.hasOwn(verdictLabels, verdict)) return;
+  const card = view.card;
+  const target = selectedCard();
+  const record = {
+    id: uid(),
+    created_at: new Date().toISOString(),
+    verdict,
+    kind: "generator",
+    event: eventInput.value.trim(),
+    delta: collisionDelta(eventInput.value.trim()),
+    target: target ? { id: target.id, name: target.name, event: target.event } : { id: "", name: card.used_case || card.headline || "观点卡片", event: "" },
+    path: state.chain.map(st => st.id),
+    response: [card.headline, card.body, card.reversal ? "反事实一刀：" + card.reversal : ""].filter(Boolean).join("\n\n")
+  };
+  state.ledger.unshift(record);
+  const stored = persist();
+  renderLedger();
+  toast("裁决已记入账本。");
+  void saveRecord("/api/ledger", record, stored);
+}
+
+async function copyGenCard() {
+  const card = state.currentView?.card;
+  if (!card) return;
+  const text = [
+    card.headline,
+    card.body,
+    card.reversal ? "反事实一刀：" + card.reversal : ""
+  ].filter(Boolean).join("\n\n");
+  try {
+    if (!navigator.clipboard?.writeText) throw new Error("no clipboard");
+    await navigator.clipboard.writeText(text);
+    toast("成品卡片已复制。");
+  } catch {
+    toast("当前浏览器限制剪贴板，请直接框选复制。");
+  }
+}
+
+async function adoptLlmEdge(side, index) {
+  const option = state.options[side]?.[index];
+  const cur = active();
+  if (!option || !cur || !option.edge) return;
+  const edge = option.edge;
+  const toBridge = bridges[edge.to] || {};
+  const record = {
+    id: uid(),
+    created_at: new Date().toISOString(),
+    from: cur.id,
+    from_name: bridges[cur.id]?.name || cur.id,
+    to: edge.to,
+    to_name: toBridge.name || edge.to_name || edge.to,
+    one_line: toBridge.one_line || edge.trigger || "",
+    edge_type: edge.edge_type || "remediation",
+    trigger: edge.trigger || "",
+    side,
+    delta: deltaInput.value.trim(),
+    event: eventInput.value.trim() || state.origin
+  };
+  edge.adopted = true;
+  state.customEdges.unshift(record);
+  applyCustomEdges();
+  const stored = persist();
+  paintBranches();
+  toast(`已收录边：${record.from} → ${record.to_name}。`);
+  void saveRecord("/api/custom_edges", record, stored);
+}
+
+function loadPreset(index) {
+  const preset = presets[index];
+  if (!preset) return;
+  cancelExpand();
+  invalidateRoute();
+  state.preset = preset;
+  state.target = "";
+  state.missingPrimitive = "";
+  state.rejectNote = "";
+  state.streamNotice = "";
+  state.viewStack = [];
+  eventInput.value = plain(preset.event);
+  byId("route-status").textContent = "";
+  const pack = PRESET_OFFLINE[preset.id];
+  if (pack) {
+    state.rootViewId = `offline_root_${preset.id}`;
+    state.angles = pack.angles.map(a => ({ ...a }));
+    state.currentView = buildOfflinePresetView(preset.id, pack.angles[0].id);
+  } else {
+    state.rootViewId = "";
+    state.angles = [];
+    state.currentView = null;
+  }
+  const seed = hasBridge(preset.seed) ? preset.seed : offlineRoute(eventInput.value)?.id;
+  state.routeCandidates = seed && hasBridge(seed) ? [{ id: seed, name: bridges[seed].name, reason: "预设起点桥" }] : [];
+  startChain(seed, eventInput.value.trim(), plain(preset.deltas?.[0]?.text));
+}
+
+async function matchEvent(quiet = false) {
+  const event = eventInput.value.trim();
+  if (!event) {
+    if (!quiet) {
+      byId("route-status").textContent = "先写一件事，再匹配起点。";
+      eventInput.focus();
+    }
+    return;
+  }
+  const version = ++state.routeVersion;
+  const offline = offlineRoute(event);
+  if (event !== plain(state.preset?.event).trim()) state.preset = null;
+  const delta = active() && state.origin === event ? deltaInput.value : plain(state.preset?.deltas?.[0]?.text);
+  const useService = state.service;
+  startChain(offline?.id, event, delta, false);
+  if (!useService) return;
+  const originalStep = active();
+  try {
+    const result = await request("/api/route", { event, exclude_idioms: state.exclude }, 45000);
+    if (version !== state.routeVersion) return;
+    const rawCands = Array.isArray(result?.current_bridges) ? result.current_bridges : [];
+    const validCands = rawCands.filter(item => item && hasBridge(item.id)).map(item => ({
+      id: item.id,
+      name: item.name || bridges[item.id]?.name || item.id,
+      reason: plain(item.reason)
+    }));
+    const id = validCands[0]?.id || serverRouteId(result);
+    if (!id) throw new Error("起点格式无法读取");
+    state.routeCandidates = validCands.length ? validCands : [{ id, name: bridges[id]?.name || id, reason: "" }];
+    state.missingPrimitive = plain(result?.missing_primitive).trim();
+    if (active() === originalStep) startChain(id, event, deltaInput.value);
+  } catch {
+    if (version === state.routeVersion && active() === originalStep) refreshHops();
+  }
+}
+
+function hop(side, index) {
+  const option = state.options[side]?.[index];
+  if (!option || state.chain.some(step => step.id === option.edge.to)) return;
+  invalidateRoute();
+  byId("route-status").textContent = "";
+  const delta = deltaInput.value.trim();
+  state.chain.push({ id: option.edge.to, draft: "", via: { ...option, side, delta } });
+  setDelta("");
+  paintSteps();
+  renderGenCard();
+  byId("steps").lastElementChild.querySelector("h3").focus();
+}
+
+function goBack(index) {
+  if (index < 0 || index >= state.chain.length - 1) return;
+  invalidateRoute();
+  byId("route-status").textContent = "";
+  state.chain.splice(index + 1);
+  setDelta(active().draft || "");
+  paintSteps();
+  renderGenCard();
+  byId("steps").lastElementChild.querySelector("h3").focus();
+}
+
+function renderCatalog() {
+  const search = normalize(byId("search").value).split(/\s+/).filter(Boolean);
+  const filters = [{ id: "", name: "全部" }, ...domains];
+  byId("domains").innerHTML = filters.map(domain =>
+    `<button class="chip" type="button" data-action="domain" data-id="${e(domain.id)}" aria-pressed="${String(domain.id) === state.domain}"${domain.full_name ? ` title="${e(domain.full_name)}"` : ""}>${e(domain.name)}</button>`
+  ).join("");
+  const found = bridgeIds.filter(id => {
+    const b = bridges[id];
+    if (state.domain && String(b.domain_id) !== state.domain) return false;
+    if (!search.length) return true;
+    const examples = cardIds(b).map(cid => {
+      const c = cards[cid];
+      return [c.name, c.event, c.application, c.irony_slot];
+    });
+    const domain = domains.find(item => String(item.id) === String(b.domain_id));
+    const text = normalize([id, b.name, b.one_line, b.domain_name, domain?.full_name, b.theory, ...examples]);
+    return search.every(word => text.includes(word));
+  });
+  byId("catalog-count").textContent = `${found.length} 项机制`;
+  byId("catalog-list").innerHTML = found.map(id => {
+    const b = bridges[id];
+    const examples = cardIds(b);
+    return `<li class="card">
+      <div class="list-line"><strong><span class="index">${e(id)}</span> ${e(b.name)}</strong><button class="text-button" type="button" data-action="seed" data-id="${e(id)}">从这里开始</button></div>
+      <p class="quiet">${e(b.one_line)}</p>
+      ${examples.length ? `<details><summary>实例（${examples.length}）</summary><div class="chips">${examples.map(exampleChip).join("")}</div></details>` : ""}
+    </li>`;
+  }).join("") || '<li class="empty">没找到符合条件的机制。</li>';
+}
+
+function openDrawer(id, opener) {
+  const drawer = byId(id);
+  if (state.shown === drawer) return;
+  if (state.shown) {
+    const previous = state.shown;
+    syncExpanded(previous, false);
+    state.shown = null;
+    previous.close();
+  } else {
+    state.opener = opener || document.activeElement;
+  }
+  drawer.showModal();
+  state.shown = drawer;
+  syncExpanded(drawer, true);
+  if (id === "catalog") renderCatalog();
+  if (id === "workshop") renderWorkshop();
+  if (id === "ledger") renderLedger();
+}
+
+function syncExpanded(drawer, expanded) {
+  document.querySelector(`[aria-controls="${drawer.id}"]`).setAttribute("aria-expanded", String(expanded));
+}
+
+function selectTarget(cid, opener) {
+  if (!Object.hasOwn(cards, cid) || (state.exclude && cards[cid].is_idiom)) return;
+  state.target = cid;
+  openDrawer("workshop", opener);
+  renderWorkshop();
+  renderGenCard();
+}
+
+function pickCold(opener) {
+  const query = grams(eventInput.value);
+  const visited = new Set(state.chain.map(step => step.id));
+  const eligible = bridgeIds.map(id => {
+    const modern = cardIds(bridges[id]).filter(cid => !cards[cid].is_idiom && cid !== state.target);
+    return { id, modern, score: overlap(query, bridgeGrams.get(id)) };
+  }).filter(item => item.modern.length);
+  const outside = eligible.filter(item => !visited.has(item.id));
+  const ranked = (outside.length ? outside : eligible).sort((a, b) => a.score - b.score || a.modern.length - b.modern.length);
+  if (!ranked.length) {
+    if (selectedCard() && !selectedCard().is_idiom) openDrawer("workshop", opener);
+    else toast("目录里还没有可抽的现代实例。");
+    return;
+  }
+  const pool = ranked.slice(0, Math.max(1, Math.ceil(ranked.length / 3)));
+  const pick = pool[Math.floor(Math.random() * pool.length)];
+  selectTarget(pick.modern[Math.floor(Math.random() * pick.modern.length)], opener);
+}
+
+function collisionDelta(event) {
+  const draft = deltaInput.value.trim();
+  if (event !== state.origin) return "";
+  if (draft) return draft;
+  const chosen = state.chain.findLast(step => step.via?.delta)?.via;
+  if (!chosen) return "";
+  return chosen.side === "minus" ? "撤去这一前提：" + chosen.delta : chosen.delta;
+}
+
+function matchingNotes(event, delta, card) {
+  const haystacks = [event, delta, card?.name, card?.event].map(normalize);
+  return state.notes.filter(entry => !entry.deleted && plain(entry.note).trim() &&
+    normalize(entry.keyword).split(/[\s,，、；;]+/u).filter(Boolean)
+      .some(word => haystacks.some(text => text.includes(word)))
+  );
+}
+
+const literalPattern = value => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const bridgeCode = /[BＢ]\s*[-－]?\s*[0-9０-９]+/giu;
+
+function anonymize(value) {
+  let clean = plain(value);
+  let previous;
+  do {
+    previous = clean;
+    clean = clean.replace(bridgeCode, "");
+    if (forbiddenTerms) clean = clean.replace(forbiddenTerms, "");
+  } while (clean !== previous);
+  return clean;
+}
+
+function collision() {
+  const event = eventInput.value.trim();
+  const card = selectedCard();
+  const delta = collisionDelta(event);
+  const notes = matchingNotes(event, delta, card);
+  const parts = [];
+  if (event && card) {
+    parts.push("事件 A：" + event);
+    if (delta) parts.push("扰动 Δ：" + delta);
+    if (notes.length) parts.push("私有注脚：\n" + notes.map(entry => "· " + plain(entry.note)).join("\n"));
+    parts.push("靶子 B：" + plain(card.name), "事件描述：" + (plain(card.event) || "（未提供）"));
+    parts.push(
+      "",
+      "1. 先判断这次对撞是否硬凑。若不成立，直说不成立，并指出断在哪儿。",
+      "2. 若成立，120 字内点透共同机制，切出 2 道本质分水岭。",
+      "3. 补 1 刀反事实检验：翻转一条前提，给出可观察的判据。",
+      "4. 禁用成语与端水腔，判断要明确。"
+    );
+  }
+  return { event, card, delta, notes, prompt: anonymize(parts.join("\n")) };
+}
+
+function renderWorkshop() {
+  const current = collision();
+  const { card, event, notes, prompt } = current;
+  byId("target-empty").hidden = Boolean(card);
+  byId("target").hidden = !card;
+  byId("target").innerHTML = card ? `<p><strong>${e(card.name)}</strong></p><p class="quiet preserve">${e(card.event)}</p>` : "";
+  byId("prompt").value = prompt;
+  byId("matched-notes").hidden = !notes.length || !prompt;
+  byId("matched-notes").textContent = `命中 ${notes.length} 条私有注脚。`;
+  const run = state.run?.prompt === prompt ? state.run : null;
+  byId("copy").disabled = !prompt;
+  byId("collide").disabled = !prompt || !state.service || Boolean(run?.pending);
+  byId("keep").disabled = byId("reject").disabled = !prompt;
+  byId("collide-status").textContent = run?.pending ? "正在对撞…" : run?.error ||
+    (card && !event ? "先在主舞台写好事件 A。" : !state.service ? "离线可复制提问，并记录你的判断。" : "");
+  byId("collide-result").hidden = !run?.output;
+  byId("collide-result").textContent = run?.output || "";
+}
+
+async function copyPrompt() {
+  const field = byId("prompt");
+  if (!field.value) return;
+  try {
+    if (!navigator.clipboard?.writeText) throw new Error("剪贴板不可用");
+    await navigator.clipboard.writeText(field.value);
+    toast("对撞提问已复制。");
+  } catch {
+    field.focus();
+    field.select();
+    let copied = false;
+    try { copied = document.execCommand("copy"); } catch { /* 保留选区供手动复制。 */ }
+    toast(copied ? "对撞提问已复制。" : "已选中提问，请按 Ctrl+C 或使用系统复制。");
+  }
+}
+
+async function runCollision() {
+  const prompt = collision().prompt;
+  if (!prompt || !state.service) return;
+  const run = { prompt, pending: true };
+  state.run = run;
+  renderWorkshop();
+  try {
+    const result = await request("/api/collide", { prompt }, 90000);
+    const body = result?.data ?? result;
+    run.output = typeof body === "string" ? body : plain(body?.output ?? body?.result ?? body?.text ?? body?.answer ?? body?.response);
+    if (!run.output.trim()) throw new Error("没有收到回答");
+  } catch {
+    run.error = "这次没撞成。可以重试，或复制提问继续。";
+  } finally {
+    run.pending = false;
+    if (state.run === run) renderWorkshop();
+  }
+}
+
+async function saveRecord(path, entry, stored) {
+  if (!state.service) {
+    if (!stored) toast("浏览器暂时写不了本地存储，记录仅保留在本页。");
+    return;
+  }
+  try {
+    await request(path, entry);
+    if (!stored) toast("记录已写入本地服务。");
+  } catch {
+    toast(stored ? "暂时同步失败，记录已留在浏览器。" : "暂时无法保存，记录仅保留在本页。");
+  }
+}
+
+function recordVerdict(verdict) {
+  const { event, card, delta, notes, prompt } = collision();
+  if (!prompt || !Object.hasOwn(verdictLabels, verdict)) return;
+  const record = {
+    id: uid(), created_at: new Date().toISOString(), verdict,
+    event, delta, target: { id: state.target, name: card.name, event: card.event },
+    notes: notes.map(entry => entry.note), prompt,
+    response: state.run?.prompt === prompt ? state.run.output || "" : ""
+  };
+  state.ledger.unshift(record);
+  const stored = persist();
+  renderLedger();
+  toast("裁决已记入账本。");
+  void saveRecord("/api/ledger", record, stored);
+}
+
+function formatTime(value) {
+  if (!value) return "";
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? plain(value) : date.toLocaleString("zh-CN", { hour12: false });
+}
+
+function renderLedger() {
+  const notes = state.notes.filter(entry => !entry.deleted);
+  byId("notes-list").innerHTML = notes.map(entry =>
+    `<li class="card"><div class="list-line"><strong>${e(entry.keyword)}</strong>
+    <span><button class="text-button" type="button" data-action="edit-note" data-id="${e(entry.id)}">编辑</button> ·
+    <button class="text-button" type="button" data-action="delete-note" data-id="${e(entry.id)}">删除</button></span></div>
+    <p class="quiet preserve">${e(entry.note)}</p></li>`
+  ).join("") || '<li class="empty">词典还是空白的。</li>';
+  if (byId("export-chains")) byId("export-chains").disabled = !state.chains.length;
+  if (byId("chains-list")) {
+    byId("chains-list").innerHTML = state.chains.map(entry => {
+      const pathStr = (entry.path || []).join(" → ");
+      return `<li class="card"><strong>${e(pathStr || "多跳链")}</strong>
+        <p class="quiet">${e(entry.hops ?? Math.max(0, (entry.steps || []).length - 1))} 跳 · ${e(formatTime(recordTime(entry)))}</p>
+        <details><summary>展开步骤</summary>
+          ${entry.event ? `<p class="preserve">${e(entry.event)}</p>` : ""}
+          ${(entry.steps || []).map((st, idx) => `<p class="quiet preserve">S${idx} ${e(st.bridge)} ${e(st.name)}${st.delta ? " · Δ: " + e(st.delta) : ""}${st.trigger ? " (" + e(st.trigger) + ")" : ""}</p>`).join("")}
+        </details></li>`;
+    }).join("") || '<li class="empty">还没有收藏的多跳链（走出 ≥2 步后点顶部「收藏这条链」）。</li>';
+  }
+  byId("export").disabled = !state.ledger.length;
+  byId("history").innerHTML = state.ledger.map(entry => {
+    const label = Object.hasOwn(verdictLabels, entry.verdict) ? verdictLabels[entry.verdict] : plain(entry.verdict);
+    return `<li class="card"><strong>${e(label)}</strong>
+      <p class="quiet">${e(entry.target?.name || entry.target_name || "对撞")} · ${e(formatTime(recordTime(entry)))}</p>
+      <details><summary>展开裁决详情</summary>
+        <p class="preserve">${e(entry.event)}</p>
+        ${entry.delta ? `<p class="quiet preserve">扰动 Δ：${e(entry.delta)}</p>` : ""}
+        ${entry.prompt ? `<details><summary>查看提问</summary><p class="quiet preserve">${e(entry.prompt)}</p></details>` : ""}
+        ${entry.response ? `<p class="preserve">${e(entry.response)}</p>` : ""}
+      </details></li>`;
+  }).join("") || '<li class="empty">还没有裁决。</li>';
+}
+
+function editNote(id) {
+  const entry = state.notes.find(note => note.id === id && !note.deleted);
+  if (!entry) return;
+  state.editing = id;
+  byId("note-summary").textContent = "编辑私货";
+  byId("note-editor").open = true;
+  byId("note-keywords").value = plain(entry.keyword);
+  byId("note-text").value = plain(entry.note);
+  byId("note-keywords").focus();
+}
+
+function resetNote() {
+  state.editing = "";
+  byId("note-form").reset();
+  byId("note-summary").textContent = "加一条私货";
+  byId("note-editor").open = false;
+}
+
+function saveNote(entry, message) {
+  state.notes = mergeRecords([], [entry, ...state.notes.filter(note => note.id !== entry.id)]);
+  const stored = persist();
+  renderLedger();
+  renderWorkshop();
+  toast(message);
+  void saveRecord("/api/notes", entry, stored);
+}
+
+function submitNote() {
+  const keyword = byId("note-keywords").value.trim();
+  const note = byId("note-text").value.trim();
+  if (!normalize(keyword).split(/[\s,，、；;]+/u).filter(Boolean).length || !note) {
+    toast("把命中词和注脚都填好，再保存。");
+    return;
+  }
+  const time = new Date().toISOString();
+  const existing = state.notes.find(entry => entry.id === state.editing);
+  const record = { id: existing?.id || uid(), keyword, note, created_at: existing?.created_at || time, updated_at: time };
+  resetNote();
+  byId("note-summary").focus();
+  saveNote(record, "私货已收进词典。");
+}
+
+function deleteNote(id) {
+  const entry = state.notes.find(note => note.id === id && !note.deleted);
+  if (!entry) return;
+  if (state.editing === id) resetNote();
+  saveNote({ ...entry, deleted: true, updated_at: new Date().toISOString() }, "这条私货已删除。");
+  byId("note-summary").focus();
+}
+
+function saveCurrentChain() {
+  if (state.chain.length < 2) {
+    toast("至少走通 1 跳（2 个节点）再收藏。");
+    return;
+  }
+  const steps = state.chain.map((step, idx) => {
+    const b = bridges[step.id] || {};
+    return {
+      hop: idx,
+      bridge: step.id,
+      name: b.name || step.id,
+      one_line: b.one_line || "",
+      side: step.via?.side || "",
+      delta: step.via?.delta || "",
+      edge_type: step.via?.edge?.edge_type || "",
+      trigger: step.via?.edge?.trigger || "",
+      llm_generated: Boolean(step.via?.edge?.llm),
+    };
+  });
+  const record = {
+    id: uid(),
+    created_at: new Date().toISOString(),
+    event: eventInput.value.trim() || state.origin,
+    hops: steps.length - 1,
+    path: steps.map(s => s.bridge),
+    steps,
+  };
+  state.chains.unshift(record);
+  const stored = persist();
+  renderLedger();
+  toast(`已收藏 ${record.hops} 跳链（${record.path.join(" → ")}）。`);
+  void saveRecord("/api/chains", record, stored);
+}
+
+function exportChains() {
+  if (!state.chains.length) return;
+  const content = state.chains.map(entry => JSON.stringify(entry)).join("\n") + "\n";
+  const url = URL.createObjectURL(new Blob([content], { type: "application/x-ndjson;charset=utf-8" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "annotated_chains.jsonl";
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+async function runLlmHop() {
+  if (!active()) return;
+  const statusEl = byId("llm-hop-status");
+  if (!state.service) {
+    statusEl.textContent = "离线模式无法调用 LLM；请通过本地 server.py 并配置 OPENAI_API_KEY 后使用。";
+    return;
+  }
+  const btn = byId("llm-hop-btn");
+  const cur = active();
+  const b = bridges[cur.id] || {};
+  btn.disabled = true;
+  statusEl.textContent = "正在调用 LLM 实时推演 +Δ / −Δ 分支…";
+  try {
+    const res = await request("/api/llm_hop", {
+      event: eventInput.value.trim() || state.origin,
+      current_bridge: cur.id,
+      current_name: b.name || cur.id,
+      current_one_line: b.one_line || "",
+      delta: deltaInput.value.trim(),
+      visited: state.chain.map(s => s.id),
+    }, 60000);
+    if (!res || !res.ok) {
+      statusEl.textContent = res?.error || "LLM 补分支失败。";
+      return;
+    }
+    let added = 0;
+    for (const side of ["plus", "minus"]) {
+      const item = res[side];
+      if (!item || !item.to_name) continue;
+      let toId = plain(item.to).trim();
+      if (!hasBridge(toId) || state.chain.some(s => s.id === toId)) {
+        toId = "NEW-" + Math.random().toString(36).slice(2, 6).toUpperCase();
+        bridges[toId] = {
+          id: toId,
+          name: plain(item.to_name),
+          one_line: plain(item.one_line || item.trigger),
+          domain_id: "LLM",
+          domain_name: "LLM 实时扩展",
+          theory: "现场补齐分支（未入固定机制库）",
+          direction_pole: "",
+          cards: [],
+          modern_count: 0,
+        };
+      }
+      const opt = {
+        edge: {
+          to: toId,
+          to_name: plain(item.to_name),
+          edge_type: plain(item.edge_type),
+          trigger: plain(item.trigger),
+          operators: [plain(item.trigger)],
+          prob: 1.0,
+          llm: true,
+        },
+        chance: 1.0,
+      };
+      state.options[side] = [opt, ...(state.options[side] || []).filter(o => !o.edge.llm && o.edge.to !== toId)];
+      added += 1;
+    }
+    paintBranches();
+    statusEl.textContent = added ? `LLM（${res.model || ""}）已实时补出 ${added} 条分支，点击即可踏入并收藏整条链。` : "未生成有效新分支。";
+  } catch (err) {
+    statusEl.textContent = "LLM 补分支请求失败（请确认终端已设置 OPENAI_API_KEY）。";
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+function exportLedger() {
+  if (!state.ledger.length) return;
+  const content = state.ledger.map(entry => JSON.stringify(entry)).join("\n") + "\n";
+  const url = URL.createObjectURL(new Blob([content], { type: "application/x-ndjson;charset=utf-8" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "sandbox_verdict_ledger.jsonl";
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+function toggleIdioms() {
+  const wasRouting = byId("match").disabled;
+  invalidateRoute();
+  state.exclude = !state.exclude;
+  if (state.exclude && selectedCard()?.is_idiom) state.target = "";
+  byId("idiom-toggle").setAttribute("aria-pressed", String(state.exclude));
+  byId("idiom-status").textContent = "防老干部成语：" + (state.exclude ? "已开" : "已关");
+  paintSteps();
+  renderCatalog();
+  renderWorkshop();
+  if (wasRouting) void matchEvent();
+  else refreshHops();
+}
+
+const isRecord = value => value !== null && typeof value === "object" && !Array.isArray(value);
+
+function readDataset(value) {
+  let data;
+  try {
+    const json = typeof value === "string" ? value.replace(/^\uFEFF/u, "") : JSON.stringify(value);
+    data = JSON.parse(json);
+  } catch { throw new Error("需要一个完整的 JSON 对象。"); }
+  if (!isRecord(data)) throw new Error("需要一个完整的 JSON 对象。");
+  for (const key of ["stats", "bridges", "cards", "transitions"]) {
+    if (!Object.hasOwn(data, key) || !isRecord(data[key])) throw new Error(`缺少有效的 ${key} 对象。`);
+  }
+  for (const key of ["domains", "presets"]) {
+    if (!Array.isArray(data[key]) || !data[key].every(isRecord)) {
+      throw new Error(`缺少有效的 ${key} 列表。`);
+    }
+  }
+  for (const [id, bridge] of Object.entries(data.bridges)) {
+    if (!isRecord(bridge) || !Array.isArray(bridge.cards)) throw new Error(`机制 ${id} 缺少实例列表。`);
+  }
+  for (const [id, card] of Object.entries(data.cards)) {
+    if (!isRecord(card)) throw new Error(`实例 ${id} 的格式有误。`);
+  }
+  for (const [id, edges] of Object.entries(data.transitions)) {
+    if (!Array.isArray(edges) || !edges.every(edge => isRecord(edge) && typeof edge.to === "string" &&
+      (edge.evidence == null || (Array.isArray(edge.evidence) && edge.evidence.every(isRecord))))) {
+      throw new Error(`机制 ${id} 的分叉格式有误。`);
+    }
+  }
+  if (data.presets.some(preset => preset.deltas != null &&
+    (!Array.isArray(preset.deltas) || !preset.deltas.every(isRecord)))) {
+    throw new Error("预设剧本的 Δ 列表格式有误。");
+  }
+  return data;
+}
+
+function applyDataset(value) {
+  const data = readDataset(value);
+  const signature = JSON.stringify(data);
+  const ids = Object.keys(data.bridges);
+  const cardEntries = Object.entries(data.cards);
+  const result = { bridgeCount: ids.length, cardCount: cardEntries.length, changed: signature !== dataSignature };
+  if (!result.changed) return result;
+
+  const terms = [...new Set(ids.flatMap(id => [id, data.bridges[id].id, data.bridges[id].name])
+    .map(value => plain(value).trim()).filter(Boolean))].sort((a, b) => b.length - a.length);
+  const nextTerms = terms.length ? new RegExp(terms.map(literalPattern).join("|"), "giu") : null;
+  const nextBridgeGrams = new Map(ids.map(id => {
+    const bridge = data.bridges[id];
+    return [id, grams([bridge.name, bridge.one_line, bridge.domain_name, bridge.theory, bridge.direction_pole])];
+  }));
+  const nextCardGrams = new Map(cardEntries.map(([id, card]) => [
+    id, grams([card.name, card.event, card.application, card.irony_slot])
+  ]));
+  const hadBridges = bridgeIds.length > 0;
+  if (byId("match").disabled) byId("route-status").textContent = "";
+  invalidateRoute();
+  bridges = data.bridges;
+  cards = data.cards;
+  transitions = Object.assign(Object.create(null), data.transitions);
+  applyCustomEdges();
+  domains = data.domains;
+  presets = data.presets.slice(0, 5);
+  bridgeIds = ids;
+  bridgeGrams = nextBridgeGrams;
+  cardGrams = nextCardGrams;
+  forbiddenTerms = nextTerms;
+  dataSignature = signature;
+
+  const previousPreset = state.preset;
+  state.preset = previousPreset ? presets.find(preset => preset.id === previousPreset.id) || null : null;
+  if (!domains.some(domain => String(domain.id) === state.domain)) state.domain = "";
+  if (!selectedCard() || (state.exclude && selectedCard().is_idiom)) state.target = "";
+  const missing = state.chain.findIndex(step => !hasBridge(step.id));
+  if (missing >= 0) state.chain.splice(missing);
+  if (!hadBridges && !eventInput.value.trim()) {
+    state.preset = null;
+    deltaInput.value = "";
+    renderPresets();
+    paintSteps();
+  } else if (!active() && eventInput.value.trim() && bridgeIds.length) {
+    const event = eventInput.value.trim();
+    startChain(offlineRoute(event)?.id, event, deltaInput.value);
+  } else {
+    if (missing > 0) deltaInput.value = active().draft || "";
+    renderPresets();
+    paintSteps();
+    refreshHops();
+  }
+  if (missing >= 0) {
+    byId("route-status").textContent = missing > 0 ? "数据有更新，已保留仍可用的路径。"
+      : active() ? "数据有更新，已重新匹配起点。" : "数据有更新，当前起点已移除。";
+  }
+  byId("catalog-label").textContent = bridgeIds.length ? `${data.stats.leaf_bridges ?? bridgeIds.length} 机制目录` : "机制目录";
+  byId("data-status").hidden = Boolean(bridgeIds.length);
+  if (state.shown?.id === "catalog") renderCatalog();
+  renderWorkshop();
+  renderGenCard();
+  return result;
+}
+
+function setImportStatus(message) {
+  byId("import-status").textContent = message;
+}
+
+function reportImport(result, source) {
+  setImportStatus(`${source} · ${result.bridgeCount} 个机制，${result.cardCount} 张卡`);
+}
+
+function stopImportSource() {
+  importVersion += 1;
+  importRequest?.abort();
+  importRequest = null;
+  stream?.close();
+  stream = null;
+  byId("stop-stream").hidden = true;
+}
+
+function importAddress() {
+  const value = byId("data-url").value.trim();
+  if (!value) throw new Error("请填入数据网址。");
+  let url;
+  try { url = new URL(value, location.href); }
+  catch { throw new Error("数据网址格式有误。"); }
+  if (!["http:", "https:"].includes(url.protocol)) throw new Error("请使用 HTTP 或 HTTPS 网址。");
+  return url.href;
+}
+
+async function importFile(file) {
+  stopImportSource();
+  const version = importVersion;
+  setImportStatus("正在读取本地文件…");
+  try {
+    const json = await file.text();
+    if (version === importVersion) reportImport(applyDataset(json), "文件已载入");
+  } catch (error) {
+    if (version === importVersion) setImportStatus(error.message || "无法读取这个文件。");
+  }
+}
+
+async function importUrl() {
+  let url;
+  try { url = importAddress(); }
+  catch (error) { setImportStatus(error.message); return; }
+  stopImportSource();
+  const version = importVersion;
+  const controller = new AbortController();
+  importRequest = controller;
+  const timer = setTimeout(() => controller.abort(), 10000);
+  setImportStatus("正在读取外部数据…");
+  try {
+    let response;
+    try { response = await fetch(url, { signal: controller.signal, cache: "no-store" }); }
+    catch { throw new Error(controller.signal.aborted ? "读取超时，可再试一次。"
+      : "无法读取该网址。跨站地址需允许此页面跨域访问。"); }
+    if (!response.ok) throw new Error(`数据网址返回 HTTP ${response.status}。`);
+    const json = await response.text();
+    if (version === importVersion) reportImport(applyDataset(json), "外部数据已载入");
+  } catch (error) {
+    if (version === importVersion) setImportStatus(error.message || "无法载入外部数据。");
+  } finally {
+    clearTimeout(timer);
+    if (importRequest === controller) importRequest = null;
+  }
+}
+
+function startDataStream() {
+  let url;
+  try { url = importAddress(); }
+  catch (error) { setImportStatus(error.message); return; }
+  stopImportSource();
+  try {
+    const source = new EventSource(url);
+    stream = source;
+    byId("stop-stream").hidden = false;
+    setImportStatus("正在连接实时数据…");
+    source.addEventListener("open", () => {
+      if (stream === source) setImportStatus("实时连接已建立，等待数据快照。");
+    });
+    const receive = event => {
+      if (stream !== source) return;
+      try { reportImport(applyDataset(event.data), "实时订阅中"); }
+      catch (error) { setImportStatus(`快照载入失败。${error.message}`); }
+    };
+    source.addEventListener("message", receive);
+    source.addEventListener("sandbox-data", receive);
+    source.addEventListener("error", () => {
+      if (stream !== source) return;
+      if (source.readyState === EventSource.CLOSED) {
+        stopImportSource();
+        setImportStatus("无法订阅。请检查 SSE 网址及跨域设置。");
+      } else {
+        setImportStatus("实时连接中断，正在重新连接…");
+      }
+    });
+  } catch { setImportStatus("这个网址无法建立实时订阅。"); }
+}
+
+const actions = {
+  open: (id, button) => openDrawer(id, button),
+  "open-import": (id, button) => {
+    openDrawer("catalog", button);
+    byId("data-editor").open = true;
+    byId("data-file").focus();
+  },
+  "start-stream": startDataStream,
+  "stop-stream": () => {
+    stopImportSource();
+    setImportStatus("已停止订阅。");
+    byId("data-url").focus();
+  },
+  close: () => state.shown?.close(),
+  "toggle-idioms": toggleIdioms,
+  preset: id => {
+    loadPreset(Number(id));
+    byId("presets").querySelector('[aria-pressed="true"]')?.focus();
+  },
+  delta: id => {
+    setDelta(plain(state.preset?.deltas?.[Number(id)]?.text));
+    deltaInput.focus();
+  },
+  hop: (id, button) => hop(button.dataset.side, Number(id)),
+  back: id => goBack(Number(id)),
+  target: selectTarget,
+  cold: (id, button) => pickCold(button),
+  domain: id => {
+    state.domain = id;
+    renderCatalog();
+    byId("domains").querySelector('[aria-pressed="true"]')?.focus();
+  },
+  seed: id => {
+    invalidateRoute();
+    state.preset = null;
+    startChain(id, eventInput.value.trim());
+    state.shown?.close();
+    toggleHood(true);
+    byId("route-status").textContent = "已从目录选定起点，可点「按当前路径重新生成」。";
+  },
+  copy: copyPrompt,
+  collide: runCollision,
+  verdict: recordVerdict,
+  "edit-note": editNote,
+  "delete-note": deleteNote,
+  "cancel-note": () => { resetNote(); byId("note-summary").focus(); },
+  "save-chain": saveCurrentChain,
+  "export-chains": exportChains,
+  "llm-hop": runLlmHop,
+  "cold-gen": (id, button) => { void pickColdAndGenerate(button); },
+  "set-format": id => { void setOutputFormat(id); },
+  "open-hook": (id, button) => { void openHook(button.dataset.view, id, button.dataset.title || ""); },
+  "view-back": viewBack,
+  "view-root": viewRoot,
+  "view-angles": viewAngles,
+  "gen-verdict": id => recordGenVerdict(id),
+  "copy-gen": () => { void copyGenCard(); },
+  "toggle-hood": () => toggleHood(),
+  "regen-from-hood": () => { void fetchAngles({ forceBridge: active()?.id || "", fromHood: true, scrollToAngles: true }); },
+  "adopt-edge": (id, button) => { void adoptLlmEdge(button.dataset.side, Number(id)); },
+  export: exportLedger
+};
+
+document.addEventListener("click", event => {
+  const button = event.target.closest("button[data-action]");
+  if (button && !button.disabled) actions[button.dataset.action]?.(button.dataset.id, button);
+});
+for (const drawer of document.querySelectorAll("dialog")) {
+  drawer.addEventListener("click", event => {
+    if (event.target !== drawer) return;
+    const box = drawer.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) drawer.close();
+  });
+  drawer.addEventListener("close", () => {
+    if (state.shown !== drawer || drawer.open) return;
+    syncExpanded(drawer, false);
+    state.shown = null;
+    const opener = state.opener;
+    state.opener = null;
+    if (opener?.isConnected && !opener.closest("[hidden]")) opener.focus();
+    else document.querySelector(`[aria-controls="${drawer.id}"]`)?.focus();
+  });
+}
+
+byId("event-form").addEventListener("submit", event => { event.preventDefault(); void submitGenerate(); });
+byId("note-form").addEventListener("submit", event => { event.preventDefault(); submitNote(); });
+byId("data-url-form").addEventListener("submit", event => { event.preventDefault(); void importUrl(); });
+byId("data-file").addEventListener("change", event => {
+  const input = event.currentTarget;
+  const file = input.files[0];
+  if (file) {
+    input.value = "";
+    void importFile(file);
+  }
+});
+byId("search").addEventListener("input", renderCatalog);
+eventInput.addEventListener("input", () => {
+  if (byId("match").disabled && !state.anglesPending) invalidateRoute();
+  const curText = eventInput.value.trim();
+  if (state.preset && curText !== plain(state.preset.event).trim() && !state.hoodOpen) {
+    state.preset = null;
+    deltaInput.value = "";
+    renderPresets();
+  }
+  if (active()) byId("route-status").textContent = curText === state.origin ? "" : "事件已改，点「出说法」重新提炼切口。";
+  renderWorkshop();
+  renderGenCard();
+});
+deltaInput.addEventListener("input", () => {
+  if (active()) active().draft = deltaInput.value;
+  byId("delta-presets").querySelectorAll("button").forEach(button => {
+    button.setAttribute("aria-pressed", String(plain(state.preset?.deltas?.[Number(button.dataset.id)]?.text) === deltaInput.value));
+  });
+  refreshHops();
+  renderGenCard();
+});
+
+const stored = storageRead();
+state.notes = mergeRecords([], Array.isArray(stored.notes) ? stored.notes : []);
+state.ledger = mergeRecords([], Array.isArray(stored.ledger) ? stored.ledger : []);
+state.chains = mergeRecords([], Array.isArray(stored.chains) ? stored.chains : []);
+state.customEdges = mergeRecords([], Array.isArray(stored.customEdges) ? stored.customEdges : []);
+window.sandbox = Object.freeze({
+  importData(value) {
+    const result = applyDataset(value);
+    stopImportSource();
+    reportImport(result, "数据已载入");
+    return result;
+  }
+});
+if (DATA !== undefined) {
+  try { reportImport(applyDataset(DATA), "随页面载入"); }
+  catch (error) {
+    setImportStatus(error.message);
+    byId("data-editor").open = true;
+  }
+}
+renderLedger();
+void probeService();
+</script>
+</body>
+</html>

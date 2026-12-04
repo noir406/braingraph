@@ -1,0 +1,27 @@
+# Python / IDE
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Secrets / local runtime config
+.env
+*.credentials
+*.token
+*.secret
+audit_v1/judge_config.json
+audit_v1/judge_config.json.*
+!audit_v1/judge_config.example.json
+web_sandbox/sandbox_config.json
+web_sandbox/sandbox_config.json.*
+!web_sandbox/sandbox_config.example.json
+
+# Runtime outputs / local ledgers / logs
+abstract_map/runs/
+web_sandbox/data/
+lean_proto/_last_barbed_eval.json
+*.log
+*.zip

@@ -1,0 +1,71 @@
+{
+  "version": "lean-proto-v0.1",
+  "lean_file": "lean_proto/Axioms.lean",
+  "axioms": {
+    "B71": {
+      "name": "存量自噬/分布塌缩",
+      "kind": "predicate",
+      "lean_def": "AbstractMap.B71_Holds",
+      "premises": [
+        {
+          "id": "recursiveSelfSampling",
+          "label": "下游递归采用自身/同类旧输出作为下一代输入或训练集",
+          "breaker_lemma": "AbstractMap.b71_refuted_by_no_self_sampling",
+          "breaker_note": "未构成递归自指再采样，不存在自噬闭环"
+        },
+        {
+          "id": "externalSourceCut",
+          "label": "外部原生新样本/新环境信号源头被切断或被排除",
+          "breaker_lemma": "AbstractMap.b71_refuted_by_external_source",
+          "breaker_note": "外部原生新样本持续注入，分布不会闭环锁死"
+        },
+        {
+          "id": "unfilteredFeedback",
+          "label": "缺少外部硬验证筛选，劣质或漂移输出可直接回流进主干/训练集",
+          "breaker_lemma": "AbstractMap.b71_refuted_by_hard_filter",
+          "breaker_note": "存在外部硬验收且失败样本被丢弃不回流，阻断退化反馈"
+        }
+      ]
+    },
+    "B75": {
+      "name": "基础概率翻转/假阳性淹没",
+      "kind": "quantitative_screening",
+      "lean_def": "AbstractMap.B75_FalsePositivesDominate",
+      "lean_hold_lemma": "AbstractMap.b75_of_fp_gt_tp",
+      "lean_refute_lemma": "AbstractMap.b75_refuted_of_tp_ge_fp",
+      "numeric_slots": [
+        {"id": "total", "label": "总样本数（可由 true_pos + normal 推出）"},
+        {"id": "actual_pos", "label": "真实阳性总数"},
+        {"id": "sensitivity", "label": "检出率/灵敏度（0到1，例如1.0表示100%抓出）"},
+        {"id": "fpr", "label": "正常样本误报率/假阳性率（0到1，例如0.01表示1%）"}
+      ]
+    },
+    "B76": {
+      "name": "辛普森悖论/聚合翻转",
+      "kind": "quantitative_simpson",
+      "lean_def": "AbstractMap.B76_SimpsonReversal",
+      "numeric_slots": [
+        {"id": "a1", "label": "A方在第1层成功数"},
+        {"id": "na1", "label": "A方在第1层总数"},
+        {"id": "a2", "label": "A方在第2层成功数"},
+        {"id": "na2", "label": "A方在第2层总数"},
+        {"id": "b1", "label": "B方在第1层成功数"},
+        {"id": "nb1", "label": "B方在第1层总数"},
+        {"id": "b2", "label": "B方在第2层成功数"},
+        {"id": "nb2", "label": "B方在第2层总数"}
+      ]
+    },
+    "B78": {
+      "name": "遍厉性破缺/乘性衰减与清零吸收壁",
+      "kind": "quantitative_gamble",
+      "lean_def": "AbstractMap.B78_DiscreteErgodicityBreaking",
+      "lean_refute_lemma": "AbstractMap.b78d_refuted_of_time_nondecay",
+      "numeric_slots": [
+        {
+          "id": "outcomes",
+          "label": "所有结局分支的数组，每项为 {\"prob\": 概率小数, \"mult\": 当期本金乘数}，必须列出全部分支且概率之和等于 1（例如三档分布必须写全3项；清零则 mult=0）"
+        }
+      ]
+    }
+  }
+}
